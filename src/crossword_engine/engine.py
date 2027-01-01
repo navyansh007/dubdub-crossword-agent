@@ -160,6 +160,7 @@ class Engine:
 
         Returns:
             One row per creator and date, with the words solved in each play.
+            Repeat plays stop early if the spending limit is reached.
         """
         saved = self._runs / "train" / f"state_{len(TRAINING_DATES)}.json"
         trained = creator.State(**json.loads(saved.read_text()))
@@ -190,11 +191,14 @@ class Engine:
                 rows.append(row)
                 jobs.append((draft, row))
         _save(folder / "comparison.json", rows)
-        for draft, row in jobs:
-            for replay in range(1, _FINAL_PLAYS):
-                plays = self._play(draft, replay)
-                row["words_solved"].append(_solved(plays))
-                _save(folder / "comparison.json", rows)
+        try:
+            for draft, row in jobs:
+                for replay in range(1, _FINAL_PLAYS):
+                    plays = self._play(draft, replay)
+                    row["words_solved"].append(_solved(plays))
+                    _save(folder / "comparison.json", rows)
+        except llm.BudgetExceededError as error:
+            print(f"Stopped repeat plays early: {error}")
         return rows
 
     def spent_usd(self) -> float:
