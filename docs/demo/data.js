@@ -2575,6 +2575,28 @@ const DATA = {
    ]
   },
   {
+   "creator": "trained",
+   "news_date": "2027-01-01",
+   "player": "2908357475f9",
+   "words_solved": [
+    {
+     "sports_fan": 5,
+     "entertainment_fan": 5,
+     "current_affairs_fan": 4
+    },
+    {
+     "sports_fan": 4,
+     "entertainment_fan": 5,
+     "current_affairs_fan": 4
+    },
+    {
+     "sports_fan": 5,
+     "entertainment_fan": 6,
+     "current_affairs_fan": 4
+    }
+   ]
+  },
+  {
    "creator": "untrained",
    "news_date": "2026-12-30",
    "player": "2908357475f9",
@@ -2615,6 +2637,28 @@ const DATA = {
      "sports_fan": 7,
      "entertainment_fan": 6,
      "current_affairs_fan": 7
+    }
+   ]
+  },
+  {
+   "creator": "untrained",
+   "news_date": "2027-01-01",
+   "player": "2908357475f9",
+   "words_solved": [
+    {
+     "sports_fan": 3,
+     "entertainment_fan": 4,
+     "current_affairs_fan": 1
+    },
+    {
+     "sports_fan": 3,
+     "entertainment_fan": 3,
+     "current_affairs_fan": 2
+    },
+    {
+     "sports_fan": 5,
+     "entertainment_fan": 4,
+     "current_affairs_fan": 1
     }
    ]
   }
