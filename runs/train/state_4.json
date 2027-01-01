@@ -1,0 +1,994 @@
+{
+  "round": 4,
+  "rules": [
+    {
+      "id": "R1.2",
+      "text": "Prohibit clues that rely on highly niche terminology without any explanatory context, because they invite plausible but incorrect guesses.",
+      "evidence": [
+        "5A"
+      ]
+    },
+    {
+      "id": "R1.3",
+      "text": "Require that each answer be correctly solved by at least one of the three readers in pilot runs; if an entry receives zero correct solves, rewrite the clue to be clearer.",
+      "evidence": [
+        "7A"
+      ]
+    },
+    {
+      "id": "R3.2",
+      "text": "When a clue references a relatively obscure proper name, add an additional descriptive element that distinguishes it from similar names.",
+      "evidence": [
+        "6A"
+      ]
+    },
+    {
+      "id": "R3.3",
+      "text": "Include a brief explanatory parenthetical for niche technical terms used in clues to reduce plausible but wrong answers.",
+      "evidence": [
+        "6A"
+      ]
+    },
+    {
+      "id": "R4.1",
+      "text": "Include at least two clues per theme that can be solved without any story knowledge, using a clear, generic definition.",
+      "evidence": [
+        "1D",
+        "2D",
+        "3D",
+        "4A",
+        "6A",
+        "8A"
+      ]
+    },
+    {
+      "id": "R4.2",
+      "text": "Structure each clue so that a straightforward definition appears before any anecdotal or story‑specific detail, to anchor non‑story readers.",
+      "evidence": [
+        "1D",
+        "2D",
+        "4A"
+      ]
+    },
+    {
+      "id": "R4.3",
+      "text": "Avoid multi‑part or overly long clues that obscure the core definition, especially for entries not read by the solver.",
+      "evidence": [
+        "2D",
+        "4A"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.95,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.97,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.9,
+        0.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.95,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.9,
+        0.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.97,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.95,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.45,
+        -1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.95,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.96,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.9,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        0.0,
+        1.0,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.98,
+        1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.95,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.9,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.96,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.95,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.98,
+        1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.45,
+        -1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.99,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.96,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.97,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.96,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.99,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.96,
+        0.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.99,
+        0.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.97,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.95,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.96,
+        0.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.99,
+        0.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.95,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.9,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.99,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.96,
+        -1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.95,
+        -1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.99,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.97,
+        -1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.96,
+        -1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.9,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.95,
+        -1.0
+      ],
+      "solved": false
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-31",
+  "grid": [
+    "I###J###B",
+    "N#TRUMP#O",
+    "S###M###B",
+    "T###A###R",
+    "ALLEN#A#O",
+    "G###J#N#V",
+    "R##TITANS",
+    "A#####N#K",
+    "META##D#Y"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "INSTAGRAM",
+      "clue": "Social network cited for hosting a reel about alleged maggots.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Delhi High Court orders Meta to take down Instagram reel on maggots in TOPS ketchup",
+        "url": "https://allindia.news/news/delhi-high-court-orders-meta-to-take-down-instagram-reel-on-maggots/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "JUMANJI",
+      "clue": "Adventure film where a board game releases jungle dangers into reality.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jumanji: Open World Makes A Modest Start At Indian Box Office On Day 1",
+        "url": "https://allindia.news/news/jumanji-open-world-makes-a-modest-start-at-indian-box-office/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "BOBROVSKY",
+      "clue": "Sergei ___, former Florida Panthers starter.",
+      "topic": "sports",
+      "source": {
+        "title": "Bobrovsky Loses 13th Straight Game As Kings Beat Maple Leafs 3-2",
+        "url": "https://allindia.news/news/bobrovsky-loses-13th-straight-game-as-kings-beat-maple-leafs-3-2/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "TRUMP",
+      "clue": "American leader cited alongside Putin in a speech about global stability.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "China's Xi asks more people in Taiwan to back reunification in New Year speech",
+        "url": "https://allindia.news/news/chinas-xi-asks-more-people-in-taiwan-to-back-reunification-in-new/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "ALLEN",
+      "clue": "___, Buffalo Bills quarterback.",
+      "topic": "sports",
+      "source": {
+        "title": "Bills QB Josh Allen Keeps His Championship Hats and Shirts Stored for Daughter Harper",
+        "url": "https://allindia.news/news/bills-qb-josh-allen-keeps-his-championship-hats-and-shirts-stored/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "ANAND",
+      "clue": "Filmmaker credited with helming the action thriller King.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King brings back Shah Rukh Khan nostalgia with Rahul line and old songs",
+        "url": "https://allindia.news/news/king-brings-back-shah-rukh-khan-nostalgia-with-rahul-line-and-old/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "TITANS",
+      "clue": "Team that fell short by five wickets in the 2026 IPL showdown.",
+      "topic": "sports",
+      "source": {
+        "title": "Kohli scores 892 ODI runs as RCB win second IPL title in a row",
+        "url": "https://allindia.news/news/kohli-scores-892-odi-runs-as-rcb-win-second-ipl-title/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "META",
+      "clue": "Social‑media giant that received a Delhi court’s takedown order.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Delhi High Court orders Meta to take down Instagram reel on maggots in TOPS ketchup",
+        "url": "https://allindia.news/news/delhi-high-court-orders-meta-to-take-down-instagram-reel-on-maggots/",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "INSTAGRAM"
+        },
+        {
+          "word": "2D",
+          "guess": "JUMANJI"
+        },
+        {
+          "word": "5A",
+          "guess": "ALLEN"
+        },
+        {
+          "word": "8A",
+          "guess": "META"
+        },
+        {
+          "word": "7A",
+          "guess": "TITANS"
+        },
+        {
+          "word": "4A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "INSTAGRAM"
+        },
+        {
+          "word": "2D",
+          "guess": "JUMANJI"
+        },
+        {
+          "word": "5A",
+          "guess": "ALLEN"
+        },
+        {
+          "word": "6D",
+          "guess": "ANAND"
+        },
+        {
+          "word": "8A",
+          "guess": "META"
+        },
+        {
+          "word": "4A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "INSTAGRAM"
+        },
+        {
+          "word": "2D",
+          "guess": "JUMANJI"
+        },
+        {
+          "word": "4A",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "5A",
+          "guess": "ALLEN"
+        },
+        {
+          "word": "8A",
+          "guess": "META"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

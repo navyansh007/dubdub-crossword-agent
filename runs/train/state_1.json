@@ -1,0 +1,268 @@
+{
+  "round": 1,
+  "rules": [
+    {
+      "id": "R1.1",
+      "text": "Ensure that every medium‑difficulty clue includes at least one phrase directly taken from the story’s headline or lede so a reader who has read the story can retrieve the answer.",
+      "evidence": [
+        "5A"
+      ]
+    },
+    {
+      "id": "R1.2",
+      "text": "Prohibit clues that rely on highly niche terminology without any explanatory context, because they invite plausible but incorrect guesses.",
+      "evidence": [
+        "5A"
+      ]
+    },
+    {
+      "id": "R1.3",
+      "text": "Require that each answer be correctly solved by at least one of the three readers in pilot runs; if an entry receives zero correct solves, rewrite the clue to be clearer.",
+      "evidence": [
+        "7A"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.95,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.97,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.9,
+        0.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "sports_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.95,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.9,
+        0.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "entertainment_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.97,
+        -1.0
+      ],
+      "solved": true
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "solved": false
+    },
+    {
+      "persona": "current_affairs_fan",
+      "features": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "solved": false
+    }
+  ]
+}

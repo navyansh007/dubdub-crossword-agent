@@ -1,0 +1,236 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-28",
+  "grid": [
+    "Y##D#####",
+    "A##U#B###",
+    "SUPREET##",
+    "H##G#N#A#",
+    "##DADA#P#",
+    "#####P#P#",
+    "###SEOUL#",
+    "#####L#E#",
+    "FUTURE###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "YASH",
+      "clue": "Star whose Toxic: A Fairy Tale was deemed a misfire",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kannada cinema ends a weak 2026 and looks for a creative reset",
+        "url": "https://allindia.news/news/kannada-cinema-ends-a-weak-2026-and-looks-for-a-creative-reset/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "DURGA",
+      "clue": "Hindu festival whose scene was deleted from King",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Box Office Day 5: Shah Rukh Khan Film Holds Steady On First Monday",
+        "url": "https://allindia.news/news/king-box-office-day-5-shah-rukh-khan-film-holds-steady/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "BENAPOLE",
+      "clue": "Border crossing point where the leader's vehicle stopped.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "44 Bangladesh parties condemn India over Hasina's failed border return bid",
+        "url": "https://allindia.news/news/44-bangladesh-parties-condemn-india-over-hasinas-failed-border-return-bid/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "SUPREET",
+      "clue": "First name of the company that saw over forty‑five times subscription.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Five IPOs finalise allotments on 28 December; Supreet Chemicals drew 45.24x bids",
+        "url": "https://allindia.news/news/five-ipos-finalise-allotments-on-28-december-supreet-chemicals-drew-45-24x/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "APPLE",
+      "clue": "Tech giant whose devices prompted a security advisory.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "CERT-In warns Apple users again as flaw actively exploited",
+        "url": "https://allindia.news/news/cert-in-warns-apple-users-again-as-flaw-actively-exploited/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "DADA",
+      "clue": "Title of Balakrishna's Telugu action thriller",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dada Box Office Day 5: Balakrishna Film Collects Slowly, Close To Rs 25 Crore Net",
+        "url": "https://allindia.news/news/dada-box-office-day-5-balakrishna-film-collects-slowly-close-to-rs/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "SEOUL",
+      "clue": "Capital city featured in Diljit’s winter Instagram",
+      "topic": "entertainment",
+      "source": {
+        "title": "Diljit Dosanjh Shares Snowy Seoul Break Before Ludhiana Show",
+        "url": "https://allindia.news/news/diljit-dosanjh-shares-snowy-seoul-break-before-ludhiana-show/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "FUTURE",
+      "clue": "Zone whose title implies progress and saw a drop in offenses.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Crime trends split across Hyderabad's four police zones in 2026",
+        "url": "https://allindia.news/news/crime-trends-split-across-hyderabads-four-police-zones-in-2026/",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SEOUL"
+        },
+        {
+          "word": "5D",
+          "guess": "APPLE"
+        },
+        {
+          "word": "4A",
+          "guess": "NETFLIX"
+        },
+        {
+          "word": "1D",
+          "guess": "NAIY"
+        },
+        {
+          "word": "6A",
+          "guess": "GEEK"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "YASH"
+        },
+        {
+          "word": "2D",
+          "guess": "DURGA"
+        },
+        {
+          "word": "5D",
+          "guess": "APPLE"
+        },
+        {
+          "word": "6A",
+          "guess": "DADA"
+        },
+        {
+          "word": "7A",
+          "guess": "SEOUL"
+        },
+        {
+          "word": "8A",
+          "guess": "EASTLY"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "APPLE"
+        },
+        {
+          "word": "4A",
+          "guess": "SUPREET"
+        },
+        {
+          "word": "3D",
+          "guess": "BENAPOLE"
+        },
+        {
+          "word": "7A",
+          "guess": "SEOUL"
+        },
+        {
+          "word": "8A",
+          "guess": "FUTURE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

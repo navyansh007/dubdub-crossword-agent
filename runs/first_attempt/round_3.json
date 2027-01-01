@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-27",
+  "grid": [
+    "#SAHAJA##",
+    "#A#####B#",
+    "ARYAN##A#",
+    "#A#####V#",
+    "#S#U#F#U#",
+    "#W#T#L#M#",
+    "MALAYALAM",
+    "#T#H#G###",
+    "#####GROK"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "SAHAJA",
+      "clue": "Indian player broke a five‑year title drought in Pune.",
+      "topic": "sports",
+      "source": {
+        "title": "Sahaja Yamalapalli wins Pune W35 title after five-week training reset",
+        "url": "https://allindia.news/news/sahaja-yamalapalli-wins-pune-w35-title-after-five-week-training-reset/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "SARASWAT",
+      "clue": "Surname of the financial group that temporarily disabled digital banking.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Saraswat Bank suspends mobile, internet banking after cyber incident",
+        "url": "https://allindia.news/news/saraswat-bank-suspends-mobile-internet-banking-after-cyber-incident/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "BAVUMA",
+      "clue": "South Africa's captain felt hand discomfort during the Test.",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa captain Bavuma to have right hand checked after discomfort",
+        "url": "https://allindia.news/news/south-africa-captain-bavuma-to-have-right-hand-checked-after-discomfort/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "ARYAN",
+      "clue": "Shah Rukh Khan's son who orchestrated his surprise post‑credit race‑car scene.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Aryan Khan Designed His Own King Cameo, Burning Shah Rukh's Photo Was His Idea",
+        "url": "https://allindia.news/news/aryan-khan-designed-his-own-king-cameo-burning-shah-rukhs-photo-was/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "UTAH",
+      "clue": "State name appearing in the report on the nerve‑connected prosthetic.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US man regains touch with nerve-linked bionic arm",
+        "url": "https://allindia.news/news/us-man-regains-touch-with-nerve-linked-bionic-arm/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "FLAGG",
+      "clue": "Young Maverick set a record with 40 points and 15 assists.",
+      "topic": "sports",
+      "source": {
+        "title": "Cooper Flagg's 41-Point, 15-Assist Night Draws Warning From Darren Collison",
+        "url": "https://allindia.news/news/cooper-flaggs-41-point-15-assist-night-draws-warning-from-darren-collison/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "MALAYALAM",
+      "clue": "Language under which Athimanoharam is officially categorized.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Athimanoharam day 4: Mohanlal film reports running box office numbers",
+        "url": "https://allindia.news/news/athimanoharam-day-4-mohanlal-film-reports-running-box-office-numbers/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "answer": "GROK",
+      "clue": "Short name of the system slated for a 3.6‑trillion‑parameter training run.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Musk switches Grok 4.8 to 1.8T model, starts 3.6T training",
+        "url": "https://allindia.news/news/musk-switches-grok-4-8-to-1-8t-model-starts-3-6t/",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SARASWAT"
+        },
+        {
+          "word": "2D",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "3A",
+          "guess": "ARYAN"
+        },
+        {
+          "word": "5D",
+          "guess": "FLAGG"
+        },
+        {
+          "word": "7A",
+          "guess": "GROK"
+        },
+        {
+          "word": "4D",
+          "guess": "CALI"
+        },
+        {
+          "word": "6A",
+          "guess": "MALAYALAM"
+        },
+        {
+          "word": "1A",
+          "guess": "SAHAJA"
+        },
+        {
+          "word": "4D",
+          "guess": "UTAH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SAHAJA"
+        },
+        {
+          "word": "1D",
+          "guess": "SARASWAT"
+        },
+        {
+          "word": "2D",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "3A",
+          "guess": "ARYAN"
+        },
+        {
+          "word": "6A",
+          "guess": "MALAYALAM"
+        },
+        {
+          "word": "7A",
+          "guess": "GROK"
+        },
+        {
+          "word": "5D",
+          "guess": "FLAGG"
+        },
+        {
+          "word": "4D",
+          "guess": "UTAH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SAHAJA"
+        },
+        {
+          "word": "1D",
+          "guess": "SARASWAT"
+        },
+        {
+          "word": "3A",
+          "guess": "ARYAN"
+        },
+        {
+          "word": "4D",
+          "guess": "UTAH"
+        },
+        {
+          "word": "7A",
+          "guess": "GROK"
+        },
+        {
+          "word": "2D",
+          "guess": "DEKOCK"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

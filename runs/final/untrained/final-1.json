@@ -1,0 +1,260 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-30",
+  "grid": [
+    "####M#P##",
+    "#LAKERS##",
+    "##S#T#F##",
+    "L#H#A####",
+    "U#W###L##",
+    "KRISHNA##",
+    "A#N###T##",
+    "######T##",
+    "#MITCHELL"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "META",
+      "clue": "Company planning to reduce its workforce by about 8,000 positions.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Meta and Oracle cut jobs by early morning email, reports say",
+        "url": "https://allindia.news/news/meta-and-oracle-cut-jobs-by-early-morning-email-reports-say/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "PSF",
+      "clue": "Abbreviation for a fluorescence technology improving green hues.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "iPhone 20 Pro may get Samsung's M17 OLED screens for richer colours: report",
+        "url": "https://allindia.news/news/iphone-20-pro-may-get-samsungs-m17-oled-screens-for-richer-colours/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "LAKERS",
+      "clue": "Los Angeles team that defeated the Rockets.",
+      "topic": "sports",
+      "source": {
+        "title": "Luka Doncic Scores 40 In Lakers Win After Saying He Barely Moved For Four Days",
+        "url": "https://allindia.news/news/luka-doncic-scores-40-in-lakers-win-after-saying-he-barely-moved/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "ASHWIN",
+      "clue": "He urged the fast bowler to leave selection to medical staff.",
+      "topic": "sports",
+      "source": {
+        "title": "Ashwin Says Bumrah Should Not Decide Which Tests He Plays",
+        "url": "https://allindia.news/news/ashwin-says-bumrah-should-not-decide-which-tests-he-plays/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "LUKA",
+      "clue": "Star who returned to the court scoring 40.",
+      "topic": "sports",
+      "source": {
+        "title": "Luka Doncic Scores 40 In Lakers Win After Saying He Barely Moved For Four Days",
+        "url": "https://allindia.news/news/luka-doncic-scores-40-in-lakers-win-after-saying-he-barely-moved/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "LATTE",
+      "clue": "Beverage prepared by robotic hands, featuring artistic milk patterns.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Beijing opens Robot Mall to bring machines into daily life",
+        "url": "https://allindia.news/news/beijing-opens-robot-mall-to-bring-machines-into-daily-life/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "KRISHNA",
+      "clue": "Buildspace entity whose stock opened near ₹140, gaining nearly three percent.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Three New Listings Open Higher as Sagar Defence, Supreet Chemicals and Krishna Buildspace Debut",
+        "url": "https://allindia.news/news/three-new-listings-open-higher-as-sagar-defence-supreet-chemicals-and-krishna/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "MITCHELL",
+      "clue": "Australian all‑rounder whose high‑value signing prompted the coaching change.",
+      "topic": "sports",
+      "source": {
+        "title": "PSL Team Hyderabad Kingsmen Sack Coach Jason Gillespie After Signing Mitchell Marsh",
+        "url": "https://allindia.news/news/psl-team-hyderabad-kingsmen-sack-coach-jason-gillespie-after-signing-mitchell/",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "LAKERS"
+        },
+        {
+          "word": "4D",
+          "guess": "ASHWIN"
+        },
+        {
+          "word": "5D",
+          "guess": "LUKA"
+        },
+        {
+          "word": "6D",
+          "guess": "LATTE"
+        },
+        {
+          "word": "8A",
+          "guess": "MITCHELL"
+        },
+        {
+          "word": "1D",
+          "guess": "DELL"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "AMZN"
+        },
+        {
+          "word": "2D",
+          "guess": "LED"
+        },
+        {
+          "word": "3A",
+          "guess": "LAKERS"
+        },
+        {
+          "word": "6D",
+          "guess": "LATTE"
+        },
+        {
+          "word": "5D",
+          "guess": "KOBE"
+        },
+        {
+          "word": "4D",
+          "guess": "ASHWIN"
+        },
+        {
+          "word": "1D",
+          "guess": "META"
+        },
+        {
+          "word": "2D",
+          "guess": "ESD"
+        },
+        {
+          "word": "5D",
+          "guess": "BRAN"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "META"
+        },
+        {
+          "word": "2D",
+          "guess": "PSF"
+        },
+        {
+          "word": "4D",
+          "guess": "ASHWIN"
+        },
+        {
+          "word": "7A",
+          "guess": "KRISHNA"
+        },
+        {
+          "word": "8A",
+          "guess": "MITCHELL"
+        },
+        {
+          "word": "5D",
+          "guess": "LUKA"
+        },
+        {
+          "word": "6D",
+          "guess": "LATTE"
+        },
+        {
+          "word": "3A",
+          "guess": "LAKERS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

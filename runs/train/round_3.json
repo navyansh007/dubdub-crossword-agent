@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-27",
+  "grid": [
+    "RINWA####",
+    "##V######",
+    "##I#BJP##",
+    "CADE##E##",
+    "##I###D##",
+    "##AUSAR##",
+    "###T##O##",
+    "#FLAGG###",
+    "###H#####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "RINWA",
+      "clue": "Chief Electoral Officer who rejected the allegations of BJP connections",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Akhilesh Yadav alleges BJP links in EC social media contract, poll body denies",
+        "url": "https://allindia.news/news/akhilesh-yadav-alleges-bjp-links-in-ec-social-media-contract-poll-body/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "NVIDIA",
+      "clue": "Chip maker whose hardware powers the 3.6‑trillion‑parameter training",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Musk switches Grok 4.8 to 1.8T model, starts 3.6T training",
+        "url": "https://allindia.news/news/musk-switches-grok-4-8-to-1-8t-model-starts-3-6t/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "BJP",
+      "clue": "Ruling party named in the alleged contract nexus",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Akhilesh Yadav alleges BJP links in EC social media contract, poll body denies",
+        "url": "https://allindia.news/news/akhilesh-yadav-alleges-bjp-links-in-ec-social-media-contract-poll-body/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "PEDRO",
+      "clue": "Scored a hat-trick in his first start for Chelsea.",
+      "topic": "sports",
+      "source": {
+        "title": "Joao Pedro scores hat-trick as Chelsea beat Coventry 3-1",
+        "url": "https://allindia.news/news/joao-pedro-scores-hat-trick-as-chelsea-beat-coventry-3-1/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "CADE",
+      "clue": "Back on court after treatment for right knee tendinopathy.",
+      "topic": "sports",
+      "source": {
+        "title": "Cade Cunningham back on court but Pistons wait at least two more weeks",
+        "url": "https://allindia.news/news/cade-cunningham-back-on-court-but-pistons-wait-at-least-two-more/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "AUSAR",
+      "clue": "Detroit Pistons guard receiving larger role while Cunningham out.",
+      "topic": "sports",
+      "source": {
+        "title": "Cade Cunningham back on court but Pistons wait at least two more weeks",
+        "url": "https://allindia.news/news/cade-cunningham-back-on-court-but-pistons-wait-at-least-two-more/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "UTAH",
+      "clue": "U.S. state where the NeuroRobotics Lab developing the bionic arm is located",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US man regains touch with nerve-linked bionic arm",
+        "url": "https://allindia.news/news/us-man-regains-touch-with-nerve-linked-bionic-arm/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "FLAGG",
+      "clue": "Young star whose surname is a term for a banner.",
+      "topic": "sports",
+      "source": {
+        "title": "Cooper Flagg's 41-Point, 15-Assist Night Draws Warning From Darren Collison",
+        "url": "https://allindia.news/news/cooper-flaggs-41-point-15-assist-night-draws-warning-from-darren-collison/",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "BJP"
+        },
+        {
+          "word": "5A",
+          "guess": "CADE"
+        },
+        {
+          "word": "6A",
+          "guess": "AUSAR"
+        },
+        {
+          "word": "8A",
+          "guess": "FLAGG"
+        },
+        {
+          "word": "2D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "4D",
+          "guess": "PEDRO"
+        },
+        {
+          "word": "7D",
+          "guess": "UTAH"
+        },
+        {
+          "word": "1A",
+          "guess": "KANNY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "3A",
+          "guess": "INC"
+        },
+        {
+          "word": "4D",
+          "guess": "PEDRO"
+        },
+        {
+          "word": "3A",
+          "guess": "BJP"
+        },
+        {
+          "word": "5A",
+          "guess": "CADE"
+        },
+        {
+          "word": "7D",
+          "guess": "UTAH"
+        },
+        {
+          "word": "8A",
+          "guess": "FLAGG"
+        },
+        {
+          "word": "6A",
+          "guess": "AUTER"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "3A",
+          "guess": "BJP"
+        },
+        {
+          "word": "7D",
+          "guess": "UTAH"
+        },
+        {
+          "word": "1A",
+          "guess": "RINWA"
+        },
+        {
+          "word": "4D",
+          "guess": "PEDRO"
+        },
+        {
+          "word": "5A",
+          "guess": "CADE"
+        },
+        {
+          "word": "6A",
+          "guess": "AURER"
+        },
+        {
+          "word": "8A",
+          "guess": "FLAGG"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

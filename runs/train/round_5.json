@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-29",
+  "grid": [
+    "V##MIRPUR",
+    "I##A#####",
+    "J##S####B",
+    "AKSHAY##H",
+    "Y##R##R#A",
+    "#CHARGERS",
+    "###F##W#I",
+    "GRAEME###",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "VIJAY",
+      "clue": "First name of the trophy contested by Uttar Pradesh and Kerala in the tournament.",
+      "topic": "sports",
+      "source": {
+        "title": "Vijay Hazare Trophy: Pondicherry falls 20 runs short as Uttar Pradesh reaches last eight",
+        "url": "https://allindia.news/news/vijay-hazare-trophy-pondicherry-falls-20-runs-short-as-uttar-pradesh-reaches/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "MIRPUR",
+      "clue": "Dhaka neighbourhood where the former captain was arrested.",
+      "topic": "sports",
+      "source": {
+        "title": "Ex-cricketer Mashrafe Mortaza and father get six-day remand in Dhaka court",
+        "url": "https://allindia.news/news/ex-cricketer-mashrafe-mortaza-and-father-get-six-day-remand-in-dhaka/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "MASHRAFE",
+      "clue": "Former Bangladesh cricket captain and ex‑MP sentenced to remand in Dhaka.",
+      "topic": "sports",
+      "source": {
+        "title": "Ex-cricketer Mashrafe Mortaza and father get six-day remand in Dhaka court",
+        "url": "https://allindia.news/news/ex-cricketer-mashrafe-mortaza-and-father-get-six-day-remand-in-dhaka/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "BHASI",
+      "clue": "She developed a honey‑based method for detecting bee diseases.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kerala zoologist is first to complete Shah Rukh Khan La Trobe PhD",
+        "url": "https://allindia.news/news/kerala-zoologist-is-first-to-complete-shah-rukh-khan-la-trobe-phd/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "AKSHAY",
+      "clue": "Bollywood star who posted a birthday wish for Twinkle Khanna.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Akshay Kumar Shares Sweet Birthday Wish For Twinkle Khanna From Holiday",
+        "url": "https://allindia.news/news/akshay-kumar-shares-sweet-birthday-wish-for-twinkle-khanna-from-holiday/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "REW",
+      "clue": "Cricketer who earned a spot as batting cover after a standout domestic score.",
+      "topic": "sports",
+      "source": {
+        "title": "James Rew called into England Test squad for Cape Town decider",
+        "url": "https://allindia.news/news/james-rew-called-into-england-test-squad-for-cape-town-decider/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "CHARGERS",
+      "clue": "Franchise whose fans were angry when the coach dismissed draft‑pick talk.",
+      "topic": "sports",
+      "source": {
+        "title": "Chargers fans angry as Justin Herbert shrugs off draft talk after beating Dolphins",
+        "url": "https://allindia.news/news/chargers-fans-angry-as-justin-herbert-shrugs-off-draft-talk-after-beating/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "GRAEME",
+      "clue": "Cricketer whose tenure from 2003‑2014 ended with 28 Test defeats.",
+      "topic": "sports",
+      "source": {
+        "title": "Joe Root Matches Graeme Smith's Record For Most Test Losses As Captain",
+        "url": "https://allindia.news/news/joe-root-matches-graeme-smiths-record-for-most-test-losses-as-captain/",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "VIJAY"
+        },
+        {
+          "word": "2A",
+          "guess": "MIRPUR"
+        },
+        {
+          "word": "2D",
+          "guess": "MASHRAFE"
+        },
+        {
+          "word": "4A",
+          "guess": "AKSHAY"
+        },
+        {
+          "word": "5D",
+          "guess": "REW"
+        },
+        {
+          "word": "6A",
+          "guess": "CHARGERS"
+        },
+        {
+          "word": "7A",
+          "guess": "GRAEEM"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "VYJAY"
+        },
+        {
+          "word": "2D",
+          "guess": "MASHRAFE"
+        },
+        {
+          "word": "4A",
+          "guess": "AKSHAY"
+        },
+        {
+          "word": "6A",
+          "guess": "CHARGERS"
+        },
+        {
+          "word": "3D",
+          "guess": "BHASI"
+        },
+        {
+          "word": "1D",
+          "guess": "VIJAY"
+        },
+        {
+          "word": "2A",
+          "guess": "MIRPUR"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MASHRAFE"
+        },
+        {
+          "word": "1D",
+          "guess": "VIJAY"
+        },
+        {
+          "word": "6A",
+          "guess": "CHARGERS"
+        },
+        {
+          "word": "7A",
+          "guess": "GRAEME"
+        },
+        {
+          "word": "4A",
+          "guess": "AKSHAY"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

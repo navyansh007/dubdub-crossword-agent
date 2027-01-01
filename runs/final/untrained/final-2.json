@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-31",
+  "grid": [
+    "#TAMIL###",
+    "##H##E###",
+    "##M##N#P#",
+    "##E##D#A#",
+    "DADA#E#R#",
+    "E#A#NBFCS",
+    "L#B##O#E#",
+    "HEAT#R#L#",
+    "I#D##G###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "TAMIL",
+      "clue": "State language referenced in the fishermen statistics",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kamal Haasan urges fisheries pact as Centre says 256 TN boats in Sri Lankan custody",
+        "url": "https://allindia.news/news/kamal-haasan-urges-fisheries-pact-as-centre-says-256-tn-boats/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "AHMEDABAD",
+      "clue": "Indian city that housed the IPL final venue in 2026.",
+      "topic": "sports",
+      "source": {
+        "title": "Kohli scores 892 ODI runs as RCB win second IPL title in a row",
+        "url": "https://allindia.news/news/kohli-scores-892-odi-runs-as-rcb-win-second-ipl-title/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "LENDEBORG",
+      "clue": "Rookie who expressed disappointment over Draymond Green’s trade.",
+      "topic": "sports",
+      "source": {
+        "title": "Rookie Lendeborg Says Green Trade Hurt Him And Pays Tribute",
+        "url": "https://allindia.news/news/rookie-lendeborg-says-green-trade-hurt-him-and-pays-tribute/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "PARCEL",
+      "clue": "Word for the items transported by the new service.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Indian Railways to launch door-to-door parcel booking app in 8 cities from January 15",
+        "url": "https://allindia.news/news/indian-railways-to-launch-door-to-door-parcel-booking-app-in-8/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "DADA",
+      "clue": "Telugu action drama sharing a term for an elder sibling",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dada Box Office Day 8: Balakrishna Film Holds Steady, Crosses Rs 30 Crore",
+        "url": "https://allindia.news/news/dada-box-office-day-8-balakrishna-film-holds-steady-crosses-rs-30/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "DELHI",
+      "clue": "Capital city where the new door‑to‑door parcel app will operate.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Indian Railways to launch door-to-door parcel booking app in 8 cities from January 15",
+        "url": "https://allindia.news/news/indian-railways-to-launch-door-to-door-parcel-booking-app-in-8/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "NBFCS",
+      "clue": "The lenders' gross NPA ratio nearly doubled to 2.1%.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Indian Households Borrow More on Gold for Daily Needs, RBI Warns",
+        "url": "https://allindia.news/news/indian-households-borrow-more-on-gold-for-daily-needs-rbi-warns/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "HEAT",
+      "clue": "NBA franchise that fell 115‑99 to Dallas in that contest.",
+      "topic": "sports",
+      "source": {
+        "title": "Analyst criticises Giannis defence as Heat lose fourth straight",
+        "url": "https://allindia.news/news/analyst-criticises-giannis-defence-as-heat-lose-fourth-straight/",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "AHMEDABAD"
+        },
+        {
+          "word": "7A",
+          "guess": "HEAT"
+        },
+        {
+          "word": "6A",
+          "guess": "ICICI"
+        },
+        {
+          "word": "5D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "1A",
+          "guess": "TAMIL"
+        },
+        {
+          "word": "4D",
+          "guess": "PARCEL"
+        },
+        {
+          "word": "3D",
+          "guess": "LENDEBORG"
+        },
+        {
+          "word": "5A",
+          "guess": "DADA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "DADA"
+        },
+        {
+          "word": "1A",
+          "guess": "TAMIL"
+        },
+        {
+          "word": "3D",
+          "guess": "LENDEBORG"
+        },
+        {
+          "word": "5D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "4D",
+          "guess": "PARCEL"
+        },
+        {
+          "word": "2D",
+          "guess": "AHMEDABAD"
+        },
+        {
+          "word": "6A",
+          "guess": "NBFCS"
+        },
+        {
+          "word": "7A",
+          "guess": "HEAT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "DELHI"
+        },
+        {
+          "word": "1A",
+          "guess": "TAMIL"
+        },
+        {
+          "word": "6A",
+          "guess": "RATIO"
+        },
+        {
+          "word": "2D",
+          "guess": "AHMEDADEL"
+        },
+        {
+          "word": "4D",
+          "guess": "PARCEL"
+        },
+        {
+          "word": "5A",
+          "guess": "DADA"
+        },
+        {
+          "word": "7A",
+          "guess": "HEAT"
+        },
+        {
+          "word": "2D",
+          "guess": "AHMEDABAD"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

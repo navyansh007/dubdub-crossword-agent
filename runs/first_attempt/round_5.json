@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#INDIANA#",
+    "#####H###",
+    "#AKSHAY##",
+    "##A######",
+    "AEROMINUM",
+    "##U######",
+    "R#P##J###",
+    "EXPRESS##",
+    "W#U##W###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "INDIANA",
+      "clue": "State that precedes Fever in the team's name",
+      "topic": "sports",
+      "source": {
+        "title": "Sarah Spain puts Sophie Cunningham second on podcast award list",
+        "url": "https://allindia.news/news/sarah-spain-puts-sophie-cunningham-second-on-podcast-award-list/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "AHA",
+      "clue": "Streaming service launching the Tamil‑Telugu thriller on New Year’s Day",
+      "topic": "entertainment",
+      "source": {
+        "title": "Red Flower to Stream on Aha From January 1, 2027 in Tamil and Telugu",
+        "url": "https://allindia.news/news/red-flower-to-stream-on-aha-from-january-1-2027-in-tamil/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "AKSHAY",
+      "clue": "Actor who posted an archery‑themed birthday tribute to his spouse",
+      "topic": "entertainment",
+      "source": {
+        "title": "Akshay Kumar Shares Sweet Birthday Wish For Twinkle Khanna From Holiday",
+        "url": "https://allindia.news/news/akshay-kumar-shares-sweet-birthday-wish-for-twinkle-khanna-from-holiday/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "KARUPPU",
+      "clue": "Tamil film meaning ‘black’ starring Suriya",
+      "topic": "entertainment",
+      "source": {
+        "title": "Swasika on her big year in Tamil and Telugu cinema: roles matter more than screen age",
+        "url": "https://allindia.news/news/swasika-on-her-big-year-in-tamil-and-telugu-cinema-roles-matter/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "AEROMINUM",
+      "clue": "Term describing the light yet durable construction of LG's 2027 laptop.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "LG to Unveil Lighter Gram Pro 2027 Laptops With RTX 5060 at CES",
+        "url": "https://allindia.news/news/lg-to-unveil-lighter-gram-pro-2027-laptops-with-rtx-5060/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 7,
+      "col": 1,
+      "answer": "REW",
+      "clue": "Young batsman called up for the Cape Town Test",
+      "topic": "sports",
+      "source": {
+        "title": "James Rew called into England Test squad for Cape Town decider",
+        "url": "https://allindia.news/news/james-rew-called-into-england-test-squad-for-cape-town-decider/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 7,
+      "col": 6,
+      "answer": "JSW",
+      "clue": "Industrial group selected for the new plant in Singur.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Singur landowners back 150 acres for JSW plant, says West Bengal CM",
+        "url": "https://allindia.news/news/singur-landowners-back-150-acres-for-jsw-plant-says-west-bengal-cm/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "EXPRESS",
+      "clue": "Publication that warned subscribers about an API data breach.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Indian Express Reports Data Breach Exposing Emails And Phone Numbers",
+        "url": "https://allindia.news/news/indian-express-reports-data-breach-exposing-emails-and-phone-numbers/",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "AHA"
+        },
+        {
+          "word": "6D",
+          "guess": "REW"
+        },
+        {
+          "word": "1A",
+          "guess": "INDIANA"
+        },
+        {
+          "word": "7D",
+          "guess": "JSW"
+        },
+        {
+          "word": "5A",
+          "guess": "ALUMINIUM"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "JSW"
+        },
+        {
+          "word": "2D",
+          "guess": "AHA"
+        },
+        {
+          "word": "4D",
+          "guess": "KARUPPU"
+        },
+        {
+          "word": "3A",
+          "guess": "AKSHAY"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "AEROMINUM"
+        },
+        {
+          "word": "6D",
+          "guess": "REW"
+        },
+        {
+          "word": "7D",
+          "guess": "JSW"
+        },
+        {
+          "word": "2D",
+          "guess": "AHA"
+        },
+        {
+          "word": "8A",
+          "guess": "EXPRESS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

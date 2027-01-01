@@ -1,0 +1,267 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-25",
+    "words_solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
+    },
+    "personas_on_target": 3,
+    "player": "26e738fa3478",
+    "what_changed": {
+      "diagnosis": "All three readers met the target solve count, but three clues caused trouble: 1D HAIWAAN was unsolved by anyone, 4D FIPI was confused with a similar acronym, and 5A KAYAL was answered as KAMAL. These indicate clues were either too obscure, ambiguous, or insufficiently distinctive.",
+      "solve_chances_before": {
+        "own topic": 0.5,
+        "other topic, in a headline": 0.5,
+        "other topic, oblique clue": 0.5,
+        "other topic, medium clue": 0.5,
+        "other topic, direct clue": 0.5
+      },
+      "solve_chances_after": {
+        "own topic": 0.75,
+        "other topic, in a headline": 0.69,
+        "other topic, oblique clue": 0.42,
+        "other topic, medium clue": 0.41,
+        "other topic, direct clue": 0.42
+      },
+      "rules_added": [
+        {
+          "id": "R1.1",
+          "text": "Avoid clues that depend on obscure details not present in the headline; include a unique identifier that any reader can infer from the headline context.",
+          "evidence": [
+            "1D"
+          ]
+        },
+        {
+          "id": "R1.2",
+          "text": "When cluing acronyms, add clarifying context to eliminate alternative expansions and ensure a single correct answer.",
+          "evidence": [
+            "4D"
+          ]
+        },
+        {
+          "id": "R1.3",
+          "text": "For proper‑name answers, provide distinguishing attributes that rule out similar‑sounding names.",
+          "evidence": [
+            "5A"
+          ]
+        }
+      ],
+      "rules_retired": []
+    }
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-26",
+    "words_solved": {
+      "sports_fan": 3,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 4
+    },
+    "personas_on_target": 1,
+    "player": "26e738fa3478",
+    "what_changed": {
+      "diagnosis": "The puzzle showed mixed success: the entertainment fan solved five words, while the sports and current‑affairs fans solved only three to four. Several clues (e.g., VARMA, HEDMAN, MEGHANA) were ambiguous or relied on sport‑specific jargon, causing multiple plausible answers or no answer at all. This indicates the current guidelines didn’t prevent unclear or overly niche clues.",
+      "solve_chances_before": {
+        "own topic": 0.75,
+        "other topic, in a headline": 0.69,
+        "other topic, oblique clue": 0.42,
+        "other topic, medium clue": 0.41,
+        "other topic, direct clue": 0.42
+      },
+      "solve_chances_after": {
+        "own topic": 0.74,
+        "other topic, in a headline": 0.59,
+        "other topic, oblique clue": 0.37,
+        "other topic, medium clue": 0.3,
+        "other topic, direct clue": 0.26
+      },
+      "rules_added": [
+        {
+          "id": "R2.1",
+          "text": "When cluing a proper‑name answer, include a headline‑specific attribute that uniquely identifies the person.",
+          "evidence": [
+            "3D",
+            "2D",
+            "7A"
+          ]
+        },
+        {
+          "id": "R2.2",
+          "text": "Avoid sport‑specific terminology in clues for readers unlikely to know it unless the headline itself contains that term.",
+          "evidence": [
+            "3D",
+            "2D"
+          ]
+        },
+        {
+          "id": "R2.3",
+          "text": "Never use oblique clues that depend on background knowledge beyond the headline; the clue must be directly inferable from the headline.",
+          "evidence": [
+            "2D",
+            "6D"
+          ]
+        }
+      ],
+      "rules_retired": [
+        {
+          "id": "R1.3",
+          "text": "For proper‑name answers, provide distinguishing attributes that rule out similar‑sounding names.",
+          "evidence": [
+            "5A"
+          ],
+          "reason": "The rule failed to prevent ambiguous clues, as seen with VARMA and HEDMAN where multiple similar names were guessed."
+        }
+      ]
+    }
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-27",
+    "words_solved": {
+      "sports_fan": 8,
+      "entertainment_fan": 8,
+      "current_affairs_fan": 5
+    },
+    "personas_on_target": 1,
+    "player": "26e738fa3478",
+    "what_changed": {
+      "diagnosis": "The current‑affairs fan solved the required 5 words, but three clues caused trouble: BAVUMA and FLAGG used sport‑specific terms that the fan didn’t know, UTAH was ambiguous and could point to multiple states, and MALAYALAM relied on an obscure detail not in the headline. These issues show that some oblique clues still depend on background knowledge or allow multiple valid answers.",
+      "solve_chances_before": {
+        "own topic": 0.74,
+        "other topic, in a headline": 0.59,
+        "other topic, oblique clue": 0.37,
+        "other topic, medium clue": 0.3,
+        "other topic, direct clue": 0.26
+      },
+      "solve_chances_after": {
+        "own topic": 0.79,
+        "other topic, in a headline": 0.61,
+        "other topic, oblique clue": 0.57,
+        "other topic, medium clue": 0.37,
+        "other topic, direct clue": 0.21
+      },
+      "rules_added": [],
+      "rules_retired": [
+        {
+          "id": "R2.3",
+          "text": "Never use oblique clues that depend on background knowledge beyond the headline; the clue must be directly inferable from the headline.",
+          "evidence": [
+            "2D",
+            "6D"
+          ],
+          "reason": "Redundant with the new rule on headline‑inferable clues and not effective in preventing obscure oblique clues."
+        }
+      ]
+    }
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-28",
+    "words_solved": {
+      "sports_fan": 7,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 7
+    },
+    "personas_on_target": 1,
+    "player": "26e738fa3478",
+    "what_changed": {
+      "diagnosis": "The puzzle met overall solve targets but three clues hindered some readers: GODAVARI was not in any headline, leaving the sports fan without a cue; KAMADA used sport‑specific language absent from the headline, blocking entertainment and current‑affairs fans; NANDAMURI's clue allowed several plausible surnames, causing multiple wrong guesses. These patterns show the need for headline‑based identifiers, domain‑term restrictions, and clearer disambiguation.",
+      "solve_chances_before": {
+        "own topic": 0.79,
+        "other topic, in a headline": 0.61,
+        "other topic, oblique clue": 0.57,
+        "other topic, medium clue": 0.37,
+        "other topic, direct clue": 0.21
+      },
+      "solve_chances_after": {
+        "own topic": 0.84,
+        "other topic, in a headline": 0.64,
+        "other topic, oblique clue": 0.58,
+        "other topic, medium clue": 0.43,
+        "other topic, direct clue": 0.29
+      },
+      "rules_added": [
+        {
+          "id": "R4.1",
+          "text": "R3.1: Every clue must either appear verbatim in a headline or contain a unique identifier derived from that headline, ensuring each reader has a contextual hook.",
+          "evidence": [
+            "4D"
+          ]
+        },
+        {
+          "id": "R4.2",
+          "text": "R3.2: When cluing a domain‑specific proper name, include the domain term only if the headline itself mentions that term; otherwise phrase the clue in general terms.",
+          "evidence": [
+            "7A"
+          ]
+        },
+        {
+          "id": "R4.3",
+          "text": "R3.3: If a clue could plausibly match multiple proper‑name answers, add a headline‑specific distinguishing detail to eliminate ambiguity.",
+          "evidence": [
+            "8A"
+          ]
+        }
+      ],
+      "rules_retired": []
+    }
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-29",
+    "words_solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 5
+    },
+    "personas_on_target": 1,
+    "player": "26e738fa3478",
+    "what_changed": {
+      "diagnosis": "Cross‑domain readers struggled with clues that relied on domain‑specific jargon or ultra‑niche details, leading sports_fan and entertainment_fan to miss several answers. Direct clues that were not present in headlines also produced misleading guesses (e.g., AEROMINUM). Proper‑name clues remained opaque to readers outside the relevant beat because they lacked a generic identifier.",
+      "solve_chances_before": {
+        "own topic": 0.84,
+        "other topic, in a headline": 0.64,
+        "other topic, oblique clue": 0.58,
+        "other topic, medium clue": 0.43,
+        "other topic, direct clue": 0.29
+      },
+      "solve_chances_after": {
+        "own topic": 0.87,
+        "other topic, in a headline": 0.59,
+        "other topic, oblique clue": 0.53,
+        "other topic, medium clue": 0.37,
+        "other topic, direct clue": 0.24
+      },
+      "rules_added": [
+        {
+          "id": "R5.1",
+          "text": "If a clue contains domain‑specific terminology, that term must also appear in the headline; otherwise rewrite the clue using a domain‑neutral description.",
+          "evidence": [
+            "1A",
+            "6D"
+          ]
+        },
+        {
+          "id": "R5.2",
+          "text": "For uncommon or coined terms, add a clear lexical hint (definition, contrast, or etymology) to prevent plausible mis‑guesses from other domains.",
+          "evidence": [
+            "5A"
+          ]
+        }
+      ],
+      "rules_retired": [
+        {
+          "id": "R2.2",
+          "text": "Avoid sport‑specific terminology in clues for readers unlikely to know it unless the headline itself contains that term.",
+          "evidence": [
+            "3D",
+            "2D"
+          ],
+          "reason": "Clues still used sport‑specific terminology (1A, 6D) despite the rule, indicating it was not effective in practice."
+        }
+      ]
+    }
+  }
+]

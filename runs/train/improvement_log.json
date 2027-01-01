@@ -1,0 +1,255 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-25",
+    "words_solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 2
+    },
+    "personas_on_target": 2,
+    "player": "2908357475f9",
+    "what_changed": {
+      "diagnosis": "The puzzle was too hard for the current_affairs_fan, who only solved two words (RAMAYANA and TAIWAN) and missed the medium‑difficulty AKAL despite reading the story. Additionally, the DANGAL clue was unsolvable by any reader, indicating overly obscure wording.",
+      "solve_chances_before": {
+        "read the full story": 0.5,
+        "did not read it, headlines give the answer": 0.5,
+        "did not read it, headlines do not help": 0.5
+      },
+      "solve_chances_after": {
+        "read the full story": 0.63,
+        "did not read it, headlines give the answer": 0.44,
+        "did not read it, headlines do not help": 0.36
+      },
+      "rules_added": [
+        {
+          "id": "R1.1",
+          "text": "Ensure that every medium‑difficulty clue includes at least one phrase directly taken from the story’s headline or lede so a reader who has read the story can retrieve the answer.",
+          "evidence": [
+            "5A"
+          ]
+        },
+        {
+          "id": "R1.2",
+          "text": "Prohibit clues that rely on highly niche terminology without any explanatory context, because they invite plausible but incorrect guesses.",
+          "evidence": [
+            "5A"
+          ]
+        },
+        {
+          "id": "R1.3",
+          "text": "Require that each answer be correctly solved by at least one of the three readers in pilot runs; if an entry receives zero correct solves, rewrite the clue to be clearer.",
+          "evidence": [
+            "7A"
+          ]
+        }
+      ],
+      "rules_retired": []
+    }
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-26",
+    "words_solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 7
+    },
+    "personas_on_target": 1,
+    "player": "2908357475f9",
+    "what_changed": {
+      "diagnosis": "The puzzle hit the target overall – each reader solved 5‑7 of the 8 entries – but two clues were overly vague, letting readers who had read the story choose a different, plausible answer (PACKERS and MANOJ). This ambiguity caused unnecessary misses, showing the clues need tighter specificity.",
+      "solve_chances_before": {
+        "read the full story": 0.63,
+        "did not read it, headlines give the answer": 0.44,
+        "did not read it, headlines do not help": 0.36
+      },
+      "solve_chances_after": {
+        "read the full story": 0.71,
+        "did not read it, headlines give the answer": 0.7,
+        "did not read it, headlines do not help": 0.32
+      },
+      "rules_added": [],
+      "rules_retired": []
+    }
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-27",
+    "words_solved": {
+      "sports_fan": 7,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 7
+    },
+    "personas_on_target": 1,
+    "player": "2908357475f9",
+    "what_changed": {
+      "diagnosis": "The puzzle was too easy for the readers who read the relevant stories; sports_fan and current_affairs_fan each solved 7 of 8 entries, exceeding the target of 5‑6 solves. The medium and oblique clues for story‑specific entries were overly transparent, while the clue for AUSAR relied on a little‑known name without sufficient context, leading to incorrect guesses.",
+      "solve_chances_before": {
+        "read the full story": 0.71,
+        "did not read it, headlines give the answer": 0.7,
+        "did not read it, headlines do not help": 0.32
+      },
+      "solve_chances_after": {
+        "read the full story": 0.78,
+        "did not read it, headlines give the answer": 0.79,
+        "did not read it, headlines do not help": 0.28
+      },
+      "rules_added": [
+        {
+          "id": "R3.1",
+          "text": "Limit the use of story‑specific phrasing in clues to at most one per theme to prevent all‑story readers from solving every entry.",
+          "evidence": [
+            "2D",
+            "4D",
+            "5A",
+            "8A"
+          ]
+        },
+        {
+          "id": "R3.2",
+          "text": "When a clue references a relatively obscure proper name, add an additional descriptive element that distinguishes it from similar names.",
+          "evidence": [
+            "6A"
+          ]
+        },
+        {
+          "id": "R3.3",
+          "text": "Include a brief explanatory parenthetical for niche technical terms used in clues to reduce plausible but wrong answers.",
+          "evidence": [
+            "6A"
+          ]
+        }
+      ],
+      "rules_retired": [
+        {
+          "id": "R1.1",
+          "text": "Ensure that every medium‑difficulty clue includes at least one phrase directly taken from the story’s headline or lede so a reader who has read the story can retrieve the answer.",
+          "evidence": [
+            "5A"
+          ],
+          "reason": "Requiring direct headline phrasing made many clues trivially solvable for story‑readers, resulting in overly high solve rates."
+        }
+      ]
+    }
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-28",
+    "words_solved": {
+      "sports_fan": 2,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 5
+    },
+    "personas_on_target": 2,
+    "player": "2908357475f9",
+    "what_changed": {
+      "diagnosis": "The puzzle was too hard for the sports fan, who only solved 2 of 8 entries, while the other two readers met the target. Most missed words were in the entertainment and current‑affairs themes and relied on story‑specific or obscure phrasing, which the sports fan could not access.",
+      "solve_chances_before": {
+        "read the full story": 0.78,
+        "did not read it, headlines give the answer": 0.79,
+        "did not read it, headlines do not help": 0.28
+      },
+      "solve_chances_after": {
+        "read the full story": 0.84,
+        "did not read it, headlines give the answer": 0.72,
+        "did not read it, headlines do not help": 0.25
+      },
+      "rules_added": [
+        {
+          "id": "R4.1",
+          "text": "Include at least two clues per theme that can be solved without any story knowledge, using a clear, generic definition.",
+          "evidence": [
+            "1D",
+            "2D",
+            "3D",
+            "4A",
+            "6A",
+            "8A"
+          ]
+        },
+        {
+          "id": "R4.2",
+          "text": "Structure each clue so that a straightforward definition appears before any anecdotal or story‑specific detail, to anchor non‑story readers.",
+          "evidence": [
+            "1D",
+            "2D",
+            "4A"
+          ]
+        },
+        {
+          "id": "R4.3",
+          "text": "Avoid multi‑part or overly long clues that obscure the core definition, especially for entries not read by the solver.",
+          "evidence": [
+            "2D",
+            "4A"
+          ]
+        }
+      ],
+      "rules_retired": [
+        {
+          "id": "R3.1",
+          "text": "Limit the use of story‑specific phrasing in clues to at most one per theme to prevent all‑story readers from solving every entry.",
+          "evidence": [
+            "2D",
+            "4D",
+            "5A",
+            "8A"
+          ],
+          "reason": "Limiting story‑specific phrasing per theme did not prevent the imbalance; many clues remained too dependent on story context, causing the sports fan to miss most non‑sports entries."
+        }
+      ]
+    }
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-29",
+    "words_solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
+    },
+    "personas_on_target": 3,
+    "player": "2908357475f9",
+    "what_changed": {
+      "diagnosis": "All three readers solved the target 5‑6 entries, but the sports fan mis‑spelled GRAEME despite reading the story, indicating the clue was insufficiently distinctive. No other systematic failures were observed.",
+      "solve_chances_before": {
+        "read the full story": 0.84,
+        "did not read it, headlines give the answer": 0.72,
+        "did not read it, headlines do not help": 0.25
+      },
+      "solve_chances_after": {
+        "read the full story": 0.86,
+        "did not read it, headlines give the answer": 0.77,
+        "did not read it, headlines do not help": 0.27
+      },
+      "rules_added": [
+        {
+          "id": "R5.1",
+          "text": "When a clue leads to an uncommon proper name, add a unique qualifier (e.g., role, nationality, era) that singles out that individual and reduces plausible alternative spellings.",
+          "evidence": [
+            "7A"
+          ]
+        },
+        {
+          "id": "R5.2",
+          "text": "For clues that use numeric statistics (e.g., win‑loss records), accompany the numbers with a specific, story‑mentioned detail that uniquely identifies the subject.",
+          "evidence": [
+            "7A"
+          ]
+        }
+      ],
+      "rules_retired": [
+        {
+          "id": "R4.3",
+          "text": "Avoid multi‑part or overly long clues that obscure the core definition, especially for entries not read by the solver.",
+          "evidence": [
+            "2D",
+            "4A"
+          ],
+          "reason": "The pilot showed no issues arising from clue length or multipart structure, so the rule does not demonstrably improve fairness or fun."
+        }
+      ]
+    }
+  }
+]

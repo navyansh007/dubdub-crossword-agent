@@ -1,0 +1,256 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-28",
+  "grid": [
+    "LANGLEY#G",
+    "#P##U###O",
+    "#P##D#C#D",
+    "#L##H#O#A",
+    "#E##I#L#V",
+    "K##KAMADA",
+    "I###N###R",
+    "NANDAMURI",
+    "G########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "LANGLEY",
+      "clue": "Physiotherapist appointed to head of sports science in Bengaluru.",
+      "topic": "sports",
+      "source": {
+        "title": "BCCI Picks Ben Langley As Head Of Sports Science And Medicine At Bengaluru Centre Of Excellence",
+        "url": "https://allindia.news/news/bcci-picks-ben-langley-as-head-of-sports-science-and-medicine/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "APPLE",
+      "clue": "Tech giant whose iPhone users got a fresh warning.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "CERT-In warns Apple users again as flaw actively exploited",
+        "url": "https://allindia.news/news/cert-in-warns-apple-users-again-as-flaw-actively-exploited/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "LUDHIANA",
+      "clue": "Final Indian concert stop for Diljit in 2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Diljit Dosanjh Shares Snowy Seoul Break Before Ludhiana Show",
+        "url": "https://allindia.news/news/diljit-dosanjh-shares-snowy-seoul-break-before-ludhiana-show/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "GODAVARI",
+      "clue": "River suggested for drought‑prone Rayalaseema cooperation.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Congress minister says BRS left Telangana only 37% of Krishna waters",
+        "url": "https://allindia.news/news/congress-minister-says-brs-left-telangana-only-37-of-krishna-waters/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "COLA",
+      "clue": "Adjustment that lifts benefits by a few percent.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SSI payments early on December 31, 2026 as January 2027 Social Security dates and 3.6% COLA announced",
+        "url": "https://allindia.news/news/ssi-payments-early-on-december-31-2026-as-january-2027-social-security/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "answer": "KING",
+      "clue": "Monarch who also heads a 2026 action blockbuster",
+      "topic": "entertainment",
+      "source": {
+        "title": "King earns about $13.4 million overseas in opening weekend",
+        "url": "https://allindia.news/news/king-earns-about-13-4-million-overseas-in-opening-weekend/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "KAMADA",
+      "clue": "Crystal Palace midfielder who assisted the late goal.",
+      "topic": "sports",
+      "source": {
+        "title": "Late Disasi Header Earns Crystal Palace 1-1 Draw Against Arsenal",
+        "url": "https://allindia.news/news/late-disasi-header-earns-crystal-palace-1-1-draw-against-arsenal/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "NANDAMURI",
+      "clue": "Family name of the Telugu star in Dada",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dada Box Office Day 5: Balakrishna Film Collects Slowly, Close To Rs 25 Crore Net",
+        "url": "https://allindia.news/news/dada-box-office-day-5-balakrishna-film-collects-slowly-close-to-rs/",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "APPLE"
+        },
+        {
+          "word": "5D",
+          "guess": "COLA"
+        },
+        {
+          "word": "6D",
+          "guess": "KING"
+        },
+        {
+          "word": "7A",
+          "guess": "KAMADA"
+        },
+        {
+          "word": "8A",
+          "guess": "NAGARJUNA"
+        },
+        {
+          "word": "1A",
+          "guess": "LANGLEY"
+        },
+        {
+          "word": "8A",
+          "guess": "NATARAJAN"
+        },
+        {
+          "word": "8A",
+          "guess": "NANDAMURI"
+        },
+        {
+          "word": "3D",
+          "guess": "LUDHIANA"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "APPLE"
+        },
+        {
+          "word": "3D",
+          "guess": "LUDHIANA"
+        },
+        {
+          "word": "6D",
+          "guess": "KING"
+        },
+        {
+          "word": "8A",
+          "guess": "NANDAMURI"
+        },
+        {
+          "word": "4D",
+          "guess": "GODAVARI"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "APPLE"
+        },
+        {
+          "word": "5D",
+          "guess": "COLA"
+        },
+        {
+          "word": "4D",
+          "guess": "GODAVARI"
+        },
+        {
+          "word": "6D",
+          "guess": "KING"
+        },
+        {
+          "word": "1A",
+          "guess": "LANGLEY"
+        },
+        {
+          "word": "8A",
+          "guess": "NANDAMURI"
+        },
+        {
+          "word": "3D",
+          "guess": "LUDHIANA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

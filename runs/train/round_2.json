@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-26",
+  "grid": [
+    "#P#######",
+    "MANOJ##M#",
+    "#C#####E#",
+    "#K#P#B#G#",
+    "#E#U#R#H#",
+    "#RENDU#N#",
+    "#S#E#IRAQ",
+    "#####N###",
+    "###YASH##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "PACKERS",
+      "clue": "Wisconsin squad known for green helmets.",
+      "topic": "sports",
+      "source": {
+        "title": "Packers coach says penalties proved costly in Bears defeat",
+        "url": "https://allindia.news/news/packers-coach-says-penalties-proved-costly-in-bears-defeat/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "MANOJ",
+      "clue": "His given name is also a common Indian male name.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Jarange may shift Maratha quota protest to Mumbai, says fight is statewide",
+        "url": "https://allindia.news/news/jarange-may-shift-maratha-quota-protest-to-mumbai-says-fight-is-statewide/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "MEGHNA",
+      "clue": "First‑time mother who hit the target for gold.",
+      "topic": "sports",
+      "source": {
+        "title": "Meghna Sajjanar wins national 10m air rifle title months after giving birth",
+        "url": "https://allindia.news/news/meghna-sajjanar-wins-national-10m-air-rifle-title-months-after-giving-birth/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "PUNE",
+      "clue": "City where the national shooting championships were held.",
+      "topic": "sports",
+      "source": {
+        "title": "Meghna Sajjanar wins national 10m air rifle title months after giving birth",
+        "url": "https://allindia.news/news/meghna-sajjanar-wins-national-10m-air-rifle-title-months-after-giving-birth/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "BRUINS",
+      "clue": "Boston team with historic NHL roots.",
+      "topic": "sports",
+      "source": {
+        "title": "NHL Rumours: Bruins Seen as Possible Fit for Nikita Kucherov After Contract Dispute",
+        "url": "https://allindia.news/news/nhl-rumours-bruins-seen-as-possible-fit-for-nikita-kucherov-after-contract/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "RENDU",
+      "clue": "Telugu version title translating to \"two skies\"",
+      "topic": "entertainment",
+      "source": {
+        "title": "Irandu Vaanam Opens With Rs 2.75 Crore On Day 1 At India Box Office",
+        "url": "https://allindia.news/news/irandu-vaanam-opens-with-rs-2-75-crore-on-day-1/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "IRAQ",
+      "clue": "Land of ancient Mesopotamia issuing a tough reply.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Iraq vows 'iron fist' reply after pro-Iran group threatens US embassy",
+        "url": "https://allindia.news/news/iraq-vows-iron-fist-reply-after-pro-iran-group-threatens-us-embassy/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "YASH",
+      "clue": "Kannada star who played a superhero in \"KGF\"",
+      "topic": "entertainment",
+      "source": {
+        "title": "Yash and Sai Pallavi lead 2026 Indian actor box office list",
+        "url": "https://allindia.news/news/yash-and-sai-pallavi-lead-2026-indian-actor-box-office-list/",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "MEGHNA"
+        },
+        {
+          "word": "4D",
+          "guess": "PUNE"
+        },
+        {
+          "word": "5D",
+          "guess": "BRUINS"
+        },
+        {
+          "word": "7A",
+          "guess": "IRAQ"
+        },
+        {
+          "word": "8A",
+          "guess": "YASH"
+        },
+        {
+          "word": "1D",
+          "guess": "BADGERS"
+        },
+        {
+          "word": "2A",
+          "guess": "KIRAN"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BADGERS"
+        },
+        {
+          "word": "5D",
+          "guess": "BRUINS"
+        },
+        {
+          "word": "3D",
+          "guess": "MEGHNA"
+        },
+        {
+          "word": "7A",
+          "guess": "IRAQ"
+        },
+        {
+          "word": "8A",
+          "guess": "YASH"
+        },
+        {
+          "word": "6A",
+          "guess": "RENDU"
+        },
+        {
+          "word": "1D",
+          "guess": "PACKERS"
+        },
+        {
+          "word": "4D",
+          "guess": "PUNE"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "IRAQ"
+        },
+        {
+          "word": "1D",
+          "guess": "PACKERS"
+        },
+        {
+          "word": "3D",
+          "guess": "MEGHNA"
+        },
+        {
+          "word": "5D",
+          "guess": "BRUINS"
+        },
+        {
+          "word": "8A",
+          "guess": "YASH"
+        },
+        {
+          "word": "2A",
+          "guess": "MANOJ"
+        },
+        {
+          "word": "4D",
+          "guess": "PUNE"
+        },
+        {
+          "word": "6A",
+          "guess": "RANGU"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

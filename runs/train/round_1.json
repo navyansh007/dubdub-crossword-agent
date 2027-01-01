@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-25",
+  "grid": [
+    "#######R#",
+    "###TAIWAN",
+    "#K#####M#",
+    "MAHI#AKAL",
+    "#Y##H##Y#",
+    "DANGAL#A#",
+    "#L##R##N#",
+    "##DEROZAN",
+    "####Y####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "RAMAYANA",
+      "clue": "My title shares name with ancient Indian epic, now a box‑office titan.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ramayana Slows On Day 51 But Crosses Rs 1,100 Crore Net In India",
+        "url": "https://allindia.news/news/ramayana-slows-on-day-51-but-crosses-rs-1-100-crore-net/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "TAIWAN",
+      "clue": "Island nation that urged vessels to ignore China's maritime orders.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Taiwan tells ships to ignore China's sea traffic orders near island",
+        "url": "https://allindia.news/news/taiwan-tells-ships-to-ignore-chinas-sea-traffic-orders-near-island/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "KAYAL",
+      "clue": "She works at community radio station in hilltop Poombarai.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Irandu Vaanam reviews praise Mamitha Baiju and Vishnu Vishal in gentle sci-fi romance",
+        "url": "https://allindia.news/news/irandu-vaanam-reviews-praise-mamitha-baiju-and-vishnu-vishal-in-gentle-sci/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "MAHI",
+      "clue": "Short name often used for the former India captain.",
+      "topic": "sports",
+      "source": {
+        "title": "MS Dhoni dresses as Santa for Christmas with Sakshi and Ziva",
+        "url": "https://allindia.news/news/ms-dhoni-dresses-as-santa-for-christmas-with-sakshi-and-ziva/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 6,
+      "answer": "AKAL",
+      "clue": "Word appearing in the title of the Jathedar who condemned the haircut contest.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Akal Takht Jathedar Condemns Hair-Cutting Contest At Jalandhar School",
+        "url": "https://allindia.news/news/akal-takht-jathedar-condemns-hair-cutting-contest-at-jalandhar-school/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "HARRY",
+      "clue": "Played by Dominic McLaughlin in adaptation of Rowling's work.",
+      "topic": "entertainment",
+      "source": {
+        "title": "OTT Releases This Christmas: Harry Potter Series, Haiwaan, Mission: Cross 2 Lead Weekend Watchlist",
+        "url": "https://allindia.news/news/ott-releases-this-christmas-harry-potter-series-haiwaan-mission-cross-2-lead/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "DANGAL",
+      "clue": "Title translates to 'wrestling', a record holder.",
+      "topic": "entertainment",
+      "source": {
+        "title": "King Opens Big on Day 1, But Ramayana Earned More in India",
+        "url": "https://allindia.news/news/king-opens-big-on-day-1-but-ramayana-earned-more-in-india/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "DEROZAN",
+      "clue": "Denver player who walked out during a 132‑110 victory over Lakers.",
+      "topic": "sports",
+      "source": {
+        "title": "DeMar DeRozan And Nuggets Explore Split After Guard Walks Out Of Lakers Game",
+        "url": "https://allindia.news/news/demar-derozan-and-nuggets-explore-split-after-guard-walks-out-of-lakers/",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "TAIWAN"
+        },
+        {
+          "word": "8A",
+          "guess": "DEROZAN"
+        },
+        {
+          "word": "1D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "4A",
+          "guess": "MAHI"
+        },
+        {
+          "word": "6D",
+          "guess": "HARRY"
+        },
+        {
+          "word": "5A",
+          "guess": "KHAT"
+        },
+        {
+          "word": "3D",
+          "guess": "RADIO"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "3D",
+          "guess": "KAYAL"
+        },
+        {
+          "word": "6D",
+          "guess": "HARRY"
+        },
+        {
+          "word": "2A",
+          "guess": "TAIWAN"
+        },
+        {
+          "word": "8A",
+          "guess": "DEROZAN"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "JAMES"
+        },
+        {
+          "word": "2A",
+          "guess": "TAIWAN"
+        },
+        {
+          "word": "1D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "7A",
+          "guess": "KUSHTI"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 2
+    }
+  ]
+}

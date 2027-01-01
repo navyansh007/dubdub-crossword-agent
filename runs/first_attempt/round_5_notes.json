@@ -1,0 +1,258 @@
+{
+  "1A": {
+    "level": "direct",
+    "in_headline": false,
+    "features": {
+      "sports_fan": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.14285714285714285
+      ],
+      "entertainment_fan": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.14285714285714285
+      ],
+      "current_affairs_fan": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.14285714285714285
+      ]
+    },
+    "predicted": {
+      "sports_fan": 0.74,
+      "entertainment_fan": 0.3,
+      "current_affairs_fan": 0.3
+    }
+  },
+  "2D": {
+    "level": "oblique",
+    "in_headline": true,
+    "features": {
+      "sports_fan": [
+        1.0,
+        0.0,
+        1.0,
+        -1.0,
+        0.6666666666666666
+      ],
+      "entertainment_fan": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0,
+        0.6666666666666666
+      ],
+      "current_affairs_fan": [
+        1.0,
+        0.0,
+        1.0,
+        -1.0,
+        0.6666666666666666
+      ]
+    },
+    "predicted": {
+      "sports_fan": 0.751,
+      "entertainment_fan": 0.895,
+      "current_affairs_fan": 0.751
+    }
+  },
+  "3A": {
+    "level": "oblique",
+    "in_headline": true,
+    "features": {
+      "sports_fan": [
+        1.0,
+        0.0,
+        1.0,
+        -1.0,
+        0.3333333333333333
+      ],
+      "entertainment_fan": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0,
+        0.3333333333333333
+      ],
+      "current_affairs_fan": [
+        1.0,
+        0.0,
+        1.0,
+        -1.0,
+        0.3333333333333333
+      ]
+    },
+    "predicted": {
+      "sports_fan": 0.766,
+      "entertainment_fan": 0.905,
+      "current_affairs_fan": 0.766
+    }
+  },
+  "4D": {
+    "level": "direct",
+    "in_headline": false,
+    "features": {
+      "sports_fan": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.42857142857142855
+      ],
+      "entertainment_fan": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.42857142857142855
+      ],
+      "current_affairs_fan": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.42857142857142855
+      ]
+    },
+    "predicted": {
+      "sports_fan": 0.291,
+      "entertainment_fan": 0.736,
+      "current_affairs_fan": 0.291
+    }
+  },
+  "5A": {
+    "level": "direct",
+    "in_headline": false,
+    "features": {
+      "sports_fan": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.1111111111111111
+      ],
+      "entertainment_fan": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.1111111111111111
+      ],
+      "current_affairs_fan": [
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.1111111111111111
+      ]
+    },
+    "predicted": {
+      "sports_fan": 0.301,
+      "entertainment_fan": 0.301,
+      "current_affairs_fan": 0.74
+    }
+  },
+  "6D": {
+    "level": "oblique",
+    "in_headline": true,
+    "features": {
+      "sports_fan": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0,
+        0.3333333333333333
+      ],
+      "entertainment_fan": [
+        1.0,
+        0.0,
+        1.0,
+        -1.0,
+        0.3333333333333333
+      ],
+      "current_affairs_fan": [
+        1.0,
+        0.0,
+        1.0,
+        -1.0,
+        0.3333333333333333
+      ]
+    },
+    "predicted": {
+      "sports_fan": 0.905,
+      "entertainment_fan": 0.766,
+      "current_affairs_fan": 0.766
+    }
+  },
+  "7D": {
+    "level": "oblique",
+    "in_headline": true,
+    "features": {
+      "sports_fan": [
+        1.0,
+        0.0,
+        1.0,
+        -1.0,
+        0.3333333333333333
+      ],
+      "entertainment_fan": [
+        1.0,
+        0.0,
+        1.0,
+        -1.0,
+        0.3333333333333333
+      ],
+      "current_affairs_fan": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0,
+        0.3333333333333333
+      ]
+    },
+    "predicted": {
+      "sports_fan": 0.766,
+      "entertainment_fan": 0.766,
+      "current_affairs_fan": 0.905
+    }
+  },
+  "8A": {
+    "level": "oblique",
+    "in_headline": true,
+    "features": {
+      "sports_fan": [
+        1.0,
+        0.0,
+        1.0,
+        -1.0,
+        0.42857142857142855
+      ],
+      "entertainment_fan": [
+        1.0,
+        0.0,
+        1.0,
+        -1.0,
+        0.42857142857142855
+      ],
+      "current_affairs_fan": [
+        1.0,
+        1.0,
+        0.0,
+        -1.0,
+        0.42857142857142855
+      ]
+    },
+    "predicted": {
+      "sports_fan": 0.763,
+      "entertainment_fan": 0.763,
+      "current_affairs_fan": 0.903
+    }
+  }
+}

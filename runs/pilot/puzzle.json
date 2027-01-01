@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "pilot",
+  "news_date": "2026-12-24",
+  "grid": [
+    "####C####",
+    "THARUN###",
+    "A###F###F",
+    "N#L#F#A#A",
+    "M#E#E#U#R",
+    "A#B#MEDHA",
+    "Y#R###I#H",
+    "#TORONTO#",
+    "##N###S##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "CUFFEM",
+      "clue": "Streamer who questioned the authenticity of a gym clip's weight.",
+      "topic": "sports",
+      "source": {
+        "title": "Cuffem doubts 225-pound bench press in DJ Akademiks gym clip",
+        "url": "https://allindia.news/news/cuffem-doubts-225-pound-bench-press-in-dj-akademiks-gym-clip/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "THARUN",
+      "clue": "Director of Athimanoharam, also credited for Thudarum.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mohanlal Film Athimanoharam Starts Strong on Day 1",
+        "url": "https://allindia.news/news/mohanlal-film-athimanoharam-starts-strong-on-day-1/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "TANMAY",
+      "clue": "Comedian who named the actress on Koffee With Karan Season 9.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Medha Shankr Accepts Tanmay Bhat's Apology After Koffee With Karan 9 Remark",
+        "url": "https://allindia.news/news/medha-shankr-accepts-tanmay-bhats-apology-after-koffee-with-karan-9-remark/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "FARAH",
+      "clue": "She explained preferring her own control over projects on a video‑sharing site.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Farah Khan Says Bollywood Is 'Filled With Fools', Explains Why She Chooses YouTube Over Films",
+        "url": "https://allindia.news/news/farah-khan-says-bollywood-is-filled-with-fools-explains-why-she-chooses/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "LEBRON",
+      "clue": "Stated nothing will change with Nike despite fan backlash.",
+      "topic": "sports",
+      "source": {
+        "title": "Fans Slam LeBron James for Staying With Nike After Kevin Durant's Exit",
+        "url": "https://allindia.news/news/fans-slam-lebron-james-for-staying-with-nike-after-kevin-durants-exit/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "AUDITS",
+      "clue": "Expert examinations proposed for platform decision systems.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Company policies cannot override Constitution, says IT minister to Big Tech",
+        "url": "https://allindia.news/news/company-policies-cannot-override-constitution-says-it-minister-to-big-tech/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "MEDHA",
+      "clue": "Actress named by Tanmay Bhat as someone who should not act on Koffee With Karan.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Medha Shankr Accepts Tanmay Bhat's Apology After Koffee With Karan 9 Remark",
+        "url": "https://allindia.news/news/medha-shankr-accepts-tanmay-bhats-apology-after-koffee-with-karan-9-remark/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "TORONTO",
+      "clue": "Canadian club set to clash with Montreal on Boxing Day.",
+      "topic": "sports",
+      "source": {
+        "title": "NHL Keeps Its 55-Year Christmas Break With No Games On December 25",
+        "url": "https://allindia.news/news/nhl-keeps-its-55-year-christmas-break-with-no-games-on-december/",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CUFFEM"
+        },
+        {
+          "word": "7A",
+          "guess": "TORONTO"
+        },
+        {
+          "word": "4D",
+          "guess": "LEBRON"
+        },
+        {
+          "word": "2D",
+          "guess": "TANMAY"
+        },
+        {
+          "word": "3D",
+          "guess": "FARAH"
+        },
+        {
+          "word": "2A",
+          "guess": "THARUN"
+        },
+        {
+          "word": "6A",
+          "guess": "MEERA"
+        },
+        {
+          "word": "5D",
+          "guess": "AUDITS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "TANMAY"
+        },
+        {
+          "word": "6A",
+          "guess": "MEDHA"
+        },
+        {
+          "word": "2A",
+          "guess": "THARUN"
+        },
+        {
+          "word": "3D",
+          "guess": "FARAH"
+        },
+        {
+          "word": "4D",
+          "guess": "LEBRON"
+        },
+        {
+          "word": "1D",
+          "guess": "CUFFEM"
+        },
+        {
+          "word": "7A",
+          "guess": "TORONTO"
+        },
+        {
+          "word": "5D",
+          "guess": "AUDITS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CUFFEM"
+        },
+        {
+          "word": "7A",
+          "guess": "RANGERS"
+        },
+        {
+          "word": "4D",
+          "guess": "LEBRON"
+        },
+        {
+          "word": "2D",
+          "guess": "MCSTAN"
+        },
+        {
+          "word": "7A",
+          "guess": "TORONTO"
+        },
+        {
+          "word": "5D",
+          "guess": "AUDITS"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

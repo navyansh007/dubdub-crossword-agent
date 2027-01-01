@@ -1,0 +1,256 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-26",
+  "grid": [
+    "######I##",
+    "####H#R#V",
+    "T##KERALA",
+    "A#M#D#Q#R",
+    "I#E#M###M",
+    "MEGHANA#A",
+    "U#H#N####",
+    "R#N######",
+    "#WADALA##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "IRAQ",
+      "clue": "Nation that vowed to strike anyone threatening its security in December 2026.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Iraq vows 'iron fist' reply after pro-Iran group threatens US embassy",
+        "url": "https://allindia.news/news/iraq-vows-iron-fist-reply-after-pro-iran-group-threatens-us-embassy/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "HEDMAN",
+      "clue": "Veteran defenseman who switched to forward and scored twice.",
+      "topic": "sports",
+      "source": {
+        "title": "Victor Hedman moves from defence to forward and scores twice for Tampa Bay",
+        "url": "https://allindia.news/news/victor-hedman-moves-from-defence-to-forward-and-scores-twice-for-tampa/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "VARMA",
+      "clue": "He works on his bowling to aid the team.",
+      "topic": "sports",
+      "source": {
+        "title": "Tilak Varma Aims For 2027 World Cup Spot After ODI Recall For Zimbabwe Series",
+        "url": "https://allindia.news/news/tilak-varma-aims-for-2027-world-cup-spot-after-odi-recall/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "TAIMUR",
+      "clue": "First child of the actress who penned a red‑ink holiday greeting.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Taimur And Jeh's Handwritten Letters Make Kareena Kapoor's Christmas Special",
+        "url": "https://allindia.news/news/taimur-and-jehs-handwritten-letters-make-kareena-kapoors-christmas-special/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "KERALA",
+      "clue": "Region that added 9.50 crore gross on the second day.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Athimanoharam Box Office: Mohanlal Film Crosses Rs 41 Crore Worldwide in Two Days",
+        "url": "https://allindia.news/news/athimanoharam-box-office-mohanlal-film-crosses-rs-41-crore-worldwide-in-two/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "MEGHNA",
+      "clue": "She won with 253 points, nine months after giving birth.",
+      "topic": "sports",
+      "source": {
+        "title": "Meghna Sajjanar wins national 10m air rifle title months after giving birth",
+        "url": "https://allindia.news/news/meghna-sajjanar-wins-national-10m-air-rifle-title-months-after-giving-birth/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "MEGHANA",
+      "clue": "She won the 10m air rifle event in Pune post‑birth.",
+      "topic": "sports",
+      "source": {
+        "title": "Mom on a mission: Meghana Sajjanar wins national air rifle gold after giving birth",
+        "url": "https://allindia.news/news/mom-on-a-mission-meghana-sajjanar-wins-national-air-rifle-gold-after/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "WADALA",
+      "clue": "Area served by the upcoming driverless train service in Mumbai.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "First driverless trainset for Mumbai Metro Lines 4 and 4A rolled out",
+        "url": "https://allindia.news/news/first-driverless-trainset-for-mumbai-metro-lines-4-and-4a-rolled-out/",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "HEDMAN"
+        },
+        {
+          "word": "6D",
+          "guess": "HEDMAN"
+        },
+        {
+          "word": "3D",
+          "guess": "TILAK"
+        },
+        {
+          "word": "6D",
+          "guess": "MEGHNA"
+        },
+        {
+          "word": "1D",
+          "guess": "IRAQ"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "IRAQ"
+        },
+        {
+          "word": "2D",
+          "guess": "VICTOR"
+        },
+        {
+          "word": "5A",
+          "guess": "KERALA"
+        },
+        {
+          "word": "4D",
+          "guess": "TAIMUR"
+        },
+        {
+          "word": "6D",
+          "guess": "MEGHNA"
+        },
+        {
+          "word": "2D",
+          "guess": "HEDMAN"
+        },
+        {
+          "word": "8A",
+          "guess": "BANDRA"
+        },
+        {
+          "word": "3D",
+          "guess": "SABER"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "HEDMAN"
+        },
+        {
+          "word": "1D",
+          "guess": "IRAQ"
+        },
+        {
+          "word": "6D",
+          "guess": "SAJJAN"
+        },
+        {
+          "word": "8A",
+          "guess": "WADALA"
+        },
+        {
+          "word": "4D",
+          "guess": "PARISA"
+        },
+        {
+          "word": "6D",
+          "guess": "MEGHNA"
+        },
+        {
+          "word": "3D",
+          "guess": "TRAIN"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

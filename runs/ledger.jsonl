@@ -1,0 +1,663 @@
+{"id": "ef605e2f7e8d429c95c952aaee806f19", "stage": "pilot", "model": "openai/gpt-oss-120b", "usd": 0.00870858, "state": "reserved"}
+{"id": "c58cc8272551460cb9ddc04d8f99f2c7", "stage": "pilot", "model": "openai/gpt-oss-120b", "usd": 0.008903610000000001, "state": "reserved"}
+{"id": "d7daf02696c74a3a82ee8123fb1e7b7e", "stage": "pilot", "model": "openai/gpt-oss-120b", "usd": 0.0086769, "state": "reserved"}
+{"id": "d7daf02696c74a3a82ee8123fb1e7b7e", "stage": "pilot", "model": "openai/gpt-oss-120b", "usd": 0.00246619, "state": "done", "tokens_in": 3280, "tokens_out": 1949}
+{"id": "ef605e2f7e8d429c95c952aaee806f19", "stage": "pilot", "model": "openai/gpt-oss-120b", "usd": 0.002389, "state": "done", "tokens_in": 3272, "tokens_out": 1844}
+{"id": "4054dba09b924682bf34422388c27627", "stage": "pilot", "model": "openai/gpt-oss-120b", "usd": 0.006768, "state": "reserved"}
+{"id": "5506ed22e356430d8befcb832a650a08", "stage": "pilot", "model": "openai/gpt-oss-120b", "usd": 0.00721383, "state": "reserved"}
+{"id": "c58cc8272551460cb9ddc04d8f99f2c7", "stage": "pilot", "model": "openai/gpt-oss-120b", "usd": 0.00250067, "state": "done", "tokens_in": 3122, "tokens_out": 2071}
+{"id": "bd2717bb8e524b749580e9290191544c", "stage": "pilot", "model": "openai/gpt-oss-120b", "usd": 0.00717654, "state": "reserved"}
+{"id": "4054dba09b924682bf34422388c27627", "stage": "pilot", "model": "openai/gpt-oss-120b", "usd": 0.00249771, "state": "done", "tokens_in": 3638, "tokens_out": 1827}
+{"id": "bd2717bb8e524b749580e9290191544c", "stage": "pilot", "model": "openai/gpt-oss-120b", "usd": 0.00272163, "state": "done", "tokens_in": 3684, "tokens_out": 2121}
+{"id": "5506ed22e356430d8befcb832a650a08", "stage": "pilot", "model": "openai/gpt-oss-120b", "usd": 0.00339665, "state": "done", "tokens_in": 4217, "tokens_out": 2824}
+{"id": "f211fe049457442baa7f19d1791c467a", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.00275342, "state": "reserved"}
+{"id": "1a3e2acf598d4dab9e6aa9664ca41d0b", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.00272758, "state": "reserved"}
+{"id": "add3df868fd04f61a42d2509bf5abbce", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.0028515100000000002, "state": "reserved"}
+{"id": "f211fe049457442baa7f19d1791c467a", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.0008116000000000001, "state": "done", "tokens_in": 3584, "tokens_out": 562}
+{"id": "daa305c9aee649c4a25e2b7ade7707e3", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.0027337, "state": "reserved"}
+{"id": "add3df868fd04f61a42d2509bf5abbce", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.0010018800000000001, "state": "done", "tokens_in": 3456, "tokens_out": 1151}
+{"id": "f54f47ddd9124e599a048b3582025492", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.00282669, "state": "reserved"}
+{"id": "daa305c9aee649c4a25e2b7ade7707e3", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.0007802900000000001, "state": "done", "tokens_in": 3529, "tokens_out": 501}
+{"id": "64e04c859ae24d1e97bc1381c6f355c5", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.00272775, "state": "reserved"}
+{"id": "1a3e2acf598d4dab9e6aa9664ca41d0b", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.0013083600000000002, "state": "done", "tokens_in": 3552, "tokens_out": 1957}
+{"id": "dc483423ca8244cb94c68aad50d0294b", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.0026944300000000003, "state": "reserved"}
+{"id": "64e04c859ae24d1e97bc1381c6f355c5", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.0008398500000000001, "state": "done", "tokens_in": 3513, "tokens_out": 674}
+{"id": "f54f47ddd9124e599a048b3582025492", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.0009579200000000001, "state": "done", "tokens_in": 3388, "tokens_out": 1061}
+{"id": "dc483423ca8244cb94c68aad50d0294b", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.00078398, "state": "done", "tokens_in": 3466, "tokens_out": 541}
+{"id": "61dc10ad51f94231afb258542908af7a", "stage": "pilot", "model": "openai/gpt-oss-120b", "usd": 0.0123292, "state": "reserved"}
+{"id": "3f9488486587440da9d234c33e8a312d", "stage": "pilot", "model": "openai/gpt-oss-120b", "usd": 0.012297520000000001, "state": "reserved"}
+{"id": "48dc335d85e64d82b5434c97ab9aadd1", "stage": "pilot", "model": "openai/gpt-oss-120b", "usd": 0.012524229999999999, "state": "reserved"}
+{"id": "48dc335d85e64d82b5434c97ab9aadd1", "stage": "pilot", "model": "openai/gpt-oss-120b", "usd": 0.00580192, "state": "done", "tokens_in": 3274, "tokens_out": 6650}
+{"id": "a9c47e3a263147e8980d378beeec8759", "stage": "pilot", "model": "openai/gpt-oss-120b", "usd": 0.01162662, "state": "reserved"}
+{"id": "61dc10ad51f94231afb258542908af7a", "stage": "pilot", "model": "openai/gpt-oss-120b", "usd": 0.00617021, "state": "done", "tokens_in": 3424, "tokens_out": 7099}
+{"id": "0ce911a1baab49399ff9252bb5de1e96", "stage": "pilot", "model": "openai/gpt-oss-120b", "usd": 0.011525309999999999, "state": "reserved"}
+{"id": "3f9488486587440da9d234c33e8a312d", "stage": "pilot", "model": "openai/gpt-oss-120b", "usd": 0.00728258, "state": "done", "tokens_in": 3432, "tokens_out": 8662}
+{"id": "0c48e173986d40b6a62ccad93c249e34", "stage": "pilot", "model": "openai/gpt-oss-120b", "usd": 0.011650049999999999, "state": "reserved"}
+{"id": "0ce911a1baab49399ff9252bb5de1e96", "stage": "pilot", "model": "openai/gpt-oss-120b", "usd": 0.00526829, "state": "done", "tokens_in": 4370, "tokens_out": 5389}
+{"id": "0c48e173986d40b6a62ccad93c249e34", "stage": "pilot", "model": "openai/gpt-oss-120b", "usd": 0.00531453, "state": "done", "tokens_in": 4622, "tokens_out": 5337}
+{"id": "a9c47e3a263147e8980d378beeec8759", "stage": "pilot", "model": "openai/gpt-oss-120b", "usd": 0.006814590000000001, "state": "done", "tokens_in": 3933, "tokens_out": 7770}
+{"id": "3702679135c94ddf97713c66e68b3cc8", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.0028595, "state": "reserved"}
+{"id": "dc842f7c9a174b4ebb005eff1c73f401", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.00273557, "state": "reserved"}
+{"id": "4460fb16d58e4ddaa5ec2de73809f83c", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.0027614099999999997, "state": "reserved"}
+{"id": "3702679135c94ddf97713c66e68b3cc8", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.0008378800000000002, "state": "done", "tokens_in": 3476, "tokens_out": 686}
+{"id": "c8c2fde220094a2291d9712ad7bf93d7", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.00285338, "state": "reserved"}
+{"id": "4460fb16d58e4ddaa5ec2de73809f83c", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.00085424, "state": "done", "tokens_in": 3604, "tokens_out": 671}
+{"id": "d0fc46aa25e64f83890c2e076dcc09a4", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.00272299, "state": "reserved"}
+{"id": "dc842f7c9a174b4ebb005eff1c73f401", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.00079048, "state": "done", "tokens_in": 3572, "tokens_out": 509}
+{"id": "d3de571d716443e6bf604b9d12e4bd40", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.00269596, "state": "reserved"}
+{"id": "d0fc46aa25e64f83890c2e076dcc09a4", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.00081115, "state": "done", "tokens_in": 3503, "tokens_out": 599}
+{"id": "0769797ec7c84c7b8a5b5b62d17c8b44", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.00271755, "state": "reserved"}
+{"id": "d3de571d716443e6bf604b9d12e4bd40", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.00089797, "state": "done", "tokens_in": 3461, "tokens_out": 860}
+{"id": "c8c2fde220094a2291d9712ad7bf93d7", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.0009638100000000001, "state": "done", "tokens_in": 3465, "tokens_out": 1041}
+{"id": "6bc3efb84e88402bac2036d550c5b70e", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.0028476000000000005, "state": "reserved"}
+{"id": "0769797ec7c84c7b8a5b5b62d17c8b44", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.0006966800000000001, "state": "done", "tokens_in": 3484, "tokens_out": 290}
+{"id": "6bc3efb84e88402bac2036d550c5b70e", "stage": "pilot", "model": "openai/gpt-oss-20b", "usd": 0.0010307, "state": "done", "tokens_in": 3454, "tokens_out": 1232}
+{"id": "cd0433854fd34832bb019a3dc9d8a587", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.012127569999999999, "state": "reserved"}
+{"id": "223db1096e394440a38ba95ceeda90c8", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01262158, "state": "reserved"}
+{"id": "9258871c99a24750a8444749e673ab9f", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01246714, "state": "reserved"}
+{"id": "cd0433854fd34832bb019a3dc9d8a587", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00385973, "state": "done", "tokens_in": 3174, "tokens_out": 3961}
+{"id": "5eaa9d5b06bc4310b8705608910ee02e", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01132929, "state": "reserved"}
+{"id": "223db1096e394440a38ba95ceeda90c8", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0049903199999999995, "state": "done", "tokens_in": 4001, "tokens_out": 5169}
+{"id": "d27f76bf2d3a48579f611fd60734d80a", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01174872, "state": "reserved"}
+{"id": "9258871c99a24750a8444749e673ab9f", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.005636940000000001, "state": "done", "tokens_in": 3256, "tokens_out": 6426}
+{"id": "780b2c2afc2c43858c49e564b7f332a5", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01143258, "state": "reserved"}
+{"id": "5eaa9d5b06bc4310b8705608910ee02e", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00459208, "state": "done", "tokens_in": 4055, "tokens_out": 4583}
+{"id": "780b2c2afc2c43858c49e564b7f332a5", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00535339, "state": "done", "tokens_in": 3735, "tokens_out": 5804}
+{"id": "d27f76bf2d3a48579f611fd60734d80a", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00817417, "state": "done", "tokens_in": 4873, "tokens_out": 9248}
+{"id": "8e4fd49d07be4e26a59d4dfd6037781c", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0026634899999999997, "state": "reserved"}
+{"id": "efb490f3eb69451ea6ad06d79c379228", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00290914, "state": "reserved"}
+{"id": "8268f67202d04faa8c4da5b804dd8e1a", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00283604, "state": "reserved"}
+{"id": "efb490f3eb69451ea6ad06d79c379228", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0009643800000000001, "state": "done", "tokens_in": 4182, "tokens_out": 704}
+{"id": "c068a4cf0aab418c908ed41101ca4a02", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00286528, "state": "reserved"}
+{"id": "8e4fd49d07be4e26a59d4dfd6037781c", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00077527, "state": "done", "tokens_in": 3383, "tokens_out": 556}
+{"id": "8822837cf3a54c5886bad0416450eaa1", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0026266, "state": "reserved"}
+{"id": "8268f67202d04faa8c4da5b804dd8e1a", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00089161, "state": "done", "tokens_in": 3485, "tokens_out": 831}
+{"id": "67a53724aeee46d3b7b5de24a68743c7", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00279966, "state": "reserved"}
+{"id": "c068a4cf0aab418c908ed41101ca4a02", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00088208, "state": "done", "tokens_in": 4060, "tokens_out": 533}
+{"id": "67a53724aeee46d3b7b5de24a68743c7", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0007106400000000001, "state": "done", "tokens_in": 3384, "tokens_out": 376}
+{"id": "8822837cf3a54c5886bad0416450eaa1", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00079321, "state": "done", "tokens_in": 3281, "tokens_out": 654}
+{"id": "78f1b4efb99a44beade751c98b33e3c7", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.006317229999999999, "state": "reserved"}
+{"id": "78f1b4efb99a44beade751c98b33e3c7", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0007969300000000001, "state": "done", "tokens_in": 1081, "tokens_out": 620}
+{"id": "97c01591628343f684b415f3fb9bd26a", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01224769, "state": "reserved"}
+{"id": "ee5838a03e974bb18533e213d208b337", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.012269799999999999, "state": "reserved"}
+{"id": "c52374d5981a499cac54e53508831fa3", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01239916, "state": "reserved"}
+{"id": "c52374d5981a499cac54e53508831fa3", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00376907, "state": "done", "tokens_in": 3293, "tokens_out": 3778}
+{"id": "af953b5ff6514343afd8c50352b5f5ec", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.011562600000000001, "state": "reserved"}
+{"id": "97c01591628343f684b415f3fb9bd26a", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00593047, "state": "done", "tokens_in": 3173, "tokens_out": 6878}
+{"id": "80919321bfea4b9396d8ba0fe016ef40", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01148373, "state": "reserved"}
+{"id": "af953b5ff6514343afd8c50352b5f5ec", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.004294440000000001, "state": "done", "tokens_in": 4061, "tokens_out": 4161}
+{"id": "ee5838a03e974bb18533e213d208b337", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.009443339999999998, "state": "done", "tokens_in": 3508, "tokens_out": 11670}
+{"id": "221f4b60b0984cb5a017d9cc1bd99cde", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01157382, "state": "reserved"}
+{"id": "80919321bfea4b9396d8ba0fe016ef40", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.007344270000000001, "state": "done", "tokens_in": 4131, "tokens_out": 8424}
+{"id": "221f4b60b0984cb5a017d9cc1bd99cde", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.005587760000000001, "state": "done", "tokens_in": 4499, "tokens_out": 5779}
+{"id": "d5db3685fc31412584e437d6126bbe38", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0026826999999999997, "state": "reserved"}
+{"id": "35686492cc444f2d8992b51b6daf1652", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0026949400000000003, "state": "reserved"}
+{"id": "c8b28514d6564b30b7218047e5ecbcf7", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0027665100000000002, "state": "reserved"}
+{"id": "d5db3685fc31412584e437d6126bbe38", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00072323, "state": "done", "tokens_in": 3295, "tokens_out": 453}
+{"id": "f076551608954294ad4f2b8a6ff04dc9", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00267675, "state": "reserved"}
+{"id": "c8b28514d6564b30b7218047e5ecbcf7", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00088023, "state": "done", "tokens_in": 3435, "tokens_out": 823}
+{"id": "199110d0f1434eb185f1c85dd2774e49", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0027518900000000003, "state": "reserved"}
+{"id": "35686492cc444f2d8992b51b6daf1652", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0008635800000000002, "state": "done", "tokens_in": 3606, "tokens_out": 696}
+{"id": "3d680764a9fc46499bbe25d5d9c205a7", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0026876300000000003, "state": "reserved"}
+{"id": "199110d0f1434eb185f1c85dd2774e49", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00078532, "state": "done", "tokens_in": 3404, "tokens_out": 574}
+{"id": "f076551608954294ad4f2b8a6ff04dc9", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0008710999999999999, "state": "done", "tokens_in": 3286, "tokens_out": 868}
+{"id": "84f67f3fa08446aea8f2643fa42791c9", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00274577, "state": "reserved"}
+{"id": "7c95fdf31b2d497086e984027cf6e4a8", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00266111, "state": "reserved"}
+{"id": "3d680764a9fc46499bbe25d5d9c205a7", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0009299600000000001, "state": "done", "tokens_in": 3592, "tokens_out": 887}
+{"id": "cbe8831894cb470d8c2be58c0eeab216", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0026571999999999998, "state": "reserved"}
+{"id": "7c95fdf31b2d497086e984027cf6e4a8", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0007289400000000001, "state": "done", "tokens_in": 3246, "tokens_out": 492}
+{"id": "84f67f3fa08446aea8f2643fa42791c9", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0008705900000000001, "state": "done", "tokens_in": 3391, "tokens_out": 817}
+{"id": "cbe8831894cb470d8c2be58c0eeab216", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00095153, "state": "done", "tokens_in": 3505, "tokens_out": 988}
+{"id": "f1ae1a4c024a4302ab1ef8ac181aa09e", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00638653, "state": "reserved"}
+{"id": "f1ae1a4c024a4302ab1ef8ac181aa09e", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00113647, "state": "done", "tokens_in": 1174, "tokens_out": 1055}
+{"id": "38de1a9b56094692a5bba93f6363de96", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.012366489999999999, "state": "reserved"}
+{"id": "73f720096bb046dc839bda1cb2f7e4a5", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01278163, "state": "reserved"}
+{"id": "e2de67802cf94540b5cda7fc1e1305a9", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.012452620000000001, "state": "reserved"}
+{"id": "73f720096bb046dc839bda1cb2f7e4a5", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00570945, "state": "done", "tokens_in": 3650, "tokens_out": 6345}
+{"id": "991240ba99b2430d86046f7905ddedd3", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01207938, "state": "reserved"}
+{"id": "38de1a9b56094692a5bba93f6363de96", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00734247, "state": "done", "tokens_in": 3422, "tokens_out": 8751}
+{"id": "810654e815e3459d9001a7477459f1da", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01147944, "state": "reserved"}
+{"id": "e2de67802cf94540b5cda7fc1e1305a9", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00763974, "state": "done", "tokens_in": 3729, "tokens_out": 9027}
+{"id": "ad8fd5c8995f4a5eab524758370c2ca4", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01153389, "state": "reserved"}
+{"id": "991240ba99b2430d86046f7905ddedd3", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00532267, "state": "done", "tokens_in": 4623, "tokens_out": 5348}
+{"id": "810654e815e3459d9001a7477459f1da", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0052958, "state": "done", "tokens_in": 4221, "tokens_out": 5497}
+{"id": "ad8fd5c8995f4a5eab524758370c2ca4", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00591343, "state": "done", "tokens_in": 4522, "tokens_out": 6227}
+{"id": "4ae6ce7c1fb64af5a81b9308cebf7fa5", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00272588, "state": "reserved"}
+{"id": "d064a9c66a35402eadc517b1c855d652", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0027688900000000004, "state": "reserved"}
+{"id": "e92c28c5df6c4336974f7278cffb2b5f", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00294297, "state": "reserved"}
+{"id": "d064a9c66a35402eadc517b1c855d652", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00082661, "state": "done", "tokens_in": 3793, "tokens_out": 505}
+{"id": "4ae6ce7c1fb64af5a81b9308cebf7fa5", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0008105800000000002, "state": "done", "tokens_in": 3506, "tokens_out": 596}
+{"id": "9ff86d528cc949eeb11de62c77e56f9e", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00268542, "state": "reserved"}
+{"id": "e92c28c5df6c4336974f7278cffb2b5f", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0008564800000000001, "state": "done", "tokens_in": 3740, "tokens_out": 613}
+{"id": "848d6d71a2824d659649bdb5501502d0", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00290132, "state": "reserved"}
+{"id": "9ff86d528cc949eeb11de62c77e56f9e", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00070779, "state": "done", "tokens_in": 3399, "tokens_out": 361}
+{"id": "848d6d71a2824d659649bdb5501502d0", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0011768800000000002, "state": "done", "tokens_in": 3632, "tokens_out": 1554}
+{"id": "19d76d4025944abead03451be1b406e8", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0064449400000000006, "state": "reserved"}
+{"id": "19d76d4025944abead03451be1b406e8", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0011690799999999999, "state": "done", "tokens_in": 1247, "tokens_out": 1067}
+{"id": "811068e31e524a15802c5c7321fb1779", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.012484299999999999, "state": "reserved"}
+{"id": "8fbdc10467884090b7f8d5813a57e93e", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01244569, "state": "reserved"}
+{"id": "2170a54caa1d4cbbba3c4793d2ea7541", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01276018, "state": "reserved"}
+{"id": "811068e31e524a15802c5c7321fb1779", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00371909, "state": "done", "tokens_in": 3361, "tokens_out": 3676}
+{"id": "06eafa40eac541399315952f3f6aa13d", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.011543790000000002, "state": "reserved"}
+{"id": "2170a54caa1d4cbbba3c4793d2ea7541", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00401466, "state": "done", "tokens_in": 3807, "tokens_out": 3885}
+{"id": "e7597b22ffd148b3baf3d1189386cf64", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.011837819999999999, "state": "reserved"}
+{"id": "e7597b22ffd148b3baf3d1189386cf64", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00461644, "state": "done", "tokens_in": 4529, "tokens_out": 4397}
+{"id": "8fbdc10467884090b7f8d5813a57e93e", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0068328600000000005, "state": "done", "tokens_in": 3756, "tokens_out": 7878}
+{"id": "f6946bd6f4bc4d0f9be0ae43992d0f62", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01147548, "state": "reserved"}
+{"id": "06eafa40eac541399315952f3f6aa13d", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00550687, "state": "done", "tokens_in": 4071, "tokens_out": 5864}
+{"id": "f6946bd6f4bc4d0f9be0ae43992d0f62", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00539279, "state": "done", "tokens_in": 4502, "tokens_out": 5503}
+{"id": "f8ee5d6d0d1543bb82ba3b0eaa79e534", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0029327700000000003, "state": "reserved"}
+{"id": "35301576035148f5984eca9d9231f031", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00278929, "state": "reserved"}
+{"id": "3643bb2350d8413f96c5c83c1c9276c6", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0027729700000000005, "state": "reserved"}
+{"id": "f8ee5d6d0d1543bb82ba3b0eaa79e534", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0008366599999999999, "state": "done", "tokens_in": 3886, "tokens_out": 489}
+{"id": "f5104ad657c34e198b0894d47a5ce7b2", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0029064200000000003, "state": "reserved"}
+{"id": "35301576035148f5984eca9d9231f031", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0007976900000000001, "state": "done", "tokens_in": 3445, "tokens_out": 589}
+{"id": "bebdfcfca2a246f3912ce543c9c952c9", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00276549, "state": "reserved"}
+{"id": "3643bb2350d8413f96c5c83c1c9276c6", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0008912200000000001, "state": "done", "tokens_in": 3830, "tokens_out": 667}
+{"id": "29dc124338084488a1ca0c6d62dcc59d", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00274084, "state": "reserved"}
+{"id": "bebdfcfca2a246f3912ce543c9c952c9", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00078101, "state": "done", "tokens_in": 3385, "tokens_out": 571}
+{"id": "f5104ad657c34e198b0894d47a5ce7b2", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0008800500000000001, "state": "done", "tokens_in": 3813, "tokens_out": 644}
+{"id": "d46c7cd673704391b251a3ef5ac94da9", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00275869, "state": "reserved"}
+{"id": "f4ad0e32820c4532b293cb4d769d8d51", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0028928200000000004, "state": "reserved"}
+{"id": "29dc124338084488a1ca0c6d62dcc59d", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00091717, "state": "done", "tokens_in": 3737, "tokens_out": 783}
+{"id": "f4ad0e32820c4532b293cb4d769d8d51", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0008435399999999999, "state": "done", "tokens_in": 3774, "tokens_out": 561}
+{"id": "d46c7cd673704391b251a3ef5ac94da9", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00072501, "state": "done", "tokens_in": 3369, "tokens_out": 423}
+{"id": "ffa3e9161a664f6e8fbb7bfa9ccb197a", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0064043500000000005, "state": "reserved"}
+{"id": "ffa3e9161a664f6e8fbb7bfa9ccb197a", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00112897, "state": "done", "tokens_in": 1190, "tokens_out": 1037}
+{"id": "0afabed7c76540ac8ef19b3e22f9b38b", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01237474, "state": "reserved"}
+{"id": "f1d2b8464fb54d60b8f0fd002d101971", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0123985, "state": "reserved"}
+{"id": "b5f1c49c3c1c4373bcf62f675364a16e", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01276084, "state": "reserved"}
+{"id": "0afabed7c76540ac8ef19b3e22f9b38b", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00578119, "state": "done", "tokens_in": 3308, "tokens_out": 6605}
+{"id": "ddc6bd5045904f7c8aca85a700986193", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.011363610000000001, "state": "reserved"}
+{"id": "f1d2b8464fb54d60b8f0fd002d101971", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00600968, "state": "done", "tokens_in": 3583, "tokens_out": 6799}
+{"id": "b8ff6458876b44919d0fdd94fda48ded", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0115461, "state": "reserved"}
+{"id": "b5f1c49c3c1c4373bcf62f675364a16e", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00746999, "state": "done", "tokens_in": 3703, "tokens_out": 8800}
+{"id": "e1b1abfd4f1149f6b16b692535e21732", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01173189, "state": "reserved"}
+{"id": "ddc6bd5045904f7c8aca85a700986193", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.004915559999999999, "state": "done", "tokens_in": 3981, "tokens_out": 5073}
+{"id": "b8ff6458876b44919d0fdd94fda48ded", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.005652020000000001, "state": "done", "tokens_in": 4442, "tokens_out": 5896}
+{"id": "e1b1abfd4f1149f6b16b692535e21732", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00571142, "state": "done", "tokens_in": 4267, "tokens_out": 6061}
+{"id": "52c1770e7bf842158b3e04e161e63904", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0026949400000000003, "state": "reserved"}
+{"id": "ed465f4d3837495cbf31729903d3e20e", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00270667, "state": "reserved"}
+{"id": "62952aa3794146e68dca8b9e5024ae25", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00290115, "state": "reserved"}
+{"id": "62952aa3794146e68dca8b9e5024ae25", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0009211400000000001, "state": "done", "tokens_in": 3718, "tokens_out": 803}
+{"id": "ed465f4d3837495cbf31729903d3e20e", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00097153, "state": "done", "tokens_in": 3557, "tokens_out": 1019}
+{"id": "6de68037d3ff436b9a7aa503a6fa5653", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0028639200000000003, "state": "reserved"}
+{"id": "3460df093b4b4d0d86cbc25bbdf9849d", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0026764099999999997, "state": "reserved"}
+{"id": "52c1770e7bf842158b3e04e161e63904", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00088528, "state": "done", "tokens_in": 3308, "tokens_out": 897}
+{"id": "dfedcf3f3f3447c9aa332c3ed8aa1529", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00266927, "state": "reserved"}
+{"id": "3460df093b4b4d0d86cbc25bbdf9849d", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00089529, "state": "done", "tokens_in": 3477, "tokens_out": 845}
+{"id": "6de68037d3ff436b9a7aa503a6fa5653", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00102203, "state": "done", "tokens_in": 3619, "tokens_out": 1130}
+{"id": "dfedcf3f3f3447c9aa332c3ed8aa1529", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0010920699999999999, "state": "done", "tokens_in": 3239, "tokens_out": 1504}
+{"id": "b4fbbcce1f0c4840aabb8435144cd03e", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.006494440000000001, "state": "reserved"}
+{"id": "b4fbbcce1f0c4840aabb8435144cd03e", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00151756, "state": "done", "tokens_in": 1309, "tokens_out": 1529}
+{"id": "e824d80e41a34facb422ea4b8793c6e0", "stage": "study", "model": "openai/gpt-oss-120b", "usd": 0.0033812, "state": "reserved"}
+{"id": "f0411e8d9073459c97688fdd55e9972a", "stage": "study", "model": "openai/gpt-oss-120b", "usd": 0.0034023200000000003, "state": "reserved"}
+{"id": "42b79932cb1248599e7a42a0486f21b6", "stage": "study", "model": "openai/gpt-oss-120b", "usd": 0.0033914300000000004, "state": "reserved"}
+{"id": "42b79932cb1248599e7a42a0486f21b6", "stage": "study", "model": "openai/gpt-oss-120b", "usd": 0.0014145499999999999, "state": "done", "tokens_in": 857, "tokens_out": 1594}
+{"id": "f7ade83248154bbfb67f8e0bc165dfd1", "stage": "study", "model": "openai/gpt-oss-120b", "usd": 0.00339671, "state": "reserved"}
+{"id": "e824d80e41a34facb422ea4b8793c6e0", "stage": "study", "model": "openai/gpt-oss-120b", "usd": 0.00135049, "state": "done", "tokens_in": 835, "tokens_out": 1514}
+{"id": "91ee95c4e5b74c97b1bc9c8161cd9673", "stage": "study", "model": "openai/gpt-oss-120b", "usd": 0.00338417, "state": "reserved"}
+{"id": "91ee95c4e5b74c97b1bc9c8161cd9673", "stage": "study", "model": "openai/gpt-oss-120b", "usd": 0.00122358, "state": "done", "tokens_in": 842, "tokens_out": 1332}
+{"id": "3fb8b7b1e2734339ab1092c1d41e78df", "stage": "study", "model": "openai/gpt-oss-120b", "usd": 0.00339275, "state": "reserved"}
+{"id": "f7ade83248154bbfb67f8e0bc165dfd1", "stage": "study", "model": "openai/gpt-oss-120b", "usd": 0.0016603899999999999, "state": "done", "tokens_in": 864, "tokens_out": 1937}
+{"id": "f0411e8d9073459c97688fdd55e9972a", "stage": "study", "model": "openai/gpt-oss-120b", "usd": 0.0024217200000000005, "state": "done", "tokens_in": 884, "tokens_out": 3000}
+{"id": "3fb8b7b1e2734339ab1092c1d41e78df", "stage": "study", "model": "openai/gpt-oss-120b", "usd": 0.0015972999999999998, "state": "done", "tokens_in": 860, "tokens_out": 1850}
+{"id": "904219fb059548249b20bc75c80ebef3", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01134216, "state": "reserved"}
+{"id": "dab7f90076de4cb5a485244b77fa9556", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.011445450000000001, "state": "reserved"}
+{"id": "2c4e719b7ee247758159462fda1e17e3", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01176159, "state": "reserved"}
+{"id": "dab7f90076de4cb5a485244b77fa9556", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00300011, "state": "done", "tokens_in": 3706, "tokens_out": 2503}
+{"id": "d6a0cbddc75a47e3b6723320b114e114", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00947337, "state": "reserved"}
+{"id": "904219fb059548249b20bc75c80ebef3", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00367371, "state": "done", "tokens_in": 4026, "tokens_out": 3303}
+{"id": "1d62d0b75b32400b94b092d49e229a1b", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00971823, "state": "reserved"}
+{"id": "2c4e719b7ee247758159462fda1e17e3", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0044846700000000005, "state": "done", "tokens_in": 4844, "tokens_out": 4065}
+{"id": "94b47018a246453d9b90afb14b9f9ae8", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.009573360000000001, "state": "reserved"}
+{"id": "d6a0cbddc75a47e3b6723320b114e114", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00367738, "state": "done", "tokens_in": 1380, "tokens_out": 4538}
+{"id": "94b47018a246453d9b90afb14b9f9ae8", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0039391899999999995, "state": "done", "tokens_in": 1657, "tokens_out": 4778}
+{"id": "1d62d0b75b32400b94b092d49e229a1b", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00534237, "state": "done", "tokens_in": 1776, "tokens_out": 6699}
+{"id": "cd5a92e41ec94717ac9c3402618ad405", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00266502, "state": "reserved"}
+{"id": "8389a4d45b5446b2b0adc1933383cd55", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00291084, "state": "reserved"}
+{"id": "f5c566c9eee141de8a3c2b813823628e", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00283757, "state": "reserved"}
+{"id": "cd5a92e41ec94717ac9c3402618ad405", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00079899, "state": "done", "tokens_in": 3387, "tokens_out": 620}
+{"id": "d372b1743fc84cdbb2561e53e40f7206", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00264003, "state": "reserved"}
+{"id": "f5c566c9eee141de8a3c2b813823628e", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0009282899999999999, "state": "done", "tokens_in": 3489, "tokens_out": 931}
+{"id": "bf829e54209646e9980e1b63f42bc935", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00282363, "state": "reserved"}
+{"id": "8389a4d45b5446b2b0adc1933383cd55", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0012555799999999998, "state": "done", "tokens_in": 4186, "tokens_out": 1511}
+{"id": "15fed51e5dc7447cacb67ca2dc4e117d", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0028714, "state": "reserved"}
+{"id": "d372b1743fc84cdbb2561e53e40f7206", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00083023, "state": "done", "tokens_in": 3323, "tokens_out": 737}
+{"id": "ede40069c66e4afcbd02436e474bc494", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0026276199999999998, "state": "reserved"}
+{"id": "bf829e54209646e9980e1b63f42bc935", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0007987800000000001, "state": "done", "tokens_in": 3462, "tokens_out": 584}
+{"id": "15fed51e5dc7447cacb67ca2dc4e117d", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0009441200000000001, "state": "done", "tokens_in": 4084, "tokens_out": 694}
+{"id": "ede40069c66e4afcbd02436e474bc494", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0007662799999999999, "state": "done", "tokens_in": 3292, "tokens_out": 574}
+{"id": "bdcc6f4886fe426c92924ca369b96032", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0063192100000000005, "state": "reserved"}
+{"id": "bdcc6f4886fe426c92924ca369b96032", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00129156, "state": "done", "tokens_in": 1048, "tokens_out": 1332}
+{"id": "d3612ea6c7a94b5db12b099afd6c366e", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.012289930000000001, "state": "reserved"}
+{"id": "f1c742d7c3994f28ac8d285d298064f1", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01226782, "state": "reserved"}
+{"id": "29b068d8ac084ff1bb2ceda8f07cf73a", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.012419290000000001, "state": "reserved"}
+{"id": "f1c742d7c3994f28ac8d285d298064f1", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0055326, "state": "done", "tokens_in": 3198, "tokens_out": 6306}
+{"id": "fd9177d80ae646f689e8e491295956e6", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01109631, "state": "reserved"}
+{"id": "d3612ea6c7a94b5db12b099afd6c366e", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.005891650000000001, "state": "done", "tokens_in": 3533, "tokens_out": 6656}
+{"id": "5bc8cd80a2434ad5966bc36e5d340775", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01146888, "state": "reserved"}
+{"id": "fd9177d80ae646f689e8e491295956e6", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0021035999999999997, "state": "done", "tokens_in": 3541, "tokens_out": 1317}
+{"id": "e928e8bbded445e0868db95f0e44d1b3", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00914601, "state": "reserved"}
+{"id": "5bc8cd80a2434ad5966bc36e5d340775", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00388921, "state": "done", "tokens_in": 4423, "tokens_out": 3422}
+{"id": "2f96d76e7a5e4dfdbdbe2e5490f0d18f", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.009609, "state": "reserved"}
+{"id": "e928e8bbded445e0868db95f0e44d1b3", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00187378, "state": "done", "tokens_in": 962, "tokens_out": 2192}
+{"id": "29b068d8ac084ff1bb2ceda8f07cf73a", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00872815, "state": "done", "tokens_in": 3318, "tokens_out": 10751}
+{"id": "9be90593048746a7bc87dd44a1237128", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.011473829999999999, "state": "reserved"}
+{"id": "9be90593048746a7bc87dd44a1237128", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00352509, "state": "done", "tokens_in": 3950, "tokens_out": 3129}
+{"id": "43ab47640e6f4ea29c2f36ba5c4343fd", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00946116, "state": "reserved"}
+{"id": "2f96d76e7a5e4dfdbdbe2e5490f0d18f", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0039888599999999995, "state": "done", "tokens_in": 1644, "tokens_out": 4854}
+{"id": "43ab47640e6f4ea29c2f36ba5c4343fd", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00398778, "state": "done", "tokens_in": 1389, "tokens_out": 4971}
+{"id": "37c475a801ba42a3ba1fbeb7e3336bd1", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00267403, "state": "reserved"}
+{"id": "cc7c1e779dde4605acbde340137aeea9", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00268627, "state": "reserved"}
+{"id": "755801efe3d14ad1951e8c42ad014c57", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00275784, "state": "reserved"}
+{"id": "cc7c1e779dde4605acbde340137aeea9", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0007807000000000001, "state": "done", "tokens_in": 3578, "tokens_out": 479}
+{"id": "520d253ad0fb4fbdad833281b6510a66", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00266366, "state": "reserved"}
+{"id": "37c475a801ba42a3ba1fbeb7e3336bd1", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0007134299999999999, "state": "done", "tokens_in": 3267, "tokens_out": 439}
+{"id": "755801efe3d14ad1951e8c42ad014c57", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00082327, "state": "done", "tokens_in": 3407, "tokens_out": 678}
+{"id": "c473453f0c62448b8329ba3f1e3b6058", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00264445, "state": "reserved"}
+{"id": "83da6d0cad1d46dd9a2bd8dbbae637b3", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00271483, "state": "reserved"}
+{"id": "83da6d0cad1d46dd9a2bd8dbbae637b3", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0006279300000000001, "state": "done", "tokens_in": 3285, "tokens_out": 193}
+{"id": "520d253ad0fb4fbdad833281b6510a66", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0006902599999999999, "state": "done", "tokens_in": 3514, "tokens_out": 258}
+{"id": "2f3556f956874c2c91cbda4c438bafec", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00265737, "state": "reserved"}
+{"id": "c473453f0c62448b8329ba3f1e3b6058", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0006944300000000001, "state": "done", "tokens_in": 3187, "tokens_out": 424}
+{"id": "2f3556f956874c2c91cbda4c438bafec", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0008115500000000001, "state": "done", "tokens_in": 3499, "tokens_out": 602}
+{"id": "d06cd38444024b1a9c61d2a1a13ebd21", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00637762, "state": "reserved"}
+{"id": "d06cd38444024b1a9c61d2a1a13ebd21", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00175973, "state": "done", "tokens_in": 1122, "tokens_out": 1957}
+{"id": "98e283e8261a46528c3510eb515beea0", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01234042, "state": "reserved"}
+{"id": "26b0abf3d0d847b5aa445df862a14c30", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.012755559999999999, "state": "reserved"}
+{"id": "0be1bab45d5d4a9f8263da3886b0777d", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01242655, "state": "reserved"}
+{"id": "0be1bab45d5d4a9f8263da3886b0777d", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.004960849999999999, "state": "done", "tokens_in": 3703, "tokens_out": 5266}
+{"id": "57a30f64c754413aa3c5b7806ed0cb62", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01132071, "state": "reserved"}
+{"id": "57a30f64c754413aa3c5b7806ed0cb62", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0014518699999999999, "state": "done", "tokens_in": 4178, "tokens_out": 103}
+{"id": "2badda5669234c79ba15641fd89d3000", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00896451, "state": "reserved"}
+{"id": "2badda5669234c79ba15641fd89d3000", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00034232, "state": "done", "tokens_in": 706, "tokens_out": 154}
+{"id": "26b0abf3d0d847b5aa445df862a14c30", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0071159, "state": "done", "tokens_in": 3624, "tokens_out": 8338}
+{"id": "98e283e8261a46528c3510eb515beea0", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00758736, "state": "done", "tokens_in": 3396, "tokens_out": 9108}
+{"id": "cd7f5352465543b48b78b389f31a2902", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01161507, "state": "reserved"}
+{"id": "43dd9857e7ce49f68fff9126d59a57b5", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.011591309999999999, "state": "reserved"}
+{"id": "cd7f5352465543b48b78b389f31a2902", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0028187200000000003, "state": "done", "tokens_in": 3961, "tokens_out": 2129}
+{"id": "7d2751afc0104738b59cd1304256b738", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00941232, "state": "reserved"}
+{"id": "43dd9857e7ce49f68fff9126d59a57b5", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00443783, "state": "done", "tokens_in": 4332, "tokens_out": 4237}
+{"id": "7cfc48eb06794bc0af2200c023c86c10", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.009411, "state": "reserved"}
+{"id": "7d2751afc0104738b59cd1304256b738", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00292747, "state": "done", "tokens_in": 1315, "tokens_out": 3512}
+{"id": "7cfc48eb06794bc0af2200c023c86c10", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00358847, "state": "done", "tokens_in": 1358, "tokens_out": 4423}
+{"id": "cbfd07a2f03041e291092cf665c99d89", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00271959, "state": "reserved"}
+{"id": "a01d90b7d31a413bb3b4bc90b8d29f4f", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0027626000000000005, "state": "reserved"}
+{"id": "622c7b9731844e7cbcc6f860ee9cfdd3", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00293668, "state": "reserved"}
+{"id": "cbfd07a2f03041e291092cf665c99d89", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0008612900000000001, "state": "done", "tokens_in": 3493, "tokens_out": 743}
+{"id": "523bc86036314e90bfde01012eef0129", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0026691, "state": "reserved"}
+{"id": "a01d90b7d31a413bb3b4bc90b8d29f4f", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00086616, "state": "done", "tokens_in": 3780, "tokens_out": 621}
+{"id": "4446dd21042b47ee91dd947706d1225c", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00275478, "state": "reserved"}
+{"id": "622c7b9731844e7cbcc6f860ee9cfdd3", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0008863100000000001, "state": "done", "tokens_in": 3727, "tokens_out": 702}
+{"id": "c4ad10e45860421291ff07939f3d79d8", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0028918000000000004, "state": "reserved"}
+{"id": "523bc86036314e90bfde01012eef0129", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00076754, "state": "done", "tokens_in": 3346, "tokens_out": 552}
+{"id": "4446dd21042b47ee91dd947706d1225c", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00093364, "state": "done", "tokens_in": 3764, "tokens_out": 816}
+{"id": "28be02c4ad0c46cebb6582ccd3380b2e", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0027197600000000003, "state": "reserved"}
+{"id": "c4ad10e45860421291ff07939f3d79d8", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00114082, "state": "done", "tokens_in": 3602, "tokens_out": 1468}
+{"id": "736168c34fd14ca690b7bdc750e8eaa5", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0028868699999999997, "state": "reserved"}
+{"id": "28be02c4ad0c46cebb6582ccd3380b2e", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00082943, "state": "done", "tokens_in": 3655, "tokens_out": 578}
+{"id": "736168c34fd14ca690b7bdc750e8eaa5", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0007611600000000001, "state": "done", "tokens_in": 3588, "tokens_out": 420}
+{"id": "b1e888367a6d4a07886cfa47d5533aff", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00639181, "state": "reserved"}
+{"id": "b1e888367a6d4a07886cfa47d5533aff", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00097891, "state": "done", "tokens_in": 1129, "tokens_out": 854}
+{"id": "1d8dce93787b4822b215547816bd6202", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.012516639999999999, "state": "reserved"}
+{"id": "d393e89fc5da4e97ba1d6588794066ad", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.012478030000000001, "state": "reserved"}
+{"id": "5d76f32970104e31bcb6cfe47fc51fdc", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01279252, "state": "reserved"}
+{"id": "d393e89fc5da4e97ba1d6588794066ad", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00375586, "state": "done", "tokens_in": 3793, "tokens_out": 3527}
+{"id": "2e06ea6d02f14374af3370ef9849b6b9", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01121874, "state": "reserved"}
+{"id": "2e06ea6d02f14374af3370ef9849b6b9", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00287786, "state": "done", "tokens_in": 4052, "tokens_out": 2170}
+{"id": "ceccf2930c344f88bbc39050127d95bc", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00939219, "state": "reserved"}
+{"id": "5d76f32970104e31bcb6cfe47fc51fdc", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.005885649999999999, "state": "done", "tokens_in": 3844, "tokens_out": 6503}
+{"id": "89f0e215e91848e6afcb39105c6e2b7a", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01176027, "state": "reserved"}
+{"id": "1d8dce93787b4822b215547816bd6202", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00580095, "state": "done", "tokens_in": 3398, "tokens_out": 6591}
+{"id": "d5379023cf4440d1beb83b20b6524569", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01168635, "state": "reserved"}
+{"id": "d5379023cf4440d1beb83b20b6524569", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00139841, "state": "done", "tokens_in": 4158, "tokens_out": 37}
+{"id": "c51e4b589b9d4f21a64a26920a46430c", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.008976719999999999, "state": "reserved"}
+{"id": "c51e4b589b9d4f21a64a26920a46430c", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00032688, "state": "done", "tokens_in": 713, "tokens_out": 129}
+{"id": "ceccf2930c344f88bbc39050127d95bc", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0024597399999999998, "state": "done", "tokens_in": 1337, "tokens_out": 2843}
+{"id": "89f0e215e91848e6afcb39105c6e2b7a", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0035751999999999997, "state": "done", "tokens_in": 4317, "tokens_out": 3029}
+{"id": "582bc1ba659f44d8a1ee2953c4bd85bc", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00956115, "state": "reserved"}
+{"id": "582bc1ba659f44d8a1ee2953c4bd85bc", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0037051299999999996, "state": "done", "tokens_in": 1477, "tokens_out": 4532}
+{"id": "fd49d8d243384b52a06c83bb9e537059", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0027918400000000003, "state": "reserved"}
+{"id": "aade09c8d12946218bd097618f9ea256", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0027755200000000005, "state": "reserved"}
+{"id": "0eb1c464e014474d88add151cefe23c0", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0029353200000000004, "state": "reserved"}
+{"id": "fd49d8d243384b52a06c83bb9e537059", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0008383700000000001, "state": "done", "tokens_in": 3445, "tokens_out": 702}
+{"id": "714958834aa74719b913375398bbc445", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00277824, "state": "reserved"}
+{"id": "0eb1c464e014474d88add151cefe23c0", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0009086599999999999, "state": "done", "tokens_in": 3886, "tokens_out": 689}
+{"id": "673dc338817b4d8dbcb11c9d8ba3775f", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0028984300000000005, "state": "reserved"}
+{"id": "aade09c8d12946218bd097618f9ea256", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0009765399999999999, "state": "done", "tokens_in": 3830, "tokens_out": 904}
+{"id": "085b9e852f674480941a12423cebb3a2", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0027435600000000004, "state": "reserved"}
+{"id": "085b9e852f674480941a12423cebb3a2", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0007338700000000001, "state": "done", "tokens_in": 3743, "tokens_out": 271}
+{"id": "714958834aa74719b913375398bbc445", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00079695, "state": "done", "tokens_in": 3411, "tokens_out": 603}
+{"id": "673dc338817b4d8dbcb11c9d8ba3775f", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00096089, "state": "done", "tokens_in": 3793, "tokens_out": 878}
+{"id": "c5fd2ae63f5b425ebd749e059f5e9af1", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00643405, "state": "reserved"}
+{"id": "c5fd2ae63f5b425ebd749e059f5e9af1", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00137579, "state": "done", "tokens_in": 1172, "tokens_out": 1393}
+{"id": "afd4e101f3594058949204a78bded317", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01234768, "state": "reserved"}
+{"id": "9399940640204fea9d850790535da85d", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.012371440000000001, "state": "reserved"}
+{"id": "1dc7ee5933f54a5dae487d8f36bb781f", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01273378, "state": "reserved"}
+{"id": "1dc7ee5933f54a5dae487d8f36bb781f", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00423377, "state": "done", "tokens_in": 3662, "tokens_out": 4261}
+{"id": "5a73a29048694a659c53bcf31113be09", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01177842, "state": "reserved"}
+{"id": "9399940640204fea9d850790535da85d", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00408696, "state": "done", "tokens_in": 3542, "tokens_out": 4110}
+{"id": "0c424e7ce8964e498cbef1756c4cf6a3", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01142202, "state": "reserved"}
+{"id": "5a73a29048694a659c53bcf31113be09", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00356498, "state": "done", "tokens_in": 4243, "tokens_out": 3049}
+{"id": "8826481b44d04c529156e5e7e05a4be0", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.009687870000000001, "state": "reserved"}
+{"id": "0c424e7ce8964e498cbef1756c4cf6a3", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00390718, "state": "done", "tokens_in": 4329, "tokens_out": 3491}
+{"id": "ec22c5038be4410380f64220bc74bf32", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00963573, "state": "reserved"}
+{"id": "afd4e101f3594058949204a78bded317", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.006602619999999999, "state": "done", "tokens_in": 3267, "tokens_out": 7781}
+{"id": "597efc7c981b4b11b3ba3955868fd02a", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01142829, "state": "reserved"}
+{"id": "597efc7c981b4b11b3ba3955868fd02a", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0034421300000000003, "state": "done", "tokens_in": 3974, "tokens_out": 3001}
+{"id": "e555b9ef7bf54f3fa6bcd50dc2fffa69", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.009719549999999999, "state": "reserved"}
+{"id": "8826481b44d04c529156e5e7e05a4be0", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0037746499999999996, "state": "done", "tokens_in": 1664, "tokens_out": 4543}
+{"id": "ec22c5038be4410380f64220bc74bf32", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00408721, "state": "done", "tokens_in": 1757, "tokens_out": 4940}
+{"id": "e555b9ef7bf54f3fa6bcd50dc2fffa69", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.004290379999999999, "state": "done", "tokens_in": 1781, "tokens_out": 5215}
+{"id": "a02323dc77f94b55807c114da27df27c", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0027031000000000004, "state": "reserved"}
+{"id": "a8a732d71e85465f974fd37f9f40ed20", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.002715, "state": "reserved"}
+{"id": "fc654d23734348dd8398bec82fdb72d9", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0029093100000000005, "state": "reserved"}
+{"id": "a8a732d71e85465f974fd37f9f40ed20", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0008041599999999999, "state": "done", "tokens_in": 3572, "tokens_out": 547}
+{"id": "fc654d23734348dd8398bec82fdb72d9", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0008639300000000001, "state": "done", "tokens_in": 3733, "tokens_out": 637}
+{"id": "0e0d382bb3e54f3db9c010c258c137a5", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0028856800000000003, "state": "reserved"}
+{"id": "0e0d382bb3e54f3db9c010c258c137a5", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0008675800000000001, "state": "done", "tokens_in": 3674, "tokens_out": 675}
+{"id": "a02323dc77f94b55807c114da27df27c", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0010818700000000002, "state": "done", "tokens_in": 3323, "tokens_out": 1436}
+{"id": "8d2d97f019c14adc86262aa1f256bc1e", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0026551599999999997, "state": "reserved"}
+{"id": "8d2d97f019c14adc86262aa1f256bc1e", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00076798, "state": "done", "tokens_in": 3194, "tokens_out": 625}
+{"id": "427d0caa6e2c4e899020e36bb4dfa9e2", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.006477940000000001, "state": "reserved"}
+{"id": "427d0caa6e2c4e899020e36bb4dfa9e2", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00165588, "state": "done", "tokens_in": 1229, "tokens_out": 1761}
+{"id": "3a6a23964e1d4c8f885f513c3c074ab5", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0027435600000000004, "state": "reserved"}
+{"id": "3a6a23964e1d4c8f885f513c3c074ab5", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00161623, "state": "done", "tokens_in": 3743, "tokens_out": 2722}
+{"id": "ab7e9b1d89bc4851b8071645e3570baf", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00643405, "state": "reserved"}
+{"id": "ab7e9b1d89bc4851b8071645e3570baf", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00149578, "state": "done", "tokens_in": 1172, "tokens_out": 1562}
+{"id": "93ddda6a5d62451395f75e0234fd9feb", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.012369459999999999, "state": "reserved"}
+{"id": "3532c809cc9b4c9dbf6a5a420ddd56de", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.012393220000000002, "state": "reserved"}
+{"id": "8c95cf56b39941548ce2f7b03ef91792", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.012755559999999999, "state": "reserved"}
+{"id": "93ddda6a5d62451395f75e0234fd9feb", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0035593400000000002, "state": "done", "tokens_in": 3290, "tokens_out": 3484}
+{"id": "8c95cf56b39941548ce2f7b03ef91792", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0037869600000000002, "state": "done", "tokens_in": 3685, "tokens_out": 3621}
+{"id": "a836d9a0c5c241bd83947c1aa0e2b297", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.011643120000000002, "state": "reserved"}
+{"id": "a79e3d85c9af49b782754390775788ed", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01193616, "state": "reserved"}
+{"id": "a79e3d85c9af49b782754390775788ed", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0017326, "state": "done", "tokens_in": 4465, "tokens_out": 365}
+{"id": "0d54d7a5cc594977977f6f809f6fd76d", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00897342, "state": "reserved"}
+{"id": "0d54d7a5cc594977977f6f809f6fd76d", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00032924, "state": "done", "tokens_in": 718, "tokens_out": 130}
+{"id": "a836d9a0c5c241bd83947c1aa0e2b297", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0041846900000000005, "state": "done", "tokens_in": 4262, "tokens_out": 3913}
+{"id": "3067c55f8cb24436a880970d62614ca6", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00967797, "state": "reserved"}
+{"id": "3532c809cc9b4c9dbf6a5a420ddd56de", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.007095719999999999, "state": "done", "tokens_in": 3565, "tokens_out": 8337}
+{"id": "e7d231c4c6e34bc68faa32f0ec042c69", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.01148109, "state": "reserved"}
+{"id": "e7d231c4c6e34bc68faa32f0ec042c69", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00307271, "state": "done", "tokens_in": 4352, "tokens_out": 2305}
+{"id": "215d5db8c8c944a399d79e93bfa7420c", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00903942, "state": "reserved"}
+{"id": "215d5db8c8c944a399d79e93bfa7420c", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00096812, "state": "done", "tokens_in": 808, "tokens_out": 988}
+{"id": "3067c55f8cb24436a880970d62614ca6", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00647107, "state": "done", "tokens_in": 1713, "tokens_out": 8318}
+{"id": "0967bbfe493047bc8449037a6fdf605f", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0027027600000000002, "state": "reserved"}
+{"id": "2547efc4755a4ea4ad5ba0bb4e8c8857", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00271466, "state": "reserved"}
+{"id": "74d762bc3aed40238df4b1c94bb45f1f", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0029089700000000003, "state": "reserved"}
+{"id": "0967bbfe493047bc8449037a6fdf605f", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0007153900000000001, "state": "done", "tokens_in": 3323, "tokens_out": 418}
+{"id": "72af9e33863d4266bf1e37087b775895", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0026527800000000004, "state": "reserved"}
+{"id": "74d762bc3aed40238df4b1c94bb45f1f", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0009204500000000001, "state": "done", "tokens_in": 3733, "tokens_out": 794}
+{"id": "e8e9428c4445473189f34454dbcbc8b4", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0028664700000000003, "state": "reserved"}
+{"id": "2547efc4755a4ea4ad5ba0bb4e8c8857", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00085672, "state": "done", "tokens_in": 3572, "tokens_out": 693}
+{"id": "4da07a65c34240d6a769cb093a0e6014", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0026826999999999997, "state": "reserved"}
+{"id": "72af9e33863d4266bf1e37087b775895", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0006281300000000001, "state": "done", "tokens_in": 3193, "tokens_out": 237}
+{"id": "e8e9428c4445473189f34454dbcbc8b4", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00072503, "state": "done", "tokens_in": 3619, "tokens_out": 305}
+{"id": "4da07a65c34240d6a769cb093a0e6014", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0007174200000000001, "state": "done", "tokens_in": 3498, "tokens_out": 341}
+{"id": "7ff16d036e35472a8c01411701cdb1c8", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0026826999999999997, "state": "reserved"}
+{"id": "7ff16d036e35472a8c01411701cdb1c8", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.0008254200000000001, "state": "done", "tokens_in": 3498, "tokens_out": 641}
+{"id": "3c344fd47be84941a6620e3107839ebf", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00266519, "state": "reserved"}
+{"id": "3c344fd47be84941a6620e3107839ebf", "stage": "train", "model": "openai/gpt-oss-20b", "usd": 0.00090874, "state": "done", "tokens_in": 3446, "tokens_out": 897}
+{"id": "e73fe0608c554428b5927b43b55d86fe", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.00649048, "state": "reserved"}
+{"id": "e73fe0608c554428b5927b43b55d86fe", "stage": "train", "model": "openai/gpt-oss-120b", "usd": 0.0015499499999999998, "state": "done", "tokens_in": 1263, "tokens_out": 1596}
+{"id": "62e6c73afd714e84b7eeafbb9802f2a2", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.012384309999999999, "state": "reserved"}
+{"id": "9acf7dc77faf4cbc802ab11eb516f669", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.01271365, "state": "reserved"}
+{"id": "8a279f63793f45cd93c188ee08f90eca", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.01234999, "state": "reserved"}
+{"id": "62e6c73afd714e84b7eeafbb9802f2a2", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.005519809999999999, "state": "done", "tokens_in": 3454, "tokens_out": 6169}
+{"id": "b37a5c77cb744f2987f16ca6667b636a", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.01132533, "state": "reserved"}
+{"id": "9acf7dc77faf4cbc802ab11eb516f669", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.006028550000000001, "state": "done", "tokens_in": 3595, "tokens_out": 6820}
+{"id": "73ab90d72ac942588a13223a546b1b32", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.01197873, "state": "reserved"}
+{"id": "8a279f63793f45cd93c188ee08f90eca", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.0070082600000000005, "state": "done", "tokens_in": 3343, "tokens_out": 8317}
+{"id": "1ac60a968b1c47f78e26012fab31fa18", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.011628600000000001, "state": "reserved"}
+{"id": "73ab90d72ac942588a13223a546b1b32", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.0036889099999999997, "state": "done", "tokens_in": 4483, "tokens_out": 3112}
+{"id": "c3d924d144aa44bb8195b31952f21ed1", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.00979974, "state": "reserved"}
+{"id": "b37a5c77cb744f2987f16ca6667b636a", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.0038847299999999994, "state": "done", "tokens_in": 4020, "tokens_out": 3603}
+{"id": "2d67b6cc6f2647f5bd2154ff86d11271", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.009587549999999999, "state": "reserved"}
+{"id": "1ac60a968b1c47f78e26012fab31fa18", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.004208399999999999, "state": "done", "tokens_in": 4407, "tokens_out": 3879}
+{"id": "5f1ec54ec33d4ab78e2c76f720cd3c19", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.00986937, "state": "reserved"}
+{"id": "2d67b6cc6f2647f5bd2154ff86d11271", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.0035113999999999996, "state": "done", "tokens_in": 1615, "tokens_out": 4195}
+{"id": "c3d924d144aa44bb8195b31952f21ed1", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.0037948400000000003, "state": "done", "tokens_in": 1822, "tokens_out": 4498}
+{"id": "5f1ec54ec33d4ab78e2c76f720cd3c19", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.00385768, "state": "done", "tokens_in": 2049, "tokens_out": 4481}
+{"id": "5a6420e0b8b743aa932af2255f036844", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00268865, "state": "reserved"}
+{"id": "534a3287eb6546ab94611ef07fc75f34", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00266757, "state": "reserved"}
+{"id": "4c755af7ab0844cc80b391515844f1af", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00285491, "state": "reserved"}
+{"id": "5a6420e0b8b743aa932af2255f036844", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00084489, "state": "done", "tokens_in": 3441, "tokens_out": 722}
+{"id": "2dc6ba6d71b3429f836d6b5cf4f21e8b", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0026451300000000003, "state": "reserved"}
+{"id": "534a3287eb6546ab94611ef07fc75f34", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00081548, "state": "done", "tokens_in": 3304, "tokens_out": 705}
+{"id": "e30d4f7e13184275bc0a559e16e83d63", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0026284700000000004, "state": "reserved"}
+{"id": "4c755af7ab0844cc80b391515844f1af", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00092521, "state": "done", "tokens_in": 3581, "tokens_out": 879}
+{"id": "ab8724f4e33941b8a7d6f5a6eb557e09", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00280867, "state": "reserved"}
+{"id": "2dc6ba6d71b3429f836d6b5cf4f21e8b", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0007181799999999999, "state": "done", "tokens_in": 3314, "tokens_out": 430}
+{"id": "ab8724f4e33941b8a7d6f5a6eb557e09", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0007595500000000001, "state": "done", "tokens_in": 3443, "tokens_out": 484}
+{"id": "e30d4f7e13184275bc0a559e16e83d63", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00118787, "state": "done", "tokens_in": 3199, "tokens_out": 1789}
+{"id": "5984511b08ee4f868b039013c85acd97", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.01244107, "state": "reserved"}
+{"id": "f8ee2f39b87b4396919c7689bdeb6095", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.01242853, "state": "reserved"}
+{"id": "e916736d5d0e425c9913c2875b80590e", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.012668440000000001, "state": "reserved"}
+{"id": "e916736d5d0e425c9913c2875b80590e", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.00436195, "state": "done", "tokens_in": 3661, "tokens_out": 4442}
+{"id": "9cb56d79b5eb4fe1bbfa4fbd1c2d2723", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.0115197, "state": "reserved"}
+{"id": "5984511b08ee4f868b039013c85acd97", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.00527321, "state": "done", "tokens_in": 3520, "tokens_out": 5791}
+{"id": "f6d3bf15f3c445f88dc934f762764745", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.011503530000000001, "state": "reserved"}
+{"id": "9cb56d79b5eb4fe1bbfa4fbd1c2d2723", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.00293832, "state": "done", "tokens_in": 4005, "tokens_out": 2277}
+{"id": "6f21e274bde14c07879232926c3626b4", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.00959712, "state": "reserved"}
+{"id": "f8ee2f39b87b4396919c7689bdeb6095", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.006952259999999999, "state": "done", "tokens_in": 3737, "tokens_out": 8055}
+{"id": "eef15181bff44c488cdb6d118763faf0", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.01159065, "state": "reserved"}
+{"id": "f6d3bf15f3c445f88dc934f762764745", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.0038376599999999997, "state": "done", "tokens_in": 4284, "tokens_out": 3414}
+{"id": "876357a3db19410db57ba7a5ff2c76b0", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.009723840000000001, "state": "reserved"}
+{"id": "6f21e274bde14c07879232926c3626b4", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.00323072, "state": "done", "tokens_in": 1539, "tokens_out": 3835}
+{"id": "eef15181bff44c488cdb6d118763faf0", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.00473562, "state": "done", "tokens_in": 4604, "tokens_out": 4530}
+{"id": "1f4e052049064bcfbf9373a5597577b0", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.00977235, "state": "reserved"}
+{"id": "876357a3db19410db57ba7a5ff2c76b0", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.00457516, "state": "done", "tokens_in": 1835, "tokens_out": 5591}
+{"id": "1f4e052049064bcfbf9373a5597577b0", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.00420257, "state": "done", "tokens_in": 1857, "tokens_out": 5056}
+{"id": "291348b714c8431794a7f44dcec295c3", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0027167, "state": "reserved"}
+{"id": "d57b7de4d7474b7799e2a43b9a75269b", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00270616, "state": "reserved"}
+{"id": "04f37a44dc70493482c87d65ed98ce5d", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0028285600000000004, "state": "reserved"}
+{"id": "04f37a44dc70493482c87d65ed98ce5d", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0008426900000000001, "state": "done", "tokens_in": 3625, "tokens_out": 629}
+{"id": "275ab9f6bff94339a951e17db859cb24", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0027909899999999997, "state": "reserved"}
+{"id": "291348b714c8431794a7f44dcec295c3", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00104319, "state": "done", "tokens_in": 3483, "tokens_out": 1253}
+{"id": "93bebd67711b451994f5ca5c43c5f56f", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00268015, "state": "reserved"}
+{"id": "95b73e1de7044f1f90aacf3dbeb57331", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00270616, "state": "reserved"}
+{"id": "275ab9f6bff94339a951e17db859cb24", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0010348299999999998, "state": "done", "tokens_in": 3527, "tokens_out": 1209}
+{"id": "93bebd67711b451994f5ca5c43c5f56f", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00107261, "state": "done", "tokens_in": 3385, "tokens_out": 1381}
+{"id": "0a09beec71654a6185039e91ba492f2d", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00267182, "state": "reserved"}
+{"id": "95b73e1de7044f1f90aacf3dbeb57331", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00101954, "state": "done", "tokens_in": 3670, "tokens_out": 1099}
+{"id": "33febfe3d13c477d9110a4a60a106169", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00266995, "state": "reserved"}
+{"id": "0a09beec71654a6185039e91ba492f2d", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0010940700000000002, "state": "done", "tokens_in": 3363, "tokens_out": 1451}
+{"id": "33febfe3d13c477d9110a4a60a106169", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0009443499999999999, "state": "done", "tokens_in": 3575, "tokens_out": 935}
+{"id": "deb882d480994e048cd144c6538379a2", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00266162, "state": "reserved"}
+{"id": "deb882d480994e048cd144c6538379a2", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0007624099999999999, "state": "done", "tokens_in": 3553, "tokens_out": 440}
+{"id": "1f59ff10815b45a39761f2a102ff6216", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.01218367, "state": "reserved"}
+{"id": "f29d6e0d4ba24ebd9c3c2e0536153d44", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.01214968, "state": "reserved"}
+{"id": "edd0b41fc8904e7b896c795b8c47e2df", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.01251301, "state": "reserved"}
+{"id": "edd0b41fc8904e7b896c795b8c47e2df", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.0055751099999999994, "state": "done", "tokens_in": 3372, "tokens_out": 6285}
+{"id": "4b027cce1ac94de4956872dc55e03824", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.011585040000000001, "state": "reserved"}
+{"id": "f29d6e0d4ba24ebd9c3c2e0536153d44", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.0066173000000000004, "state": "done", "tokens_in": 3120, "tokens_out": 7870}
+{"id": "61a55fbcb116451e81acd3af06e0d877", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.01116726, "state": "reserved"}
+{"id": "1f59ff10815b45a39761f2a102ff6216", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.00680374, "state": "done", "tokens_in": 3231, "tokens_out": 8081}
+{"id": "98e4a7d050c64ffc852403a62e2b593e", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.01137384, "state": "reserved"}
+{"id": "4b027cce1ac94de4956872dc55e03824", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.00322627, "state": "done", "tokens_in": 3989, "tokens_out": 2690}
+{"id": "95230939b2d74750af74bc383864a0cf", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.00958557, "state": "reserved"}
+{"id": "61a55fbcb116451e81acd3af06e0d877", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.0021165900000000002, "state": "done", "tokens_in": 3774, "tokens_out": 1227}
+{"id": "d94c1b240d3f40bc848c0d672f1f2650", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.00930309, "state": "reserved"}
+{"id": "98e4a7d050c64ffc852403a62e2b593e", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.00404517, "state": "done", "tokens_in": 4106, "tokens_out": 3789}
+{"id": "c68421402f15456ab8003e1fe429853d", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.009660809999999999, "state": "reserved"}
+{"id": "d94c1b240d3f40bc848c0d672f1f2650", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.00253004, "state": "done", "tokens_in": 1223, "tokens_out": 2995}
+{"id": "95230939b2d74750af74bc383864a0cf", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.00410656, "state": "done", "tokens_in": 1551, "tokens_out": 5063}
+{"id": "c68421402f15456ab8003e1fe429853d", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.004235849999999999, "state": "done", "tokens_in": 1747, "tokens_out": 5154}
+{"id": "d483dd95e4b241ab96ab8b0b70b039d9", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0026878, "state": "reserved"}
+{"id": "a8ab4c0594694fe7b4c95af1cfcdf9c2", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0026667200000000005, "state": "reserved"}
+{"id": "e77d95279c9b4f5c8938111a7159f509", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0028540600000000003, "state": "reserved"}
+{"id": "a8ab4c0594694fe7b4c95af1cfcdf9c2", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0008122900000000001, "state": "done", "tokens_in": 3281, "tokens_out": 707}
+{"id": "96b3ed2416514e3e85155ed2ed307495", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0026563500000000005, "state": "reserved"}
+{"id": "d483dd95e4b241ab96ab8b0b70b039d9", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0009119000000000001, "state": "done", "tokens_in": 3418, "tokens_out": 919}
+{"id": "4fe35a1e66f440469675f7e85e3295ab", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00265108, "state": "reserved"}
+{"id": "e77d95279c9b4f5c8938111a7159f509", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0008799, "state": "done", "tokens_in": 3558, "tokens_out": 764}
+{"id": "a1b3d71c55754d74a2bca9675070bd69", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00280697, "state": "reserved"}
+{"id": "4fe35a1e66f440469675f7e85e3295ab", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00064498, "state": "done", "tokens_in": 3326, "tokens_out": 221}
+{"id": "754a26b07c37478788f5db2a014bdc0f", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00265108, "state": "reserved"}
+{"id": "a1b3d71c55754d74a2bca9675070bd69", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0006595300000000001, "state": "done", "tokens_in": 3437, "tokens_out": 209}
+{"id": "754a26b07c37478788f5db2a014bdc0f", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00073318, "state": "done", "tokens_in": 3326, "tokens_out": 466}
+{"id": "96b3ed2416514e3e85155ed2ed307495", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0010167, "state": "done", "tokens_in": 3270, "tokens_out": 1280}
+{"id": "be3e4c105fef43d08b85f41a5c3ebd6c", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0026401999999999997, "state": "reserved"}
+{"id": "be3e4c105fef43d08b85f41a5c3ebd6c", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00077528, "state": "done", "tokens_in": 3220, "tokens_out": 633}
+{"id": "3eecfa81762048969722573818087fda", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.01224043, "state": "reserved"}
+{"id": "04f083aadfc64a6bafbbd1433c9429ae", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.012228220000000001, "state": "reserved"}
+{"id": "4d952dbc5a384c3cb11130018d9c2191", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.0124678, "state": "reserved"}
+{"id": "04f083aadfc64a6bafbbd1433c9429ae", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.006423559999999999, "state": "done", "tokens_in": 3514, "tokens_out": 7414}
+{"id": "3e2a99243d0945c88c20c328943e7532", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.01135701, "state": "reserved"}
+{"id": "3eecfa81762048969722573818087fda", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.0064123, "state": "done", "tokens_in": 3297, "tokens_out": 7499}
+{"id": "251d86abbbe0450d8edccbd9df9e45ad", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.011304209999999999, "state": "reserved"}
+{"id": "251d86abbbe0450d8edccbd9df9e45ad", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.00305096, "state": "done", "tokens_in": 3944, "tokens_out": 2464}
+{"id": "7ad4f58c7cd94bfbb31ff64ade40ed20", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.0095694, "state": "reserved"}
+{"id": "3e2a99243d0945c88c20c328943e7532", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.00377241, "state": "done", "tokens_in": 4267, "tokens_out": 3330}
+{"id": "36472e32327d4139891e8df99d3565e1", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.009514290000000002, "state": "reserved"}
+{"id": "4d952dbc5a384c3cb11130018d9c2191", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.00847097, "state": "done", "tokens_in": 3438, "tokens_out": 10333}
+{"id": "53dd15015add4322b1fb1baee6680644", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.0115395, "state": "reserved"}
+{"id": "53dd15015add4322b1fb1baee6680644", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.00338399, "state": "done", "tokens_in": 4056, "tokens_out": 2881}
+{"id": "3460e74c2017407992aae072ebd1df22", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.0095727, "state": "reserved"}
+{"id": "36472e32327d4139891e8df99d3565e1", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.00324992, "state": "done", "tokens_in": 1481, "tokens_out": 3889}
+{"id": "7ad4f58c7cd94bfbb31ff64ade40ed20", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.00437758, "state": "done", "tokens_in": 1559, "tokens_out": 5441}
+{"id": "3460e74c2017407992aae072ebd1df22", "stage": "final", "model": "openai/gpt-oss-120b", "usd": 0.0030151799999999997, "state": "done", "tokens_in": 1527, "tokens_out": 3537}
+{"id": "e7783e0ec591416fb3241bed0e3fdb76", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0027158500000000006, "state": "reserved"}
+{"id": "7fcf68915bef44fa8d02d07361e2057b", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0027053100000000003, "state": "reserved"}
+{"id": "96eb7f8cd6024f6ab518ae5f47d061f8", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00282771, "state": "reserved"}
+{"id": "e7783e0ec591416fb3241bed0e3fdb76", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00081942, "state": "done", "tokens_in": 3486, "tokens_out": 630}
+{"id": "834deefcb0cc4c27966a6f9781d6a2ec", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00270293, "state": "reserved"}
+{"id": "7fcf68915bef44fa8d02d07361e2057b", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00086165, "state": "done", "tokens_in": 3673, "tokens_out": 659}
+{"id": "128fd956cfea487f9a4f94171a33b094", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00266876, "state": "reserved"}
+{"id": "96eb7f8cd6024f6ab518ae5f47d061f8", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0009152, "state": "done", "tokens_in": 3628, "tokens_out": 829}
+{"id": "84fa15ec952748ffb9be21d5dc3887e4", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00281394, "state": "reserved"}
+{"id": "128fd956cfea487f9a4f94171a33b094", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00079758, "state": "done", "tokens_in": 3582, "tokens_out": 524}
+{"id": "834deefcb0cc4c27966a6f9781d6a2ec", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0008553800000000001, "state": "done", "tokens_in": 3454, "tokens_out": 745}
+{"id": "f3f815fb08194f209ec1293b0f880147", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0026731800000000003, "state": "reserved"}
+{"id": "84fa15ec952748ffb9be21d5dc3887e4", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00088977, "state": "done", "tokens_in": 3597, "tokens_out": 773}
+{"id": "8b2bbbe4d1dc4555a9385af386de0d11", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0028090100000000002, "state": "reserved"}
+{"id": "f3f815fb08194f209ec1293b0f880147", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00073359, "state": "done", "tokens_in": 3375, "tokens_out": 444}
+{"id": "8b2bbbe4d1dc4555a9385af386de0d11", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00098093, "state": "done", "tokens_in": 3589, "tokens_out": 1030}
+{"id": "f3df6aa82da94a229b634e3fd3ac21f6", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00268865, "state": "reserved"}
+{"id": "257e477078d9467cb7ccb7698a8aaea8", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00266757, "state": "reserved"}
+{"id": "18f6e768485449378985eabcfb9f6e12", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00285491, "state": "reserved"}
+{"id": "257e477078d9467cb7ccb7698a8aaea8", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0008529200000000001, "state": "done", "tokens_in": 3304, "tokens_out": 809}
+{"id": "f08939e20f064fe4ae4b3573e46d5a85", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0026215, "state": "reserved"}
+{"id": "f3df6aa82da94a229b634e3fd3ac21f6", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00096081, "state": "done", "tokens_in": 3441, "tokens_out": 1044}
+{"id": "00896fafa85244619cf7cb2d66de0128", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0026594099999999996, "state": "reserved"}
+{"id": "18f6e768485449378985eabcfb9f6e12", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00101125, "state": "done", "tokens_in": 3581, "tokens_out": 1118}
+{"id": "edd514d1da8b42d488bbab8c52db5ac5", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00280867, "state": "reserved"}
+{"id": "f08939e20f064fe4ae4b3573e46d5a85", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0008360500000000001, "state": "done", "tokens_in": 3173, "tokens_out": 824}
+{"id": "00896fafa85244619cf7cb2d66de0128", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0008878099999999999, "state": "done", "tokens_in": 3361, "tokens_out": 879}
+{"id": "3cbd728f26f14242811eae7c2e39846a", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0026451300000000003, "state": "reserved"}
+{"id": "edd514d1da8b42d488bbab8c52db5ac5", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00090679, "state": "done", "tokens_in": 3443, "tokens_out": 893}
+{"id": "3cbd728f26f14242811eae7c2e39846a", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00071782, "state": "done", "tokens_in": 3314, "tokens_out": 429}
+{"id": "1de9689b6f424558a78af429b646488f", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00268865, "state": "reserved"}
+{"id": "f898abb6eb834292b0e91bc7dae709fd", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00285491, "state": "reserved"}
+{"id": "3609fc702ea842d89a3a7ca6716ea40b", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00266757, "state": "reserved"}
+{"id": "f898abb6eb834292b0e91bc7dae709fd", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0007743700000000001, "state": "done", "tokens_in": 3581, "tokens_out": 460}
+{"id": "f303ac5dc90c4060a5ae2d18ddc6dd91", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0028221000000000006, "state": "reserved"}
+{"id": "3609fc702ea842d89a3a7ca6716ea40b", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00078308, "state": "done", "tokens_in": 3304, "tokens_out": 615}
+{"id": "54797a9292084aaabf5f442b2b39011e", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0026215, "state": "reserved"}
+{"id": "1de9689b6f424558a78af429b646488f", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00087621, "state": "done", "tokens_in": 3441, "tokens_out": 809}
+{"id": "993a0d401036479aba495ab2b1a7671b", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0026451300000000003, "state": "reserved"}
+{"id": "993a0d401036479aba495ab2b1a7671b", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00076174, "state": "done", "tokens_in": 3314, "tokens_out": 551}
+{"id": "f303ac5dc90c4060a5ae2d18ddc6dd91", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00088005, "state": "done", "tokens_in": 3489, "tokens_out": 797}
+{"id": "0457c99e43704fc5839e5a8eddf59f60", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00280867, "state": "reserved"}
+{"id": "54797a9292084aaabf5f442b2b39011e", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00106285, "state": "done", "tokens_in": 3173, "tokens_out": 1454}
+{"id": "0457c99e43704fc5839e5a8eddf59f60", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00076099, "state": "done", "tokens_in": 3443, "tokens_out": 488}
+{"id": "034094c2a82a424496afb208e5e1d89f", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0027167, "state": "reserved"}
+{"id": "2550da6a95aa4b31928eada8aeaa1852", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00270616, "state": "reserved"}
+{"id": "d9ec294e52c74981824aefea2f1d7d67", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0028285600000000004, "state": "reserved"}
+{"id": "034094c2a82a424496afb208e5e1d89f", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00084771, "state": "done", "tokens_in": 3483, "tokens_out": 710}
+{"id": "d9ec294e52c74981824aefea2f1d7d67", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00089021, "state": "done", "tokens_in": 3625, "tokens_out": 761}
+{"id": "2a4218409b1b40f49ef5e43a2c00077f", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00270497, "state": "reserved"}
+{"id": "847f0f8b97de455b94039d8f253d9b70", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0027971100000000002, "state": "reserved"}
+{"id": "2550da6a95aa4b31928eada8aeaa1852", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0009659000000000001, "state": "done", "tokens_in": 3670, "tokens_out": 950}
+{"id": "3e660a11ef82441dbcd24ba44fd097b4", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0026847399999999997, "state": "reserved"}
+{"id": "847f0f8b97de455b94039d8f253d9b70", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00082094, "state": "done", "tokens_in": 3550, "tokens_out": 604}
+{"id": "2a4218409b1b40f49ef5e43a2c00077f", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00097755, "state": "done", "tokens_in": 3459, "tokens_out": 1082}
+{"id": "5ce7a6c9682e41beacff33f2f64e615d", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00268134, "state": "reserved"}
+{"id": "3e660a11ef82441dbcd24ba44fd097b4", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0009163800000000001, "state": "done", "tokens_in": 3618, "tokens_out": 837}
+{"id": "172267e1bf6d425ca424877a3bf74feb", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0026782800000000003, "state": "reserved"}
+{"id": "5ce7a6c9682e41beacff33f2f64e615d", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00083063, "state": "done", "tokens_in": 3391, "tokens_out": 706}
+{"id": "172267e1bf6d425ca424877a3bf74feb", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0008612900000000001, "state": "done", "tokens_in": 3601, "tokens_out": 692}
+{"id": "10d80c9150b64eb087214ccb4acc396f", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00270616, "state": "reserved"}
+{"id": "2beb17b19de34935b62a07fa7edc60f3", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0027167, "state": "reserved"}
+{"id": "c92f5ad3652b41c088e4ad74b173b836", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0028285600000000004, "state": "reserved"}
+{"id": "2beb17b19de34935b62a07fa7edc60f3", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00102375, "state": "done", "tokens_in": 3483, "tokens_out": 1199}
+{"id": "e0c475b5a1e54664b81c571171bdbe16", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0026876300000000003, "state": "reserved"}
+{"id": "c92f5ad3652b41c088e4ad74b173b836", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00102197, "state": "done", "tokens_in": 3625, "tokens_out": 1127}
+{"id": "5eb045d47e2048c89cb948b9dac34265", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00279269, "state": "reserved"}
+{"id": "10d80c9150b64eb087214ccb4acc396f", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0010721, "state": "done", "tokens_in": 3670, "tokens_out": 1245}
+{"id": "1ed7f17ae7df48baabdd28e862c5aafc", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00267777, "state": "reserved"}
+{"id": "5eb045d47e2048c89cb948b9dac34265", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00075575, "state": "done", "tokens_in": 3535, "tokens_out": 430}
+{"id": "e0c475b5a1e54664b81c571171bdbe16", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0007663900000000001, "state": "done", "tokens_in": 3407, "tokens_out": 520}
+{"id": "6e230df58b8744008d54a482352f3ac2", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00268219, "state": "reserved"}
+{"id": "1ed7f17ae7df48baabdd28e862c5aafc", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0008940700000000001, "state": "done", "tokens_in": 3599, "tokens_out": 784}
+{"id": "b5d1d977b96940e99600fa2e5db34ed7", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00266162, "state": "reserved"}
+{"id": "6e230df58b8744008d54a482352f3ac2", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00065487, "state": "done", "tokens_in": 3399, "tokens_out": 214}
+{"id": "b5d1d977b96940e99600fa2e5db34ed7", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00094781, "state": "done", "tokens_in": 3553, "tokens_out": 955}
+{"id": "b25034b51bca4bd58dcead4160296e91", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0026878, "state": "reserved"}
+{"id": "0faa81bc6ebf49d6ab8ac3d8f5d1c27f", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0026667200000000005, "state": "reserved"}
+{"id": "eea5e8103cd44edf8f9a5429277ede97", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0028540600000000003, "state": "reserved"}
+{"id": "eea5e8103cd44edf8f9a5429277ede97", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00077658, "state": "done", "tokens_in": 3558, "tokens_out": 477}
+{"id": "0949706a5dc545bdb0e3205ddfc8e887", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00279898, "state": "reserved"}
+{"id": "b25034b51bca4bd58dcead4160296e91", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0008474600000000001, "state": "done", "tokens_in": 3418, "tokens_out": 740}
+{"id": "0949706a5dc545bdb0e3205ddfc8e887", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00065183, "state": "done", "tokens_in": 3415, "tokens_out": 198}
+{"id": "83cd48b3d9a74fe5a305a558642cd5ba", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00266094, "state": "reserved"}
+{"id": "0faa81bc6ebf49d6ab8ac3d8f5d1c27f", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00109381, "state": "done", "tokens_in": 3281, "tokens_out": 1489}
+{"id": "bf3051edb5a240aaabf8c7c0ff20bad7", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00263578, "state": "reserved"}
+{"id": "83cd48b3d9a74fe5a305a558642cd5ba", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0007943100000000001, "state": "done", "tokens_in": 3351, "tokens_out": 624}
+{"id": "902120ebd30549e48736cdf2eadce444", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00265108, "state": "reserved"}
+{"id": "bf3051edb5a240aaabf8c7c0ff20bad7", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0006996300000000001, "state": "done", "tokens_in": 3207, "tokens_out": 429}
+{"id": "902120ebd30549e48736cdf2eadce444", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00062734, "state": "done", "tokens_in": 3326, "tokens_out": 172}
+{"id": "1c26bf728c694bd1abf8a596f6a77ab7", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00265108, "state": "reserved"}
+{"id": "1c26bf728c694bd1abf8a596f6a77ab7", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00064966, "state": "done", "tokens_in": 3326, "tokens_out": 234}
+{"id": "c443155130984b03be6c7705607f061a", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00265108, "state": "reserved"}
+{"id": "c443155130984b03be6c7705607f061a", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0007288600000000001, "state": "done", "tokens_in": 3326, "tokens_out": 454}
+{"id": "7f566d73e46045c0a66ffcd8786e8df9", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0026878, "state": "reserved"}
+{"id": "72280d808a544d0c8b15e9182da3e4d5", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0026667200000000005, "state": "reserved"}
+{"id": "3d7d345a7c064de683da69c6ac8809c1", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0028540600000000003, "state": "reserved"}
+{"id": "3d7d345a7c064de683da69c6ac8809c1", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00078558, "state": "done", "tokens_in": 3558, "tokens_out": 502}
+{"id": "d87e34322a7b4b31b9a48cf5bb6253ac", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00280119, "state": "reserved"}
+{"id": "7f566d73e46045c0a66ffcd8786e8df9", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00079958, "state": "done", "tokens_in": 3418, "tokens_out": 607}
+{"id": "97518cac160344fa8e62e141e3a4dde2", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0026434300000000004, "state": "reserved"}
+{"id": "d87e34322a7b4b31b9a48cf5bb6253ac", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00060446, "state": "done", "tokens_in": 3418, "tokens_out": 65}
+{"id": "72280d808a544d0c8b15e9182da3e4d5", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0009303700000000001, "state": "done", "tokens_in": 3281, "tokens_out": 1035}
+{"id": "16e462c62b0e4f4197d1ed02fbb66d16", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00264428, "state": "reserved"}
+{"id": "97518cac160344fa8e62e141e3a4dde2", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00064702, "state": "done", "tokens_in": 3302, "tokens_out": 238}
+{"id": "16e462c62b0e4f4197d1ed02fbb66d16", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0006495000000000001, "state": "done", "tokens_in": 3234, "tokens_out": 277}
+{"id": "f3d24b57e4b24c93bda9e5894e134d4c", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0027158500000000006, "state": "reserved"}
+{"id": "112a9752b8a9461297f52ec738f49bb6", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0027053100000000003, "state": "reserved"}
+{"id": "7e2341fddb4c45eeb00aa2c2147b4830", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00282771, "state": "reserved"}
+{"id": "7e2341fddb4c45eeb00aa2c2147b4830", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00085328, "state": "done", "tokens_in": 3628, "tokens_out": 657}
+{"id": "31968a500927404ba12a3b03dd633b24", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00279966, "state": "reserved"}
+{"id": "112a9752b8a9461297f52ec738f49bb6", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00087569, "state": "done", "tokens_in": 3673, "tokens_out": 698}
+{"id": "acf2c39329594f11ad27a6ace99ae19b", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00267012, "state": "reserved"}
+{"id": "f3d24b57e4b24c93bda9e5894e134d4c", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0009364200000000001, "state": "done", "tokens_in": 3486, "tokens_out": 955}
+{"id": "7b2fea30cd4b456fa5e5802aee7b6cf7", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00268202, "state": "reserved"}
+{"id": "7b2fea30cd4b456fa5e5802aee7b6cf7", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00076241, "state": "done", "tokens_in": 3409, "tokens_out": 508}
+{"id": "acf2c39329594f11ad27a6ace99ae19b", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0008971500000000001, "state": "done", "tokens_in": 3579, "tokens_out": 802}
+{"id": "1efb4cb88c404d59aab4b36fe705e717", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00266519, "state": "reserved"}
+{"id": "6ca0decf592145d49db531273cf391e0", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0026628100000000003, "state": "reserved"}
+{"id": "31968a500927404ba12a3b03dd633b24", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0009530399999999999, "state": "done", "tokens_in": 3552, "tokens_out": 970}
+{"id": "93c7ce7f3b36452aba982471026c65c6", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0027860600000000004, "state": "reserved"}
+{"id": "6ca0decf592145d49db531273cf391e0", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0008520299999999999, "state": "done", "tokens_in": 3555, "tokens_out": 688}
+{"id": "1efb4cb88c404d59aab4b36fe705e717", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0008204400000000001, "state": "done", "tokens_in": 3348, "tokens_out": 698}
+{"id": "93c7ce7f3b36452aba982471026c65c6", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00100151, "state": "done", "tokens_in": 3511, "tokens_out": 1124}
+{"id": "096c8239752b457485f47adc248e13e0", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0027158500000000006, "state": "reserved"}
+{"id": "b8ceb3647e9e4a84ba5357535c909f1c", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0027053100000000003, "state": "reserved"}
+{"id": "d55745ae7f284bc4be42cfcc8465b510", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00282771, "state": "reserved"}
+{"id": "d55745ae7f284bc4be42cfcc8465b510", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00076688, "state": "done", "tokens_in": 3628, "tokens_out": 417}
+{"id": "aae2cc3d74cf4aa781eded7f821ad52c", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00279779, "state": "reserved"}
+{"id": "096c8239752b457485f47adc248e13e0", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00083166, "state": "done", "tokens_in": 3486, "tokens_out": 664}
+{"id": "f8525583bbec4233bcb72927015c1b14", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00267182, "state": "reserved"}
+{"id": "b8ceb3647e9e4a84ba5357535c909f1c", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0009505700000000001, "state": "done", "tokens_in": 3673, "tokens_out": 906}
+{"id": "02c27017ae9043108ee652acbd45ed94", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0026847399999999997, "state": "reserved"}
+{"id": "f8525583bbec4233bcb72927015c1b14", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00078405, "state": "done", "tokens_in": 3369, "tokens_out": 587}
+{"id": "e5fbc0973e0f40f3b6626a6d29e8ffde", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00266519, "state": "reserved"}
+{"id": "aae2cc3d74cf4aa781eded7f821ad52c", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0009096900000000001, "state": "done", "tokens_in": 3549, "tokens_out": 851}
+{"id": "a0ff2df0b6be47809be770c8e313e37d", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00279354, "state": "reserved"}
+{"id": "02c27017ae9043108ee652acbd45ed94", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0008993599999999999, "state": "done", "tokens_in": 3628, "tokens_out": 785}
+{"id": "4ae8736967bb4908af3cd2a540166080", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00266094, "state": "reserved"}
+{"id": "e5fbc0973e0f40f3b6626a6d29e8ffde", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0008352, "state": "done", "tokens_in": 3348, "tokens_out": 739}
+{"id": "4ae8736967bb4908af3cd2a540166080", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.00088176, "state": "done", "tokens_in": 3552, "tokens_out": 772}
+{"id": "a0ff2df0b6be47809be770c8e313e37d", "stage": "final", "model": "openai/gpt-oss-20b", "usd": 0.0012218499999999998, "state": "done", "tokens_in": 3545, "tokens_out": 1720}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-30",
+  "grid": [
+    "##K######",
+    "#VANGA##P",
+    "##L#####R",
+    "#DELHI##A",
+    "##O#A###B",
+    "####V#L#H",
+    "###BAVUMA",
+    "####N#K#S",
+    "###SAGAR#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "KALEO",
+      "clue": "Brother of Keawe, both named after Hawaiian sounds.",
+      "topic": "sports",
+      "source": {
+        "title": "Ronda Rousey and Travis Browne say third child will be a boy",
+        "url": "https://allindia.news/news/ronda-rousey-and-travis-browne-say-third-child-will-be-a-boy/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "VANGA",
+      "clue": "Surname of the creator behind the pre‑teaser praised for its longer runtime.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Prabhas' Spirit Pre-Teaser Cleared By CBFC, Three-Minute Promo Fuels Buzz",
+        "url": "https://allindia.news/news/prabhas-spirit-pre-teaser-cleared-by-cbfc-three-minute-promo-fuels-buzz/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "PRABHAS",
+      "clue": "Telugu star leading the Spirit pre‑teaser, known for the Baahubali saga.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Prabhas' Spirit Pre-Teaser Cleared By CBFC, Three-Minute Promo Fuels Buzz",
+        "url": "https://allindia.news/news/prabhas-spirit-pre-teaser-cleared-by-cbfc-three-minute-promo-fuels-buzz/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "DELHI",
+      "clue": "India's capital placed ninth in global stress rankings for 2027.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bengaluru, Delhi and Kolkata in world's 10 most stressful cities, study says",
+        "url": "https://allindia.news/news/bengaluru-delhi-and-kolkata-in-worlds-10-most-stressful-cities-study-says/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "HAVANA",
+      "clue": "Cuban capital city where the US naval shipyard was bombed.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cuba Will Never Surrender, Says President After US Airstrike On Havana",
+        "url": "https://allindia.news/news/cuba-will-never-surrender-says-president-after-us-airstrike-on-havana/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "answer": "LUKA",
+      "clue": "First name of the Slovenian guard leading the Lakers.",
+      "topic": "sports",
+      "source": {
+        "title": "Luka Doncic Scores 40 In Lakers Win After Saying He Barely Moved For Four Days",
+        "url": "https://allindia.news/news/luka-doncic-scores-40-in-lakers-win-after-saying-he-barely-moved/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "BAVUMA",
+      "clue": "Last name of the player moving to No.2 in ICC test list.",
+      "topic": "sports",
+      "source": {
+        "title": "Bavuma moves to second in ICC Test batting rankings",
+        "url": "https://allindia.news/news/bavuma-moves-to-second-in-icc-test-batting-rankings/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "SAGAR",
+      "clue": "Company whose revenue rose 145 percent to ₹255 crore in FY 2026.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Three New Listings Open Higher as Sagar Defence, Supreet Chemicals and Krishna Buildspace Debut",
+        "url": "https://allindia.news/news/three-new-listings-open-higher-as-sagar-defence-supreet-chemicals-and-krishna/",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KALEO"
+        },
+        {
+          "word": "7A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "3D",
+          "guess": "PRABHAS"
+        },
+        {
+          "word": "4A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "5D",
+          "guess": "HAVANA"
+        },
+        {
+          "word": "6D",
+          "guess": "LUKA"
+        },
+        {
+          "word": "2A",
+          "guess": "KARAN"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "VANGA"
+        },
+        {
+          "word": "3D",
+          "guess": "PRABHAS"
+        },
+        {
+          "word": "4A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "5D",
+          "guess": "HAVANA"
+        },
+        {
+          "word": "6D",
+          "guess": "LUKA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "PRABHAS"
+        },
+        {
+          "word": "4A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "5D",
+          "guess": "HAVANA"
+        },
+        {
+          "word": "6D",
+          "guess": "LUKA"
+        },
+        {
+          "word": "7A",
+          "guess": "BAVUMA"
+        },
+        {
+          "word": "8A",
+          "guess": "SAGAR"
+        },
+        {
+          "word": "2A",
+          "guess": "SINGH"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}
