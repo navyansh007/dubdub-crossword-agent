@@ -62,7 +62,7 @@ and the same player:
 | All plays, three per puzzle | 22 of 27 | 7 of 27 |
 
 This is three puzzles per creator, so it is good evidence rather than proof.
-[One page](docs/one_page.md) covers the choices, results and limits.
+[One page](docs/one_page.pdf) covers the choices, results and limits.
 
 See `runs/train/improvement_log.json` for each round's scores and changes, and
 `runs/final/comparison.json` for the trained and untrained creators on the same
@@ -88,6 +88,8 @@ To rebuild the animation after new runs (needs Google Chrome and ffmpeg):
 uv run python docs/demo/export.py
 uv run docs/demo/render.py
 ```
+
+To rebuild the one page, open `docs/one_page.html` in Chrome and print it to PDF.
 
 ## News credit
 
