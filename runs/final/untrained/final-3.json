@@ -1,0 +1,236 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "#####M##M",
+    "#MINSAARA",
+    "#####R##N",
+    "KARTIK##T",
+    "#T###S##H",
+    "#LUUS#MIA",
+    "#E######N",
+    "#EDEN###A",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "MARKS",
+      "clue": "Surname of the oval where the final T20I was played.",
+      "topic": "sports",
+      "source": {
+        "title": "Laura Wolvaardt breaks slump to lead South Africa to T20I series win over India",
+        "url": "https://allindia.news/news/laura-wolvaardt-breaks-slump-to-lead-south-africa-to-t20i-series-win/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "MANTHANA",
+      "clue": "Title component signifying agitation, paired with 'Samudra'.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kannada Thriller Samudra Manthana Makes Modest Opening With Rs 1 Lakh on Day 1",
+        "url": "https://allindia.news/news/kannada-thriller-samudra-manthana-makes-modest-opening-with-rs-1-lakh/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "MINSAARA",
+      "clue": "Song title beginning with a word for 'stellar' in Tamil.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Arjun Dev quit Amazon job in the US for music, releases single Minsaara kaadhal",
+        "url": "https://allindia.news/news/arjun-dev-quit-amazon-job-in-the-us-for-music-releases-single/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "KARTIK",
+      "clue": "His first name starts with the same letter as 'Kohli' and he’s a teen golfer.",
+      "topic": "sports",
+      "source": {
+        "title": "Kapil Dev Wants Indian Golfers Winning Regularly On World Tours",
+        "url": "https://allindia.news/news/kapil-dev-wants-indian-golfers-winning-regularly-on-world-tours/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "ATLEE",
+      "clue": "Tamil director who helmed Shah Rukh Khan's Jawan.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bollywood stars hire south directors to revive careers",
+        "url": "https://allindia.news/news/bollywood-stars-hire-south-directors-to-revive-careers/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "LUUS",
+      "clue": "Her steady presence kept the chase on track.",
+      "topic": "sports",
+      "source": {
+        "title": "Laura Wolvaardt breaks slump to lead South Africa to T20I series win over India",
+        "url": "https://allindia.news/news/laura-wolvaardt-breaks-slump-to-lead-south-africa-to-t20i-series-win/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 7,
+      "answer": "MIA",
+      "clue": "Actress with gothic look appearing in the extended Frankenstein cut.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Weekend streaming list: The Twin, Black Snow 3, Baywatch and more",
+        "url": "https://allindia.news/news/weekend-streaming-list-the-twin-black-snow-3-baywatch-and-more/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "EDEN",
+      "clue": "Its name evokes a biblical garden and hosts cricket celebrations.",
+      "topic": "sports",
+      "source": {
+        "title": "Rohit Sharma to play 300th ODI as Eden Gardens plans tribute",
+        "url": "https://allindia.news/news/rohit-sharma-to-play-300th-odi-as-eden-gardens-plans-tribute/",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MARKS"
+        },
+        {
+          "word": "8A",
+          "guess": "EDEN"
+        },
+        {
+          "word": "4A",
+          "guess": "KARTIK"
+        },
+        {
+          "word": "7A",
+          "guess": "ANA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MANTHANA"
+        },
+        {
+          "word": "5D",
+          "guess": "ATLEE"
+        },
+        {
+          "word": "7A",
+          "guess": "MIA"
+        },
+        {
+          "word": "8A",
+          "guess": "EDEN"
+        },
+        {
+          "word": "1D",
+          "guess": "LANDS"
+        },
+        {
+          "word": "4A",
+          "guess": "KARISA"
+        },
+        {
+          "word": "6A",
+          "guess": "LINA"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "EDEN"
+        },
+        {
+          "word": "7A",
+          "guess": "EVA"
+        },
+        {
+          "word": "4A",
+          "guess": "VIKRAM"
+        },
+        {
+          "word": "1D",
+          "guess": "NEWLA"
+        },
+        {
+          "word": "6A",
+          "guess": "VEDA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 1
+    }
+  ]
+}

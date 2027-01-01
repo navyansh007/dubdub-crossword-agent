@@ -1,0 +1,256 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "W#VAANAM#",
+    "O##K#####",
+    "LEBANON##",
+    "V##S#####",
+    "A#TALWAR#",
+    "A#####S##",
+    "RADIO#S##",
+    "D#####A##",
+    "T###JAMIE"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "WOLVAARDT",
+      "clue": "South African batter who scored 54 off 37 balls in the final T20I.",
+      "topic": "sports",
+      "source": {
+        "title": "Laura Wolvaardt breaks slump to lead South Africa to T20I series win over India",
+        "url": "https://allindia.news/news/laura-wolvaardt-breaks-slump-to-lead-south-africa-to-t20i-series-win/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "VAANAM",
+      "clue": "Tamil word for 'sky' appearing in the film that earned 91.5 crore globally.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Irandu Vaanam crosses Rs 100 crore worldwide gross on Day 8",
+        "url": "https://allindia.news/news/irandu-vaanam-crosses-rs-100-crore-worldwide-gross-on-day-8/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "AKASA",
+      "clue": "New carrier whose fleet reached forty aircraft by mid‑2026.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Indian flyers may face high fares in 2027 as few airlines dominate",
+        "url": "https://allindia.news/news/indian-flyers-may-face-high-fares-in-2027-as-few-airlines-dominate/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "LEBANON",
+      "clue": "Middle Eastern state bordering Israel and the Mediterranean.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UN peacekeepers begin phased withdrawal from south Lebanon",
+        "url": "https://allindia.news/news/un-peacekeepers-begin-phased-withdrawal-from-south-lebanon/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "TALWAR",
+      "clue": "His achievement demonstrates the pathway from domestic rankings to international competition.",
+      "topic": "sports",
+      "source": {
+        "title": "Kapil Dev Wants Indian Golfers Winning Regularly On World Tours",
+        "url": "https://allindia.news/news/kapil-dev-wants-indian-golfers-winning-regularly-on-world-tours/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "ASSAM",
+      "clue": "Northeastern Indian state.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Assam raises dearness allowance and relief to 63 per cent",
+        "url": "https://allindia.news/news/assam-raises-dearness-allowance-and-relief-to-63-per-cent/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "RADIO",
+      "clue": "Broadcast medium using audio waves.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "New broadcast rules link penalties to number of breaches",
+        "url": "https://allindia.news/news/new-broadcast-rules-link-penalties-to-number-of-breaches/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "JAMIE",
+      "clue": "He leads the British thriller released on Netflix at the year’s start.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Weekend streaming list: The Twin, Black Snow 3, Baywatch and more",
+        "url": "https://allindia.news/news/weekend-streaming-list-the-twin-black-snow-3-baywatch-and-more/",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "LEBANON"
+        },
+        {
+          "word": "7A",
+          "guess": "RADIO"
+        },
+        {
+          "word": "1D",
+          "guess": "WOLVAARDT"
+        },
+        {
+          "word": "6D",
+          "guess": "ASSAM"
+        },
+        {
+          "word": "5A",
+          "guess": "SAPTAC"
+        },
+        {
+          "word": "2A",
+          "guess": "VAANAM"
+        },
+        {
+          "word": "8A",
+          "guess": "JAMES"
+        },
+        {
+          "word": "5A",
+          "guess": "SADRAJ"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "RADIO"
+        },
+        {
+          "word": "1D",
+          "guess": "WOLVAARDT"
+        },
+        {
+          "word": "4A",
+          "guess": "LEBANON"
+        },
+        {
+          "word": "6D",
+          "guess": "ASSAM"
+        },
+        {
+          "word": "2A",
+          "guess": "KAANAM"
+        },
+        {
+          "word": "8A",
+          "guess": "JAMIE"
+        },
+        {
+          "word": "2A",
+          "guess": "VANAMI"
+        },
+        {
+          "word": "3D",
+          "guess": "BLAIR"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "LEBANON"
+        },
+        {
+          "word": "3D",
+          "guess": "AKASA"
+        },
+        {
+          "word": "6D",
+          "guess": "ASSAM"
+        },
+        {
+          "word": "7A",
+          "guess": "RADIO"
+        },
+        {
+          "word": "5A",
+          "guess": "GAURAV"
+        },
+        {
+          "word": "8A",
+          "guess": "TOMMY"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}
