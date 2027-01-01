@@ -3,163 +3,175 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Crossword engine: one page</title>
+<title>It learned to be just hard enough</title>
 <style>
   @page { size: A4; margin: 0; }
-  :root { --ink: #111; --red: #e2001a; --muted: #5f5f5f; --rule: #d4d4d4; }
+  :root {
+    --ink: #141414; --red: #d6001c; --muted: #626262; --hair: #bdbdbd;
+    --serif: "Iowan Old Style", Charter, Georgia, serif;
+    --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { background: #e9e9e9; }
   body {
-    width: 210mm; height: 297mm; margin: 0 auto; background: #fff;
-    color: var(--ink); font: 9.4pt/1.4 "Helvetica Neue", Helvetica, Arial, sans-serif;
-    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+    width: 210mm; height: 297mm; margin: 0 auto; padding: 11mm 15mm 9mm;
+    background: #fff; color: var(--ink); font: 10.4pt/1.42 var(--serif);
     display: flex; flex-direction: column; overflow: hidden;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
   }
-  header {
-    background: var(--red); color: #fff; padding: 11mm 14mm 8mm;
-    display: grid; grid-template-columns: 1fr 1fr; column-gap: 8mm; align-items: end;
+  .strip {
+    display: flex; justify-content: space-between; font: 8pt/1 var(--sans);
+    color: var(--muted);
   }
-  h1 { font-size: 33pt; line-height: .98; letter-spacing: -.035em; font-weight: 700; }
-  header p { font-size: 9.5pt; }
-  header a { color: #fff; }
-  .test { padding: 6mm 14mm 0; }
-  .test > p { color: var(--muted); margin-top: .6mm; }
-  h2 { font-size: 12pt; line-height: 1.2; letter-spacing: -.01em; }
-  .creators { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8mm; margin-top: 3mm; }
-  .creator { border-top: .7mm solid var(--ink); padding-top: 2mm; display: grid; grid-template-columns: 31mm 1fr; }
-  .creator h3 { grid-column: 1 / -1; font-size: 9pt; }
-  .score { font-size: 46pt; line-height: 1; font-weight: 700; letter-spacing: -.05em; }
-  .score small { font-size: 9pt; font-weight: 400; letter-spacing: 0; color: var(--muted); margin-left: 1.2mm; }
-  .plays { display: grid; grid-template-columns: repeat(9, 5mm); gap: .8mm; align-content: end; padding-bottom: 1.5mm; }
-  .plays i {
-    height: 5mm; font: 700 7.5pt/4.6mm "Helvetica Neue", Helvetica, Arial, sans-serif;
-    text-align: center; border: .25mm solid #9a9a9a; color: var(--muted);
+  .strip a { color: inherit; text-decoration: none; }
+  .top { border-bottom: .25mm solid var(--ink); padding-bottom: 2.6mm; }
+  h1 {
+    font-size: 53pt; line-height: .96; letter-spacing: -.035em;
+    font-weight: 700; margin: 7mm 0 4.5mm -.6mm;
   }
-  .plays i.hit { background: var(--ink); border-color: var(--ink); color: #fff; }
-  main { flex: 1; padding: 6mm 14mm 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 8mm; }
-  section { border-top: .7mm solid var(--ink); padding: 2mm 0 4.6mm; }
-  section h2 { margin-bottom: 1.6mm; }
-  section p + p, section p + .beliefs { margin-top: 1.6mm; }
-  .beliefs + p { margin-top: 3mm; }
-  b { font-weight: 700; }
-  .beliefs { display: grid; grid-template-columns: 17mm 1fr; align-items: center; row-gap: 1.2mm; }
-  .beliefs strong { font-size: 17pt; line-height: 1; letter-spacing: -.04em; }
-  .bar { height: 1.1mm; background: #e6e6e6; margin-top: .6mm; }
-  .bar i { display: block; height: 100%; background: var(--ink); }
-  footer { margin: 0 14mm 8mm; border-top: .25mm solid var(--rule); padding-top: 2mm; display: flex; justify-content: space-between; color: var(--muted); font-size: 8pt; }
-  footer a { color: inherit; }
+  .deck { font-size: 14.5pt; line-height: 1.34; }
+  .lead {
+    display: grid; grid-template-columns: 81mm 1fr; column-gap: 14mm;
+    margin: 7mm 0 6mm;
+  }
+  .grid { display: grid; grid-template-columns: repeat(9, 9mm); grid-auto-rows: 9mm; }
+  .grid i {
+    margin: .25mm; font: 700 14.5pt/8.5mm var(--sans); text-align: center; color: #fff;
+  }
+  .grid .ink { background: var(--ink); }
+  .grid .red { background: var(--red); }
+  figcaption, .note { font: 8pt/1.4 var(--sans); color: var(--muted); }
+  figcaption { margin-top: 2.4mm; }
+  figcaption b { color: var(--red); }
+  .result { display: flex; flex-direction: column; }
+  .creator + .creator { border-top: .25mm solid var(--hair); margin-top: 5mm; padding-top: 4mm; }
+  .creator h2 { font: 700 9pt/1.3 var(--sans); }
+  .score { font-size: 58pt; line-height: .95; letter-spacing: -.05em; font-weight: 700; }
+  .score small { font-size: 15pt; font-weight: 400; letter-spacing: 0; color: var(--muted); margin-left: 2mm; }
+  .plays { display: grid; grid-template-columns: repeat(27, 1fr); gap: .6mm; margin-top: 1.5mm; }
+  .plays i { height: 4mm; border: .25mm solid #a5a5a5; }
+  .plays .hit { background: var(--ink); border-color: var(--ink); }
+  .result .note { margin-top: auto; }
+  .columns {
+    display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 7mm;
+    border-top: .7mm solid var(--ink); padding-top: 4mm;
+  }
+  .columns h2 { font-size: 14pt; line-height: 1.15; letter-spacing: -.01em; margin-bottom: 1.6mm; }
+  .columns div + h2, .columns p + h2 { margin-top: 4.6mm; }
+  .belief { display: grid; grid-template-columns: 15mm 1fr; align-items: baseline; }
+  .belief strong { font-size: 17pt; line-height: 1.3; letter-spacing: -.03em; }
+  .belief span { font: 8.6pt/1.3 var(--sans); }
+  #beliefs + p { margin-top: 1.6mm; }
+  .second { border-top-width: .25mm; margin-top: 5mm; }
+  .wide { grid-column: span 2; }
+  .bottom { margin-top: auto; border-top: .25mm solid var(--hair); padding-top: 2.6mm; }
 </style>
 </head>
 <body>
-<header>
-  <h1>A crossword<br>engine that<br>learns.</h1>
-  <p>One agent turns a day's news into an 8-word crossword. Another plays it as
-  three fans. The goal is for every fan to solve 5 or 6 words, and the creator
-  has to work out how from the plays alone.</p>
-</header>
+<div class="strip top">
+  <span>Crossword assignment for dubdub</span>
+  <span>Navyansh Kesarwani, 2 January 2027</span>
+</div>
 
-<div class="test">
-  <h2>Did it improve?</h2>
-  <p>Three unseen days, one per row. Three plays each, same news, same player.
-  A filled square is a fan who solved 5 or 6.</p>
-  <div class="creators">
-    <div class="creator" data-name="trained"><h3>After five rounds</h3></div>
-    <div class="creator" data-name="untrained"><h3>Before any rounds</h3></div>
+<h1>It learned to be just hard enough.</h1>
+<p class="deck">My crossword engine reads the day's news and watches three fans
+play. Its goal is a puzzle where each of them solves 5 or 6 of the 8 words.</p>
+
+<div class="lead">
+  <figure>
+    <div class="grid" id="grid"></div>
+    <figcaption>The 30 December puzzle. The headlines give away the black words.
+    The <b>red</b> ones need the full story, one for each fan.</figcaption>
+  </figure>
+  <div class="result">
+    <div class="creator" data-name="trained"><h2>Plays on target, after training</h2></div>
+    <div class="creator" data-name="untrained"><h2>Without training</h2></div>
+    <p class="note">Three unseen days, same news, same player. Three plays per
+    fan per puzzle. On the first plays, the ones I submitted, it was 8 of 9
+    against 2 of 9.</p>
   </div>
 </div>
 
-<main>
+<div class="columns">
   <div>
-    <section>
-      <h2>Key choices</h2>
-      <p><b>The model writes, code builds.</b> gpt-oss-120b finds answers and
-      writes clues. Code picks the 8 words and places them. With a fixed list of
-      8 words, a valid grid existed only about 6% of the time. With 24 or more to
-      choose from, it always did in my tests.</p>
-      <p><b>A small statistical model.</b> It predicts who will solve a clue from
-      three things: whether the fan read the story, whether the headlines give
-      the answer away, and how direct the clue is. It is Bayesian,
-      because five rounds give only about 120 results to learn from.</p>
-      <p><b>A player limited by what it is given.</b> Each fan gets its own
-      stories in full and only the headlines of the rest. It runs on a smaller
-      model, gpt-oss-20b.</p>
-      <p><b>Openly licensed news.</b> AllIndia.news is CC BY 4.0. The Guardian and
-      Indian Express terms forbid this use.</p>
-    </section>
-    <section>
-      <h2>What I rejected</h2>
-      <p><b>One easier/harder dial.</b> It can't help one fan without moving all
-      three.</p>
-      <p><b>Prompt evolution and fine-tuning.</b> They need far more plays than
-      five rounds give.</p>
-      <p><b>Playing many puzzles and sending the best.</b> That is luck, not
-      learning. Every submitted play is the first one.</p>
-    </section>
-    <section>
-      <h2>Where the player is unlike a person</h2>
-      <p>It remembers every detail it read, and knows more trivia than a typical
-      fan. It is bad at spelling and counting letters: it wrote GRAEEM for
-      GRAEME. It never gets bored, so its scores say nothing about fun.</p>
-    </section>
+    <h2>How I built it</h2>
+    <p>One model writes the clues and plain code builds the grid. A small
+    Bayesian model predicts who will solve what, since five rounds give little
+    data. The player is a separate model that reads full stories only on its own
+    topic.</p>
   </div>
   <div>
-    <section>
-      <h2>What the creator learned</h2>
-      <p>It started at 50% for everything. After five rounds, it expects a fan to
-      solve a word:</p>
-      <div class="beliefs" id="beliefs"></div>
-      <p>It now mixes these three kinds of word on purpose. It also keeps a few
-      clue-writing rules, but I did not test what those add on their own.</p>
-    </section>
-    <section>
-      <h2>How far to trust this</h2>
-      <p>On first plays, the ones submitted, it was <b>8 of 9</b> against 2 of 9.
-      That is three puzzles per creator, and repeat plays of one puzzle are not
-      independent. It is good evidence, not proof. In training, fans on target
-      went 2, 1, 1, 2, 3.</p>
-      <p><b>I also changed things by hand.</b> A first training run did not
-      improve (3, 1, 1, 1, 1), so I added the headline check, corrected the
-      reviewer's goal and retrained. Then I fixed a fault where the player sent
-      empty replies, which had scored one fan 0. Before that fix the run read
-      2, 1, 1, 2, 1. I changed nothing after seeing the final days.</p>
-      <p><b>A side effect.</b> Some clues became plain definitions, such as
-      "Northeastern Indian state" for ASSAM. That is less fun, and I would fix it
-      next.</p>
-    </section>
+    <h2>What it learned</h2>
+    <div id="beliefs"></div>
+    <p>These are its odds of a fan solving a word. All began at 50%. Now it mixes
+    the three on purpose.</p>
   </div>
-</main>
+  <div>
+    <h2>What I rejected</h2>
+    <p>A single difficulty dial, which moves all three fans at once. Fine-tuning,
+    which needs far more data. Playing many puzzles and sending the best, which
+    is just luck.</p>
+  </div>
+</div>
 
-<footer>
-  <span>Navyansh Kesarwani</span>
+<div class="columns second">
+  <div class="wide">
+    <h2>How sure am I?</h2>
+    <p>Fairly. Three puzzles each is evidence, not proof, and training was uneven:
+    2, 1, 1, 2, then 3 fans on target. An earlier run did not improve, so I
+    redesigned the creator by hand and retrained it, then fixed a player fault
+    that had scored one fan 0. I changed nothing after the final days. Some clues
+    came out as dull definitions. I'd fix that next.</p>
+  </div>
+  <div>
+    <h2>Not quite a person</h2>
+    <p>The player forgets nothing, knows too much trivia and can't spell. It
+    never gets bored, so it can't say if a puzzle is fun.</p>
+  </div>
+</div>
+
+<div class="strip bottom">
+  <span>News: AllIndia.news, CC BY 4.0. Models: gpt-oss-120b and gpt-oss-20b on Groq.</span>
   <a href="https://github.com/navyansh007/dubdub-crossword-agent">github.com/navyansh007/dubdub-crossword-agent</a>
-</footer>
+</div>
 
 <script src="demo/data.js"></script>
 <script>
   const [low, high] = DATA.target;
   const isHit = (score) => score >= low && score <= high;
+
+  const colors = new Map();
+  for (const word of DATA.puzzle.words) {
+    const needsStory = DATA.checks[word.id] < 0.5;
+    [...word.answer].forEach((_, i) => {
+      const row = word.row - 1 + (word.direction === 'down' ? i : 0);
+      const col = word.col - 1 + (word.direction === 'across' ? i : 0);
+      const key = `${row},${col}`;
+      colors.set(key, needsStory && colors.get(key) !== 'ink' ? 'red' : 'ink');
+    });
+  }
+  document.getElementById('grid').innerHTML = DATA.puzzle.grid
+      .flatMap((line, row) => [...line].map((letter, col) =>
+        letter === '#' ? '<i></i>' :
+            `<i class="${colors.get(`${row},${col}`)}">${letter}</i>`))
+      .join('');
+
   for (const panel of document.querySelectorAll('.creator')) {
     const scores = DATA.comparison
         .filter((row) => row.creator === panel.dataset.name)
         .flatMap((row) => row.words_solved.flatMap(Object.values));
-    const squares = scores.map(
-        (score) => `<i class="${isHit(score) ? 'hit' : ''}">${score}</i>`);
+    const hits = scores.filter(isHit).length;
+    const bars = scores.map((_, i) => `<i class="${i < hits ? 'hit' : ''}"></i>`);
     panel.insertAdjacentHTML('beforeend',
-        `<div class="score">${scores.filter(isHit).length}` +
-        `<small>of ${scores.length}</small></div>` +
-        `<div class="plays">${squares.join('')}</div>`);
+        `<div class="score">${hits}<small>of ${scores.length}</small></div>` +
+        `<div class="plays">${bars.join('')}</div>`);
   }
-  const labels = [
-    'when the fan read the story',
-    'when the headlines give it away',
-    'when neither is true',
-  ];
-  document.getElementById('beliefs').innerHTML =
-      DATA.rounds.at(-1).chances.map((chance, i) => {
-        const percent = `${Math.round(chance * 100)}%`;
-        return `<strong>${percent}</strong><div>${labels[i]}` +
-            `<div class="bar"><i style="width:${percent}"></i></div></div>`;
-      }).join('');
+
+  const labels = ['if they read the story', 'if the headlines give it away', 'if neither'];
+  document.getElementById('beliefs').innerHTML = DATA.rounds.at(-1).chances
+      .map((chance, i) => `<div class="belief"><strong>` +
+          `${Math.round(chance * 100)}%</strong><span>${labels[i]}</span></div>`)
+      .join('');
 </script>
 </body>
 </html>
