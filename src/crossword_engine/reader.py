@@ -18,6 +18,8 @@ _DESCRIPTIONS = {
     "current_affairs_fan": "a follower of politics, business and technology",
 }
 _MAX_TOKENS = 4000
+_ATTEMPTS = 3
+_RETRY_OFFSET = 100
 _SYSTEM = """You are {description}. You are solving a small news crossword.
 
 Today you read these stories in full:
@@ -68,6 +70,7 @@ def fingerprint() -> str:
         TOPICS,
         player.MISS_LIMITS,
         _MAX_TOKENS,
+        _ATTEMPTS,
     ]
     return hashlib.sha256(repr(setup).encode()).hexdigest()[:12]
 
@@ -89,7 +92,11 @@ def asker(
     articles: list[news.Article],
     replay: int = 0,
 ) -> Callable[[list[player.OpenClue]], list[player.Guess]]:
-    """Returns the function a persona uses to answer open clues."""
+    """Returns the function a persona uses to answer open clues.
+
+    The prompt asks for an entry for every clue, so a reply with no entries at
+    all is a failed call and is asked again.
+    """
     system = _system_prompt(persona, articles)
 
     def ask(clues: list[player.OpenClue]) -> list[player.Guess]:
@@ -99,15 +106,18 @@ def asker(
             + (f" [wrong: {', '.join(clue.wrong)}]" if clue.wrong else "")
             for clue in clues
         ]
-        answer = client.ask(
-            stage=stage,
-            model=llm.PLAYER_MODEL,
-            system=system,
-            user="\n".join(lines),
-            schema=_SCHEMA,
-            max_tokens=_MAX_TOKENS,
-            replay=replay,
-        )
+        for attempt in range(_ATTEMPTS):
+            answer = client.ask(
+                stage=stage,
+                model=llm.PLAYER_MODEL,
+                system=system,
+                user="\n".join(lines),
+                schema=_SCHEMA,
+                max_tokens=_MAX_TOKENS,
+                replay=replay + attempt * _RETRY_OFFSET,
+            )
+            if answer["guesses"]:
+                break
         return [
             player.Guess(row["id"], row["guess"], row["confidence"])
             for row in answer["guesses"]
