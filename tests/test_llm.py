@@ -50,3 +50,11 @@ def test_failed_call_stays_reserved(tmp_path):
     with pytest.raises(TimeoutError):
         _ask(client)
     assert client.spent_usd() > 0
+
+
+def test_invalid_json_is_retried(tmp_path):
+    answers = iter(["", '{"ok": true}'])
+    client = llm.Client(tmp_path, lambda _: (next(answers), 1000, 100))
+    assert _ask(client) == {"ok": True}
+    expected = 2 * (1000 * 0.17 + 100 * 0.36) / 1e6
+    assert client.spent_usd() == pytest.approx(expected)

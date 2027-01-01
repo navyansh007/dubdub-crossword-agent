@@ -4,6 +4,7 @@ from collections.abc import Callable
 import hashlib
 import json
 import pathlib
+import threading
 import uuid
 
 import dotenv
@@ -17,6 +18,7 @@ _USD_PER_MILLION_TOKENS = {
     PLAYER_MODEL: (0.17, 0.36),
 }
 _MIN_CHARS_PER_TOKEN = 2
+_ATTEMPTS = 3
 
 Sender = Callable[[dict], tuple[str, int, int]]
 
@@ -35,7 +37,7 @@ def _send_to_groq(request: dict) -> tuple[str, int, int]:
     response = groq.Groq(max_retries=5).chat.completions.create(**request)
     usage = response.usage
     content = response.choices[0].message.content
-    return content, usage.prompt_tokens, usage.completion_tokens
+    return content or "", usage.prompt_tokens, usage.completion_tokens
 
 
 class Client:
@@ -63,6 +65,7 @@ class Client:
         self._ledger = folder / "ledger.jsonl"
         self._send = send
         self._limit_usd = min(limit_usd, HARD_LIMIT_USD)
+        self._lock = threading.Lock()
         self._cache.mkdir(parents=True, exist_ok=True)
 
     def spent_usd(self) -> float:
@@ -124,22 +127,39 @@ class Client:
         if cached.exists():
             return json.loads(cached.read_text())
 
-        worst = _cost(model, len(body) // _MIN_CHARS_PER_TOKEN, max_tokens)
-        spent = self.spent_usd()
-        if spent + worst > self._limit_usd:
-            raise BudgetExceededError(
-                f"${spent:.3f} spent; this call could add ${worst:.3f}"
-            )
-        call = {"id": uuid.uuid4().hex, "stage": stage, "model": model}
-        self._record(**call, usd=worst, state="reserved")
-        content, tokens_in, tokens_out = self._send(request)
-        self._record(
-            **call,
-            usd=_cost(model, tokens_in, tokens_out),
-            state="done",
-            tokens_in=tokens_in,
-            tokens_out=tokens_out,
-        )
-        answer = json.loads(content)
+        answer = self._request_json(request, {"stage": stage, "model": model})
         cached.write_text(json.dumps(answer))
         return answer
+
+    def _request_json(self, request: dict, labels: dict) -> dict:
+        """Sends a request, trying again if the answer is not valid JSON."""
+        for attempt in range(_ATTEMPTS):
+            try:
+                return json.loads(self._request(request, labels))
+            except (groq.BadRequestError, json.JSONDecodeError):
+                if attempt == _ATTEMPTS - 1:
+                    raise
+        raise AssertionError("unreachable")
+
+    def _request(self, request: dict, labels: dict) -> str:
+        model = request["model"]
+        tokens = len(json.dumps(request)) // _MIN_CHARS_PER_TOKEN
+        worst = _cost(model, tokens, request["max_completion_tokens"])
+        call = {"id": uuid.uuid4().hex, **labels}
+        with self._lock:
+            spent = self.spent_usd()
+            if spent + worst > self._limit_usd:
+                raise BudgetExceededError(
+                    f"${spent:.3f} spent; this call could add ${worst:.3f}"
+                )
+            self._record(**call, usd=worst, state="reserved")
+        content, tokens_in, tokens_out = self._send(request)
+        with self._lock:
+            self._record(
+                **call,
+                usd=_cost(model, tokens_in, tokens_out),
+                state="done",
+                tokens_in=tokens_in,
+                tokens_out=tokens_out,
+            )
+        return content
