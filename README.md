@@ -15,13 +15,13 @@ uv sync
 uv run crossword train   # 5 rounds on 5 days, updating the creator each time
 uv run crossword final   # puzzles for 3 unseen days, trained and untrained
 uv run pytest
-uv run python starter/check_puzzle.py runs/final/final-*.json
+uv run python starter/check_puzzle.py runs/final/final-?.json
 ```
 
 These commands replay the saved model replies in `runs/llm_cache`, so they give
 the committed results without an API key and at no cost. To make new calls, copy
 `.env.example` to `.env`, add a Groq key, and delete `runs/llm_cache` and
-`runs/ledger.jsonl`. A full run costs about $0.55. The client refuses any call
+`runs/ledger.jsonl`. A full run costs about $0.60. The client refuses any call
 that could take total spending past $0.90.
 
 ## How it works
