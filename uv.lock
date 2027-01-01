@@ -50,7 +50,6 @@ dependencies = [
     { name = "groq" },
     { name = "httpx" },
     { name = "numpy" },
-    { name = "pydantic" },
     { name = "python-dotenv" },
 ]
 
@@ -66,7 +65,6 @@ requires-dist = [
     { name = "groq" },
     { name = "httpx" },
     { name = "numpy" },
-    { name = "pydantic" },
     { name = "python-dotenv" },
 ]
 

@@ -8,9 +8,11 @@ dependencies = [
     "groq",
     "httpx",
     "numpy",
-    "pydantic",
     "python-dotenv",
 ]
+
+[project.scripts]
+crossword = "crossword_engine.cli:main"
 
 [dependency-groups]
 dev = ["pytest", "pytest-xdist", "ruff"]
