@@ -6,6 +6,15 @@ entertainment fan and a current affairs fan. The target is for each persona to
 solve 5 or 6 of the 8 words. After each puzzle the creator updates itself, using
 only how the player played.
 
+![The engine reading one day's news, writing and testing clues, building a grid,
+being played by three personas, and learning over five
+rounds](docs/demo.gif)
+
+This is a real run, replayed from the saved files: every clue, grid, guess and
+number comes from `runs/`. Black words can be found from the headlines. Red words
+need the full story, so mostly one fan can solve them.
+[Watch it as a video](docs/demo.mp4) to pause it.
+
 ## Run it
 
 Requires [uv](https://docs.astral.sh/uv/).
@@ -59,7 +68,15 @@ because its failures led to the headline check and a corrected reviewer prompt.
 | `tests/` | Offline tests, including a full run with a scripted model |
 | `starter/` | Checker and sample supplied with the assignment |
 | `data/news/` | The stories used |
+| `docs/demo/` | Source of the animation above |
 | `runs/` | Puzzles, creator states, logs and saved model replies |
+
+To rebuild the animation after new runs (needs Google Chrome and ffmpeg):
+
+```bash
+uv run python docs/demo/export.py
+uv run docs/demo/render.py
+```
 
 ## News credit
 
