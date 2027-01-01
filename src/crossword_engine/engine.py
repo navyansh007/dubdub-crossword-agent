@@ -24,7 +24,7 @@ TRAINING_DATES = (
     "2026-12-29",
 )
 FINAL_DATES = ("2026-12-30", "2026-12-31", "2027-01-01")
-SPENDING_LIMITS_USD = {"pilot": 0.20, "train": 0.50, "final": 0.90}
+SPENDING_LIMITS_USD = {"pilot": 0.20, "train": 0.55, "final": 0.90}
 _FINAL_PLAYS = 3
 _INDIA = zoneinfo.ZoneInfo("Asia/Kolkata")
 

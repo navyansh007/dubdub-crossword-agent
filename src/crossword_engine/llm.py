@@ -17,7 +17,6 @@ _USD_PER_MILLION_TOKENS = {
     CREATOR_MODEL: (0.33, 0.71),
     PLAYER_MODEL: (0.17, 0.36),
 }
-_EFFORT = {CREATOR_MODEL: "medium", PLAYER_MODEL: "low"}
 _MIN_CHARS_PER_TOKEN = 2
 _ATTEMPTS = 3
 
@@ -88,6 +87,7 @@ class Client:
         user: str,
         schema: dict,
         max_tokens: int,
+        effort: str = "low",
         replay: int = 0,
     ) -> dict:
         """Returns the model's answer as an object matching the schema.
@@ -99,6 +99,7 @@ class Client:
             user: User prompt.
             schema: JSON schema, enforced by Groq's strict mode.
             max_tokens: Limit on reasoning and output tokens together.
+            effort: How long the model reasons: low, medium or high.
             replay: Change this to get a fresh answer to the same prompt.
 
         Raises:
@@ -118,7 +119,7 @@ class Client:
                     "schema": schema,
                 },
             },
-            "reasoning_effort": _EFFORT[model],
+            "reasoning_effort": effort,
             "max_completion_tokens": max_tokens,
         }
         body = json.dumps([request, replay], sort_keys=True)
