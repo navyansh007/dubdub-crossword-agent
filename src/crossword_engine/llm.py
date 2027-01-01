@@ -17,6 +17,7 @@ _USD_PER_MILLION_TOKENS = {
     CREATOR_MODEL: (0.33, 0.71),
     PLAYER_MODEL: (0.17, 0.36),
 }
+_EFFORT = {CREATOR_MODEL: "medium", PLAYER_MODEL: "low"}
 _MIN_CHARS_PER_TOKEN = 2
 _ATTEMPTS = 3
 
@@ -117,7 +118,7 @@ class Client:
                     "schema": schema,
                 },
             },
-            "reasoning_effort": "low",
+            "reasoning_effort": _EFFORT[model],
             "max_completion_tokens": max_tokens,
         }
         body = json.dumps([request, replay], sort_keys=True)

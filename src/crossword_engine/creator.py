@@ -18,21 +18,26 @@ _ANSWERS_PER_STORY = 3
 _MAX_WORDS_PER_STORY = 2
 _POOL_SIZE = 24
 _LAYOUTS = 150
+_SELF_REFERENCE = re.compile(
+    r"\b(story|article|critique|mentioned|listed among)\b", re.IGNORECASE
+)
 _MAX_RULES = 8
 _MAX_NEW_RULES = 3
-_WRITER_TOKENS = 9000
-_CHECKER_TOKENS = 6000
-_REVIEWER_TOKENS = 5000
+_WRITER_TOKENS = 14000
+_CHECKER_TOKENS = 12000
+_REVIEWER_TOKENS = 8000
 
 _WRITER = """You write a small daily news crossword that people enjoy.
 
-For each story choose {count} different answers. An answer is one word of 3 to
-9 letters, A to Z only, that appears in that story exactly as you spell it.
-Prefer names, places, teams, titles and vivid things over dull general words.
-Where the headline has a good answer, take one from the headline. Take the
-others from the body of the story, using words that are not in the headline.
+For every story choose {count} different answers, so {total} answers in all. An
+answer is one word of 3 to 9 letters, A to Z only, that appears in that story
+exactly as you spell it. Prefer well-known names, places, teams, titles and
+vivid things. Avoid dull general words, obscure initials and little-known
+surnames. Where the headline has a good answer, take one from the headline.
+Take the others from the body of the story, using words that are not in the
+headline.
 
-Write three clues for every answer:
+Write three different clues for every answer. None may be empty.
 - oblique: a playful hint. A reader of the story gets it after some thought.
 - medium: states a fact from the story plainly.
 - direct: the easiest fair clue, such as a definition plus the key fact.
@@ -40,15 +45,24 @@ Write three clues for every answer:
 Rules for every clue:
 - At most 15 words, and true according to the story.
 - Exactly one sensible answer of that length.
-- Makes sense by itself. Never mention "the story" or "the article".
+- Makes sense to someone who has not seen the story. Name the person, team,
+  film, company or place involved. Never write "the case", "the game", "she"
+  or "the company" without saying which.
+- Never mentions a story, article, review or report.
 - Never contains the answer, part of it, or another form of it.
 - No jokes about death, crime, illness or suffering.
+
+Bad: "Initials of the body discussed." Good: "City where India sealed the
+series against Sri Lanka with a day to spare."
 {rules}"""
 _CHECKER = """You check crossword clues against news stories. For each numbered
 clue, give the one-word answer that fits best, in capital letters, with exactly
 the stated number of letters. Use the stories below. Give an empty answer if
-the clue is unfair, is not supported by the stories, or has several equally
-good answers.
+the clue:
+- is unfair, or is not supported by the stories;
+- has several equally good answers;
+- is too vague to make sense without the stories, for example "the game" or
+  "she" without saying which game or who.
 
 {stories}"""
 _REVIEWER = """You improve the clue writing of a daily news crossword. Three
@@ -149,11 +163,20 @@ def _tokens(text: str) -> set[str]:
 
 
 def _leaks(answer: str, clue: str) -> bool:
+    """Returns whether the clue gives away the answer."""
     squashed = re.sub(r"[^A-Z]", "", clue.upper())
     stem = answer[:5]
     return answer in squashed or any(
         word.startswith(stem) or (len(word) > 3 and answer.startswith(word))
         for word in _tokens(clue)
+    )
+
+
+def _is_usable(answer: str, clue: str) -> bool:
+    return bool(
+        clue.strip()
+        and not _SELF_REFERENCE.search(clue)
+        and not _leaks(answer, clue)
     )
 
 
@@ -171,7 +194,11 @@ def _write(
     answer = client.ask(
         stage=stage,
         model=llm.CREATOR_MODEL,
-        system=_WRITER.format(count=_ANSWERS_PER_STORY, rules=rules),
+        system=_WRITER.format(
+            count=_ANSWERS_PER_STORY,
+            total=_ANSWERS_PER_STORY * len(articles),
+            rules=rules,
+        ),
         user=_numbered(articles),
         schema=_WRITER_SCHEMA,
         max_tokens=_WRITER_TOKENS,
@@ -189,7 +216,7 @@ def _write(
         clues = {
             level: row[level].strip()
             for level in difficulty.LEVELS
-            if row[level].strip() and not _leaks(word, row[level])
+            if _is_usable(word, row[level])
         }
         candidates.append(Candidate(word, article, False, clues))
     return candidates
