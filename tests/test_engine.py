@@ -9,6 +9,7 @@ import pytest
 
 from crossword_engine import creator
 from crossword_engine import engine
+from crossword_engine import grid
 from crossword_engine import llm
 from crossword_engine import news
 from crossword_engine import reader
@@ -33,7 +34,7 @@ class _ScriptedGroq:
         elif system.startswith("You write"):
             reply = {"answers": self._write(user)}
         else:
-            reply = {"answers": self._check(user)}
+            reply = {"answers": self._check(system, user)}
         return json.dumps(reply), 1000, 100
 
     def _write(self, user):
@@ -49,10 +50,11 @@ class _ScriptedGroq:
                 rows.append({"story": int(number), "answer": word, **clues})
         return rows
 
-    def _check(self, user):
+    def _check(self, system, user):
         return [
-            {"clue": int(n), "answer": self._answers[clue]}
+            {"clue": int(n), "answer": self._answers[clue], "confidence": 0.9}
             for n, clue in re.findall(r"(\d+)\. \(.*?\) (.+)", user)
+            if self._answers[clue] in system
         ]
 
     def _guess(self, system, user):
@@ -116,7 +118,9 @@ def test_full_run(project, check):
     added = log[0]["what_changed"]["rules_added"]
     assert [rule["text"] for rule in added] == ["Name the sport."]
     chances = log[-1]["what_changed"]["solve_chances_after"]
-    assert chances["own topic"] > chances["other topic, medium clue"]
+    unread = chances["did not read it, headlines do not help"]
+    assert unread < chances["did not read it, headlines give the answer"]
+    assert unread < chances["read the full story"]
 
     calls = len(groq.requests)
     assert engine.Engine(project, "train", groq).train() == log
@@ -158,3 +162,11 @@ def test_player_sees_only_its_own_stories(project):
 )
 def test_clue_leaks(answer, clue, leaks):
     assert creator._leaks(answer, clue) == leaks
+
+
+def test_near_twins_cannot_share_a_grid():
+    layout = [
+        grid.Placement("MEGHNA", 0, 0, False),
+        grid.Placement("MEGHANA", 0, 0, True),
+    ]
+    assert not creator._is_varied(layout, ["a", "b"])

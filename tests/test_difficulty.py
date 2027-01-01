@@ -10,7 +10,7 @@ from crossword_engine import difficulty
 
 
 def test_untrained_model_has_no_opinion():
-    features = np.array(difficulty.describe(True, False, "direct", 0.3))
+    features = np.array(difficulty.describe(True, 0.0, "direct"))
     assert difficulty.Model().predict(features) == pytest.approx(0.5)
 
 
@@ -28,18 +28,18 @@ def test_chance_on_target_matches_enumeration():
 
 def test_model_recovers_solve_rates():
     rng = random.Random(0)
-    rates = {(True, False): 0.95, (False, True): 0.8, (False, False): 0.15}
+    rates = {(True, 0.0): 0.95, (False, 1.0): 0.8, (False, 0.0): 0.15}
     observations = [
         difficulty.Observation(
-            difficulty.describe(own, headline, "medium", 0.3),
+            difficulty.describe(own, check, "medium"),
             rng.random() < rate,
         )
-        for (own, headline), rate in rates.items()
+        for (own, check), rate in rates.items()
         for _ in range(40)
     ]
     model = difficulty.Model(observations)
-    for (own, headline), rate in rates.items():
-        features = difficulty.describe(own, headline, "medium", 0.3)
+    for (own, check), rate in rates.items():
+        features = difficulty.describe(own, check, "medium")
         assert model.predict(np.array(features)) == pytest.approx(
             rate, abs=0.12
         )

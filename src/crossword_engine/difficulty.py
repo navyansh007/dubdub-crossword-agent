@@ -9,7 +9,7 @@ import numpy as np
 
 TARGET = (5, 6)
 LEVELS = {"oblique": -1.0, "medium": 0.0, "direct": 1.0}
-FEATURES = ("baseline", "own_topic", "headline", "directness", "crossings")
+FEATURES = ("baseline", "own_topic", "headline_check", "directness")
 _PRIOR_VARIANCE = 2.0
 _NEWTON_STEPS = 25
 
@@ -23,23 +23,21 @@ class Observation:
 
 
 def describe(
-    own_topic: bool, in_headline: bool, level: str, crossings: float
+    own_topic: bool, headline_check: float, level: str
 ) -> tuple[float, ...]:
-    """Returns a word's features for one persona, in FEATURES order.
+    """Returns a clue's features for one persona, in FEATURES order.
 
     Args:
         own_topic: Whether the persona read the full story.
-        in_headline: Whether the answer appears in any headline that day.
+        headline_check: How surely the creator solved the clue from the
+            headlines alone, from 0 to 1.
         level: A key of LEVELS.
-        crossings: Share of the word's letters that cross other words.
     """
-    headline_only = in_headline and not own_topic
     return (
         1.0,
         float(own_topic),
-        float(headline_only),
+        0.0 if own_topic else headline_check,
         LEVELS[level],
-        crossings,
     )
 
 

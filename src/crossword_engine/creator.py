@@ -3,6 +3,8 @@
 from collections.abc import Iterator
 from concurrent import futures
 import dataclasses
+import difflib
+import itertools
 import random
 import re
 
@@ -16,6 +18,7 @@ from crossword_engine import reader
 
 _ANSWERS_PER_STORY = 3
 _MAX_WORDS_PER_STORY = 2
+_MAX_SIMILARITY = 0.8
 _POOL_SIZE = 24
 _LAYOUTS = 150
 _SELF_REFERENCE = re.compile(
@@ -24,7 +27,7 @@ _SELF_REFERENCE = re.compile(
 _MAX_RULES = 8
 _MAX_NEW_RULES = 3
 _WRITER_TOKENS = 14000
-_CHECKER_TOKENS = 12000
+_SOLVER_TOKENS = 12000
 _REVIEWER_TOKENS = 8000
 
 _WRITER = """You write a small daily news crossword that people enjoy.
@@ -57,28 +60,40 @@ series against Sri Lanka with a day to spare."
 {rules}"""
 _CHECKER = """You check crossword clues against news stories. For each numbered
 clue, give the one-word answer that fits best, in capital letters, with exactly
-the stated number of letters. Use the stories below. Give an empty answer if
-the clue:
+the stated number of letters, and your confidence from 0 to 1. Use the stories
+below. Give an empty answer if the clue:
 - is unfair, or is not supported by the stories;
 - has several equally good answers;
 - is too vague to make sense without the stories, for example "the game" or
   "she" without saying which game or who.
 
 {stories}"""
+_HEADLINE_SOLVER = """You have seen only today's news headlines, listed below.
+For each numbered crossword clue, give the one-word answer in capital letters,
+with exactly the stated number of letters, and your confidence from 0 to 1. Use
+the headlines and ordinary general knowledge. Give an empty answer if you
+cannot tell.
+
+{headlines}"""
 _REVIEWER = """You improve the clue writing of a daily news crossword. Three
-fixed readers play each puzzle. Each read full stories on its own topic and
-only the headlines of the rest. The goal is for every reader to solve 5 or 6
-of the 8 words, and to enjoy it.
+fixed readers play each puzzle. Each read the full stories on its own topic and
+only the headlines of the rest. The goal is for every reader to solve exactly 5
+or 6 of the 8 words, so each reader should miss 2 or 3. Misses by readers who
+did not read the story are expected and are not a fault.
 
 A separate model already decides how hard each word should be and which words
-to mix. Your job is the writing: find clues that were unclear, ambiguous,
-misleading or too easy to guess without the news, and say what to do instead.
+to mix. Do not propose rules that make clues easier or harder in general, or
+that tie clues to headlines. Your job is fairness and fun. Look for:
+- a reader who read the story but still missed the word;
+- wrong guesses that fit the clue as well as the answer does;
+- clues that are dull, clumsy or confusing.
 
 Propose at most {limit} new rules for writing clues or choosing answers. Each
-must be general, one sentence, follow from the results, and cite the word ids
-that show the problem. Propose none if the results do not support one. Retire
-a current rule if the results show it does not help. Say in the diagnosis, in
-two or three plain sentences, what happened and why."""
+must be general, one sentence, follow from the results, differ from the current
+rules, and cite the word ids that show the problem. Propose none if the results
+do not support one. Retire a current rule if the results show it does not help.
+Say in the diagnosis, in two or three plain sentences, what happened and why,
+including whether the puzzle was too easy or too hard and for whom."""
 
 
 def _object(**properties: dict) -> dict:
@@ -106,8 +121,14 @@ _WRITER_SCHEMA = _object(
         )
     )
 )
-_CHECKER_SCHEMA = _object(
-    answers=_array(_object(clue={"type": "integer"}, answer=_TEXT))
+_SOLVER_SCHEMA = _object(
+    answers=_array(
+        _object(
+            clue={"type": "integer"},
+            answer=_TEXT,
+            confidence={"type": "number"},
+        )
+    )
 )
 _REVIEWER_SCHEMA = _object(
     diagnosis=_TEXT,
@@ -117,13 +138,20 @@ _REVIEWER_SCHEMA = _object(
 
 
 @dataclasses.dataclass(frozen=True)
+class Clue:
+    """A clue, and how surely the headlines alone give away its answer."""
+
+    text: str
+    headline_check: float = 0.0
+
+
+@dataclasses.dataclass(frozen=True)
 class Candidate:
     """A possible answer, with one clue for each difficulty level."""
 
     answer: str
     article: news.Article
-    in_headline: bool
-    clues: dict[str, str]
+    clues: dict[str, Clue]
 
 
 @dataclasses.dataclass
@@ -150,8 +178,8 @@ class Draft:
 
     Attributes:
         puzzle: The puzzle in the submission format, with no plays.
-        notes: For each word id, the clue level, whether the answer is in a
-            headline, and each persona's features and predicted solve chance.
+        notes: For each word id, the clue level, the headline check, and each
+            persona's features and predicted solve chance.
     """
 
     puzzle: dict
@@ -202,6 +230,7 @@ def _write(
         user=_numbered(articles),
         schema=_WRITER_SCHEMA,
         max_tokens=_WRITER_TOKENS,
+        effort="medium",
     )
     candidates = []
     for row in answer["answers"]:
@@ -214,106 +243,132 @@ def _write(
         if word not in _tokens(f"{article.title} {article.text}"):
             continue
         clues = {
-            level: row[level].strip()
+            level: Clue(row[level].strip())
             for level in difficulty.LEVELS
             if _is_usable(word, row[level])
         }
-        candidates.append(Candidate(word, article, False, clues))
+        candidates.append(Candidate(word, article, clues))
     return candidates
 
 
-def _verify(
+def _solve(
     client: llm.Client,
     stage: str,
-    articles: list[news.Article],
+    system: str,
     candidates: list[Candidate],
-) -> list[Candidate]:
-    """Drops clues that a second reader cannot solve from the stories."""
+    effort: str,
+) -> dict[tuple[str, str], float]:
+    """Tries every clue without being shown the answers.
+
+    Returns:
+        The confidence of each correct solution, by answer and clue level.
+    """
     clues = [
-        (i, level, text)
-        for i, candidate in enumerate(candidates)
-        for level, text in candidate.clues.items()
+        (candidate.answer, level, clue.text)
+        for candidate in candidates
+        for level, clue in candidate.clues.items()
     ]
     random.Random(0).shuffle(clues)
     lines = [
-        f"{n}. ({len(candidates[i].answer)} letters) {text}"
-        for n, (i, _, text) in enumerate(clues)
+        f"{i}. ({len(answer)} letters) {text}"
+        for i, (answer, _, text) in enumerate(clues)
     ]
-    answer = client.ask(
+    reply = client.ask(
         stage=stage,
         model=llm.CREATOR_MODEL,
-        system=_CHECKER.format(stories=_numbered(articles)),
+        system=system,
         user="\n".join(lines),
-        schema=_CHECKER_SCHEMA,
-        max_tokens=_CHECKER_TOKENS,
+        schema=_SOLVER_SCHEMA,
+        max_tokens=_SOLVER_TOKENS,
+        effort=effort,
     )
-    solved = {
-        row["clue"]: row["answer"].strip().upper() for row in answer["answers"]
+    solutions = {row["clue"]: row for row in reply["answers"]}
+    return {
+        (answer, level): min(max(solutions[i]["confidence"], 0.0), 1.0)
+        for i, (answer, level, _) in enumerate(clues)
+        if i in solutions and solutions[i]["answer"].strip().upper() == answer
     }
-    good: dict[int, dict[str, str]] = {}
-    for n, (i, level, text) in enumerate(clues):
-        if solved.get(n) == candidates[i].answer:
-            good.setdefault(i, {})[level] = text
-    return [
-        dataclasses.replace(candidates[i], clues=good[i]) for i in sorted(good)
-    ]
 
 
 def find_candidates(
     client: llm.Client, stage: str, articles: list[news.Article], state: State
 ) -> list[Candidate]:
-    """Returns checked candidates from all topics, without repeated answers."""
+    """Returns checked candidates from all topics, without repeated answers.
+
+    Clues that cannot be solved from the full stories are dropped. The rest
+    are tried again from the headlines alone, to judge who could solve them.
+    """
+    headlines = "\n".join(f"- {article.title}" for article in articles)
 
     def work(topic: str) -> list[Candidate]:
-        own = [a for a in articles if a.topic == topic]
-        return _verify(client, stage, own, _write(client, stage, own, state))
+        own = [article for article in articles if article.topic == topic]
+        written = _write(client, stage, own, state)
+        checker = _CHECKER.format(stories=_numbered(own))
+        fair = _solve(client, stage, checker, written, "low")
+        fair_only = [
+            dataclasses.replace(
+                candidate,
+                clues={
+                    level: clue
+                    for level, clue in candidate.clues.items()
+                    if (candidate.answer, level) in fair
+                },
+            )
+            for candidate in written
+        ]
+        solver = _HEADLINE_SOLVER.format(headlines=headlines)
+        easy = _solve(client, stage, solver, fair_only, "medium")
+        return [
+            dataclasses.replace(
+                candidate,
+                clues={
+                    level: Clue(
+                        clue.text, easy.get((candidate.answer, level), 0.0)
+                    )
+                    for level, clue in candidate.clues.items()
+                },
+            )
+            for candidate in fair_only
+            if candidate.clues
+        ]
 
     with futures.ThreadPoolExecutor() as pool:
-        found = [
-            c for group in pool.map(work, news.TOPIC_SECTIONS) for c in group
-        ]
-    headlines = _tokens(" ".join(a.title for a in articles))
-    unique = {c.answer: c for c in reversed(found)}
-    return [
-        dataclasses.replace(c, in_headline=c.answer in headlines)
-        for c in unique.values()
-    ]
+        groups = list(pool.map(work, news.TOPIC_SECTIONS))
+    unique = {c.answer: c for group in reversed(groups) for c in group}
+    return list(unique.values())
 
 
-def _features(
-    candidate: Candidate, level: str, crossings: float
-) -> list[tuple[float, ...]]:
-    """Returns the word's features for each persona."""
+def _features(candidate: Candidate, level: str) -> list[tuple[float, ...]]:
+    """Returns the clue's features for each persona."""
     return [
         difficulty.describe(
             candidate.article.topic == topic,
-            candidate.in_headline,
+            candidate.clues[level].headline_check,
             level,
-            crossings,
         )
         for topic in reader.TOPICS.values()
     ]
 
 
-def _crossing_shares(layout: list[grid.Placement]) -> dict[str, float]:
-    cells = [cell for word in layout for cell in word.cells()]
-    return {
-        word.answer: sum(cells.count(cell) > 1 for cell in word.cells())
-        / len(word.answer)
-        for word in layout
-    }
+def _is_varied(layout: list[grid.Placement], urls: list[str]) -> bool:
+    """Returns whether no story dominates and no two answers look alike."""
+    answers = [word.answer for word in layout]
+    return max(map(urls.count, urls)) <= _MAX_WORDS_PER_STORY and not any(
+        difflib.SequenceMatcher(None, first, second).ratio() > _MAX_SIMILARITY
+        for first, second in itertools.combinations(answers, 2)
+    )
 
 
 def _layouts(
     candidates: dict[str, Candidate], rng: random.Random
 ) -> Iterator[list[grid.Placement]]:
-    """Yields varied layouts that do not lean on a single story."""
+    """Yields varied layouts from random parts of the candidate pool."""
     answers = sorted(candidates)
     for _ in range(_LAYOUTS):
         pool = rng.sample(answers, min(_POOL_SIZE, len(answers)))
         for layout in grid.generate_layouts(pool, rng, tries=40):
             urls = [candidates[word.answer].article.url for word in layout]
-            if max(map(urls.count, urls)) <= _MAX_WORDS_PER_STORY:
+            if _is_varied(layout, urls):
                 yield layout
                 break
 
@@ -340,15 +395,11 @@ def assemble(
     model = state.model()
     best = None
     for layout in _layouts(by_answer, rng):
-        shares = _crossing_shares(layout)
         options = []
         for word in layout:
             candidate = by_answer[word.answer]
             levels = rng.sample(sorted(candidate.clues), len(candidate.clues))
-            features = [
-                _features(candidate, level, shares[word.answer])
-                for level in levels
-            ]
+            features = [_features(candidate, level) for level in levels]
             options.append((levels, features))
         score, picks = difficulty.best_levels(
             [model.predict(np.array(features)) for _, features in options]
@@ -377,7 +428,7 @@ def assemble(
                 "row": word.row + 1,
                 "col": word.col + 1,
                 "answer": word.answer,
-                "clue": candidate.clues[level],
+                "clue": candidate.clues[level].text,
                 "topic": candidate.article.topic,
                 "source": {
                     "title": candidate.article.title,
@@ -388,7 +439,7 @@ def assemble(
         )
         notes[word_id] = {
             "level": level,
-            "in_headline": candidate.in_headline,
+            "headline_check": candidate.clues[level].headline_check,
             "features": dict(zip(reader.TOPICS, features, strict=True)),
             "predicted": dict(
                 zip(
@@ -439,10 +490,8 @@ def _report(draft: Draft, plays: list[dict], state: State) -> str:
     for word in draft.puzzle["words"]:
         note = draft.notes[word["id"]]
         lines.append(
-            f"\n{word['id']} {word['answer']} [{word['topic']}, "
-            f"{note['level']} clue, "
-            f"{'in' if note['in_headline'] else 'not in'} a headline]\n"
-            f"  clue: {word['clue']}"
+            f"\n{word['id']} {word['answer']} ({word['topic']}, "
+            f"{note['level']} clue): {word['clue']}"
         )
         for play in plays:
             guesses = [
@@ -450,9 +499,10 @@ def _report(draft: Draft, plays: list[dict], state: State) -> str:
                 for attempt in play["attempts"]
                 if attempt["word"] == word["id"]
             ]
+            read = reader.TOPICS[play["persona"]] == word["topic"]
             lines.append(
-                f"  {play['persona']}: {', '.join(guesses) or 'not reached'} "
-                f"(expected {note['predicted'][play['persona']]:.0%})"
+                f"  {play['persona']}{' (read the story)' if read else ''}: "
+                f"{', '.join(guesses) or 'not reached'}"
             )
     rules = [f"{rule['id']}: {rule['text']}" for rule in state.rules]
     lines += ["\nCurrent rules:", *(rules or ["none"])]
@@ -480,6 +530,7 @@ def learn(
         user=_report(draft, plays, state),
         schema=_REVIEWER_SCHEMA,
         max_tokens=_REVIEWER_TOKENS,
+        effort="medium",
     )
     reasons = {row["rule_id"]: row["reason"] for row in review["retired_rules"]}
     kept = [rule for rule in state.rules if rule["id"] not in reasons]
@@ -497,7 +548,7 @@ def learn(
     added = [
         {
             "id": f"R{number}.{i}",
-            "text": row["rule"].strip(),
+            "text": re.sub(r"^R\d+\.\d+:\s*", "", row["rule"].strip()),
             "evidence": row["evidence"],
         }
         for i, row in enumerate(backed[:room], start=1)
@@ -514,23 +565,21 @@ def learn(
 
 
 def _typical_chances(state: State) -> dict[str, float]:
-    """Summarises what the model believes, for a word with few crossings."""
+    """Summarises what the model believes about a medium clue."""
     model = state.model()
     kinds = {
-        "own topic": (True, False, "medium"),
-        "other topic, in a headline": (False, True, "medium"),
-        "other topic, oblique clue": (False, False, "oblique"),
-        "other topic, medium clue": (False, False, "medium"),
-        "other topic, direct clue": (False, False, "direct"),
+        "read the full story": (True, 0.0),
+        "did not read it, headlines give the answer": (False, 1.0),
+        "did not read it, headlines do not help": (False, 0.0),
     }
     return {
         name: round(
             float(
                 model.predict(
-                    np.array(difficulty.describe(own, headline, level, 0.3))
+                    np.array(difficulty.describe(own, check, "medium"))
                 )
             ),
             2,
         )
-        for name, (own, headline, level) in kinds.items()
+        for name, (own, check) in kinds.items()
     }
