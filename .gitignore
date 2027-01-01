@@ -11,8 +11,4 @@ __pycache__/
 .ruff_cache/
 dist/
 
-# fetched article text stays local
-data/*
-!data/.gitkeep
-
 .DS_Store
